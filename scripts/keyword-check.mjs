@@ -423,7 +423,8 @@ async function main() {
     console.warn("No Bing Webmaster API key found (BING_WEBMASTER_API_KEY or ~/.secrets/bing_webmaster_api_key). Continuing with Google Autocomplete only.");
   }
 
-  const todos = queue.items.filter((item) => item.status === "todo" && String(item.keyword || "").trim());
+  // Pinned items follow scripts/autowriter/strategy.json: their keywords are evidence-checked by hand and never rewritten, and they stay in `order`.
+  const todos = queue.items.filter((item) => item.status === "todo" && !item.pinned && String(item.keyword || "").trim());
   const report = [];
 
   for (const item of todos) {
@@ -451,12 +452,15 @@ async function main() {
   const doneOrOther = [];
   const pending = [];
   const rechecked = [];
+  const pinned = [];
   for (const item of queue.items) {
-    if (item.status === "todo" && String(item.keyword || "").trim()) rechecked.push(item);
+    if (item.status === "todo" && item.pinned) pinned.push(item);
+    else if (item.status === "todo" && String(item.keyword || "").trim()) rechecked.push(item);
     else if (item.status === "pending") pending.push(item);
     else doneOrOther.push(item);
   }
-  queue.items = [...doneOrOther, ...reorderTodos(rechecked), ...pending];
+  pinned.sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0));
+  queue.items = [...doneOrOther, ...pinned, ...reorderTodos(rechecked), ...pending];
   writeQueue(queue);
 
   console.log("");

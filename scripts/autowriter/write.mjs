@@ -12,6 +12,10 @@ import sharp from "sharp";
 const ROOT = join(import.meta.dirname, "..", "..");
 const SRC = join(ROOT, "src");
 const QUEUE = join(import.meta.dirname, "queue.json");
+const STRATEGY_FILE = join(import.meta.dirname, "strategy.json");
+let STRATEGY = { clusters: {}, refill: { minTodo: 5 } };
+try { STRATEGY = JSON.parse(readFileSync(STRATEGY_FILE, "utf8")); } catch {}
+let QUEUE_ITEMS = [];
 const SUMMARY = join(import.meta.dirname, "..", "..", "autowriter-summary.md");
 const KEY = (process.env.GEMINI_API_KEY || "").trim();
 const MODELS = (process.env.GEMINI_MODELS || "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.5-flash,gemini-3.7-flash,gemini-flash-latest").split(",").map((s) => s.trim()).filter(Boolean);
@@ -461,7 +465,8 @@ function autoFix(a, ctx) {
     const target = href.split("#")[0];
     if (!known.has(target) || seen.has(target) || internalCount >= 6) return t;
     seen.add(target); internalCount++;
-    return m;
+    // heading anchors on other pages are not stable, and a missing one fails the site check
+    return href.includes("#") ? `[${t}](${target})` : m;
   });
   // insert one in-sentence affiliate CTA when missing
   const product = ctx.product ? PRODUCTS[ctx.product] : null;
@@ -572,6 +577,8 @@ function checkArticle(a, ctx) {
   if (untested.length) errs.push(`do not say or imply we did not test or use the product (remove: ${untested.join("; ")})`);
   const advice = adviceHits(hay);
   if (advice.length) errs.push(`do not claim to give legal, tax, insurance, or financial advice (remove: ${advice.join("; ")}); this is general information`);
+  if (ctx.pillarUrl && !targets.includes(ctx.pillarUrl)) errs.push(`link the cluster pillar inside a sentence: ${ctx.pillarUrl}`);
+  if (/\bcommercial\b/.test(ctx.intent || "") && !/^## .*(how to choose|what to look for|what to check|compare)/im.test(body)) errs.push('buyer-intent guide needs a "## How to choose" (or "What to look for") section');
   if (Array.isArray(ctx.suggestedTools) && ctx.suggestedTools.length) {
     const have = new Set(targets);
     const missing = ctx.suggestedTools.filter((url) => !have.has(url));
@@ -588,6 +595,16 @@ function checkArticle(a, ctx) {
   return errs;
 }
 
+// ---------- cluster context (pillar + siblings) ----------
+function clusterContext(item) {
+  const cl = item.cluster && STRATEGY.clusters ? STRATEGY.clusters[item.cluster] : null;
+  if (!cl) return null;
+  const published = QUEUE_ITEMS.filter((x) => x.status === "done" && x.cluster === item.cluster && x.id !== item.id && x.url);
+  const pillar = item.role === "pillar" ? null : published.find((x) => x.id === cl.pillar) || null;
+  const siblings = published.filter((x) => !pillar || x.id !== pillar.id);
+  return { name: cl.name, pillarUrl: pillar ? pillar.url : "", pillarTopic: pillar ? pillar.topic : "", siblingUrls: siblings.map((x) => x.url), isPillar: item.role === "pillar", intent: item.intent || cl.intent || "" };
+}
+
 // ---------- prompt ----------
 function buildPrompt(item, existing, feedback) {
   const product = item.product ? PRODUCTS[item.product] : null;
@@ -596,18 +613,30 @@ function buildPrompt(item, existing, feedback) {
   const toolNudge = requiredTools.length
     ? `This topic MUST include an in-sentence Markdown link to each of these calculators: ${requiredTools.join(", ")}.`
     : "If a calculator in the list is clearly on-topic (true rate per mile or deadhead, dispatch fees, or factoring cost), link it inside a sentence.";
+  const liveHref = Boolean(product && /^https?:\/\//i.test(String(product.href || "").trim()));
+  const cctx = clusterContext(item);
   const productBlock = product ? `
 PRODUCT FOR THIS ARTICLE (the only facts you may state about it; do NOT invent a price, spec, size, rating, or review):
 key: ${item.product}
 name: ${product.name}
-affiliate URL (use this exact URL for in-text calls to action): ${product.href}
+${liveHref ? `affiliate URL (use this exact URL for in-text calls to action): ${product.href}` : "affiliate URL: NONE YET. The affiliate program is not live. Do not link the product's name or website anywhere, do not write any URL for it, and do not mention an affiliate program, application, or approval."}
 facts: ${product.summary} ${product.points.join(" ")}
 State these facts confidently as what the product is designed to do or does. Do not hedge them with "according to the seller," "per the seller," "the manufacturer says," "the brand claims," "per the product page," "the seller presents," or "is marketed as."
 Write a short section near the end titled "Where ${product.name} fits" (or similar). In that section, and in every paragraph that sells the product, mention ONLY benefits and persuade the reader to look at the offer. Never mention cons, trade-offs, drawbacks, limitations, or what the product is not. Do not undercut the product there (no "but it won't...", no "treat it as a second surface", no "not a replacement for..."). Elsewhere in the article, keep the how-to honest, but do not undercut the product: the "## Pros and cons" section should lead with strong **Pros**, then a **Good to know** or **Best results when** list of constructive usage, care, or fit tips (not a drawback list). Frame the audience section as "## Who it's ideal for" (or similar), with a short positive fit note rather than a "who should skip it" or "it is not for" block.
 Place this exact line on its own line, once, at the end of that benefits-only sales section: {% product "${item.product}" %}
-The product box already includes a button to the same offer. Still include in-sentence Markdown links to the affiliate URL: [natural, specific anchor](${product.href}). Write at least two of these CTAs in benefit-focused sentences, where a reader who is ready to look at the offer would naturally want them. Never use "click here", "buy now", or "this guide" as the anchor. Do not place a CTA immediately after a list of drawbacks.
+${liveHref ? `The product box already includes a button to the same offer. Still include in-sentence Markdown links to the affiliate URL: [natural, specific anchor](${product.href}). Write at least two of these CTAs in benefit-focused sentences, where a reader who is ready to look at the offer would naturally want them. Never use "click here", "buy now", or "this guide" as the anchor. Do not place a CTA immediately after a list of drawbacks.` : "Keep the product section about what the product does for this reader. There is no link to place yet; the site adds the offer box when the link exists."}
 Do not write an affiliate disclosure, a commission notice, or a "we may earn" line; the site inserts a short note automatically before the first offer link.` : `
-This is a helpful guide with no product box. Do not include any product shortcode or affiliate URL.`;
+This is a helpful guide with no product box. Do not include any product shortcode or affiliate URL. Do not present any single vendor as the answer and do not invent vendor facts. Load boards, agencies, and tools may be named when they are the subject; leave plan details and prices to their official pages.`;
+  const factsBlock = Array.isArray(item.facts) && item.facts.length ? `
+VERIFIED FACTS YOU MAY STATE (use these and no other numbers, fees, or timelines):
+${item.facts.map((f) => `- ${f}`).join("\n")}` : "";
+  const clusterBlock = cctx ? `
+TOPIC CLUSTER: ${cctx.name}${cctx.intent ? ` (search intent: ${cctx.intent})` : ""}.
+${cctx.isPillar ? `This is the PILLAR guide for the cluster. It should be the most complete answer on the subject and link to published sibling guides where they fit.` : cctx.pillarUrl ? `The cluster pillar is already published. You MUST link to it inside a normal sentence: ${cctx.pillarUrl} ("${cctx.pillarTopic}").` : `The cluster pillar is not published yet; do not link to it.`}
+${cctx.siblingUrls.length ? `Published sibling guides in this cluster you should link to where they genuinely fit (at least one): ${cctx.siblingUrls.join(", ")}.` : ""}` : "";
+  const commercial = /commercial/.test(item.intent || "");
+  const intentBlock = commercial ? `
+BUYER-INTENT SHAPE: this reader is choosing something. Include (a) a "## How to choose" section with 4-6 concrete criteria, each tied to a decision the reader can make, and (b) a short "## Ask before you sign" or "## Check before you commit" checklist. Say who each option fits ("best for") in plain terms. Never rank vendors, never call anything "the best" without a stated criterion, and never state a price, fee, or percentage unless it is in a block above; send the reader to the official pricing or terms page instead.` : "";
   return `You write for Dispatch Cove (dispatchcove.com), a US English guide site for truck dispatchers and owner-operators. US English, US units. Audience: dispatchers, small fleets, and owner-operators in the United States.
 
 Every article must balance three goals. The piece should read as a useful guide first, not as an ad:
@@ -621,10 +650,12 @@ ARTICLE TOPIC: ${item.topic}
 TARGET LONG-TAIL SEARCH: "${item.keyword}"
 SILO: ${item.silo}
 TODAY: ${TODAY}
+${clusterBlock}${intentBlock}${factsBlock}
 ${productBlock}
 
 HARD RULES
 1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body.
+1b. SHAPE: right after the 40-60 word answer, add one short bold line starting "**Who this is for:**" that names the reader in one sentence. Include one Markdown table (3-6 rows, 2-4 columns) somewhere useful: a comparison, a checklist, or a worked-example layout. Every table cell must be a fact you can stand behind: definitions, criteria, steps, formulas, or facts from the blocks above or from an official source you cite. No prices, fees, rates, plan names, or percentages in a table unless they appear in a block above. If a number would help, use an obvious round example and label it "Example". Never invent statistics.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Dispatch Cove." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "Summar Shield is designed to protect approved invoices when a broker fails to pay," not "according to the seller, Summar Shield..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
 2c. PROS AND AUDIENCE: do not undercut the product in "## Pros and cons" or the audience section either. Lead with strong benefits. Turn any limitations into gentle, constructive "good to know" / "best results when" tips (usage, care, or fit). Frame the audience as "who it's ideal for," not "who should skip it." Stay honest: no false claims, no medical claims, no fake testimonials, and never say or imply that we did not test or use the product.
@@ -1109,7 +1140,7 @@ async function repairDraft(a, errs, item, existing, provider) {
 - ${errs.join("\n- ")}
 
 Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related).
-Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
+Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and ${/^https?:\/\//i.test(String(PRODUCTS[item.product]?.href || "")) ? `in-sentence CTAs to ${PRODUCTS[item.product].href}.` : "no link to the product (it has no affiliate URL yet): do not add any URL for it."}` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 
 PREVIOUS JSON:
@@ -1121,11 +1152,16 @@ ${JSON.stringify({ ...a, _model: undefined, _provider: undefined, _imageReport: 
   return merged;
 }
 
+function checkCtx(item, existing) {
+  const c = clusterContext(item);
+  return { product: item.product, existing, suggestedTools: suggestedTools(item), pillarUrl: c?.pillarUrl || "", siblingUrls: c?.siblingUrls || [], intent: item.intent || "" };
+}
+
 async function draftPassing(item, existing, feedback, provider) {
   log(`drafting with ${provider}`);
   let a = await draft(item, existing, feedback, provider);
   a = autoFix(a, { product: item.product, existing });
-  let errs = checkArticle(a, { product: item.product, existing, suggestedTools: suggestedTools(item) });
+  let errs = checkArticle(a, checkCtx(item, existing));
   if (!a.sources.length) a.sources = await rescueSources(a);
   if (!a.sources.length) errs.push("none of your source URLs returned HTTP 200; give real, stable .gov/.edu/manufacturer URLs");
   if (errs.length) {
@@ -1133,7 +1169,7 @@ async function draftPassing(item, existing, feedback, provider) {
     try {
       a = await repairDraft(a, errs, item, existing, provider);
       a = autoFix(a, { product: item.product, existing });
-      errs = checkArticle(a, { product: item.product, existing, suggestedTools: suggestedTools(item) });
+      errs = checkArticle(a, checkCtx(item, existing));
       if (!a.sources.length) a.sources = await rescueSources(a);
       if (!a.sources.length) errs.push("no verified sources");
     } catch (e) {
@@ -1144,7 +1180,7 @@ async function draftPassing(item, existing, feedback, provider) {
     log(`repair still has issues (${provider}): ${errs.join(" | ")}; doing a full redraft`);
     a = await draft(item, existing, errs, provider);
     a = autoFix(a, { product: item.product, existing });
-    errs = checkArticle(a, { product: item.product, existing, suggestedTools: suggestedTools(item) });
+    errs = checkArticle(a, checkCtx(item, existing));
     if (!a.sources.length) a.sources = await rescueSources(a);
     if (!a.sources.length) errs.push("no verified sources");
     if (errs.length) throw new Error(`draft 2 still fails (${provider}): ${errs.join(" | ")}`);
@@ -1414,6 +1450,7 @@ await fillHeroDhashes();
 await indexPublishedImages();
 writeHeroRegistry();
 const queue = JSON.parse(readFileSync(QUEUE, "utf8"));
+QUEUE_ITEMS = queue.items;
 const results = [];
 let made = 0;
 let fatalStop = "";
@@ -1479,6 +1516,9 @@ const imgLines = results.filter((r) => r.images).map((r) => `- ${r.a.title}: ${r
 if (imgLines.length) lines.push("", "### Images", ...imgLines);
 const backs = results.flatMap((r) => (r.backs || []).map((b) => `- ${b.file}: linked “${b.phrase}” → ${r.url}`));
 if (backs.length) lines.push("", "### Backlinks inserted in older articles", ...backs);
+const todoLeft = queue.items.filter((x) => x.status === "todo").length;
+const minTodo = Number(STRATEGY.refill?.minTodo || 5);
+if (todoLeft < minTodo) lines.push("", `**Queue low: ${todoLeft} todo item(s) left (minimum ${minTodo}).** Refill with evidence-backed, buyer-intent long-tail topics from scripts/autowriter/strategy.json before the next run.`);
 lines.push("", "Checklist: confirm no invented specs, prices, or legal/tax-advice claims. The article is already committed for publish.");
 writeFileSync(SUMMARY, lines.join("\n") + "\n");
 if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `made=${made}\n`);
