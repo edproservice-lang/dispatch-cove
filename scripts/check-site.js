@@ -77,6 +77,8 @@ for (const required of [
   "/tools/true-rate-per-mile/",
   "/tools/dispatch-fee/",
   "/tools/factoring-cost/",
+  "/tools/cost-per-mile/",
+  "/tools/load-profit/",
   "/about/",
   "/contact/",
   "/privacy-policy/",

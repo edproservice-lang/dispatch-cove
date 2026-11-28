@@ -1,0 +1,131 @@
+---
+layout: layouts/tool.njk
+title: Load profit calculator
+metaTitle: Load profit calculator for truckers · Dispatch Cove
+description: Free load profit calculator for owner-operators and dispatchers. See what one load leaves after fuel, dispatch fee, factoring fee, and trip costs. Example figures only.
+dek: "A rate that looks fine can leave little once fuel, the dispatch percentage, and the factoring fee come out. Run one load and see what is left."
+date: 2026-11-28
+updated: 2026-11-28
+permalink: /tools/load-profit/
+toc:
+  - id: calculator
+    label: The calculator
+  - id: how-the-math-works
+    label: How the math works
+  - id: what-it-leaves-out
+    label: What it leaves out
+related:
+  - href: /tools/cost-per-mile/
+    title: Cost per mile calculator
+    note: Find your break-even rate from monthly costs first.
+  - href: /tools/true-rate-per-mile/
+    title: True rate per mile calculator
+    note: Pay divided by every mile the trip needs.
+  - href: /tools/factoring-cost/
+    title: Factoring cost calculator
+    note: Advance, fee, and reserve on the same invoice.
+  - href: /getting-started/how-much-do-truck-dispatchers-charge/
+    title: How much do truck dispatchers charge?
+    note: Where the dispatch percentage comes from.
+faq:
+  - q: What does this calculator subtract from the load pay?
+    a: Fuel for all trip miles, the dispatch fee, the factoring fee, your tolls and other trip costs, and an optional per-mile amount for maintenance and tires. What is left is the money the load adds before fixed bills and your own pay.
+  - q: Is the result my take-home pay?
+    a: No. Truck payments, insurance, permits, and taxes are not in this number. Use the cost per mile calculator to see those over a month.
+  - q: Which pay amount should I enter?
+    a: Enter what the rate confirmation will actually pay, including a fuel surcharge if one is listed. Enter detention or lumper reimbursements only if they are confirmed in writing.
+  - q: Are the starting numbers typical?
+    a: No. They are example figures so the page has something to show. They are not a market rate, a DAT or Truckstop figure, or a recommended percentage.
+---
+<div class="calculator" id="calculator" data-calculator="load-profit" role="group" aria-labelledby="calculator-title">
+  <h2 id="calculator-title">The calculator</h2>
+  <p class="field-hint">The starting numbers are examples, not averages or recommended percentages.</p>
+  <div class="calculator-panel">
+    <div>
+      <label for="lp-pay">Load pay (dollars)</label>
+      <input id="lp-pay" type="number" inputmode="decimal" min="0" step="0.01" value="2400">
+    </div>
+    <div>
+      <label for="lp-loaded">Loaded miles</label>
+      <input id="lp-loaded" type="number" inputmode="decimal" min="0" step="1" value="800">
+    </div>
+    <div>
+      <label for="lp-deadhead">Deadhead miles</label>
+      <input id="lp-deadhead" type="number" inputmode="decimal" min="0" step="1" value="100">
+    </div>
+    <div>
+      <label for="lp-mpg">Miles per gallon</label>
+      <input id="lp-mpg" type="number" inputmode="decimal" min="0" step="0.1" value="6.5">
+    </div>
+    <div>
+      <label for="lp-diesel">Diesel price per gallon (dollars)</label>
+      <input id="lp-diesel" type="number" inputmode="decimal" min="0" step="0.01" value="4">
+    </div>
+    <div>
+      <label for="lp-maint">Maintenance and tires per mile (dollars)</label>
+      <input id="lp-maint" type="number" inputmode="decimal" min="0" step="0.01" value="0.2">
+      <p class="field-hint">Optional. Use 0 to leave it out.</p>
+    </div>
+    <div>
+      <label for="lp-trip">Tolls and other trip costs (dollars)</label>
+      <input id="lp-trip" type="number" inputmode="decimal" min="0" step="1" value="60">
+    </div>
+    <div>
+      <label for="lp-dispatch">Dispatch fee (percent of load pay)</label>
+      <input id="lp-dispatch" type="number" inputmode="decimal" min="0" step="0.5" value="7">
+      <p class="field-hint">Use 0 if you self-dispatch.</p>
+    </div>
+    <div>
+      <label for="lp-factoring">Factoring fee (percent of load pay)</label>
+      <input id="lp-factoring" type="number" inputmode="decimal" min="0" step="0.1" value="3">
+      <p class="field-hint">Use 0 if the invoice is not factored.</p>
+    </div>
+    <div class="calculator-actions">
+      <button class="btn" type="button" data-calculate>Calculate</button>
+    </div>
+    <div class="calculator-result" data-result aria-live="polite">
+      <h3>Estimate</h3>
+      <p class="calculator-error" data-error></p>
+      <div class="result-grid">
+        <div>
+          <p>Fuel for the trip</p>
+          <strong data-fuel></strong>
+        </div>
+        <div>
+          <p>Dispatch and factoring fees</p>
+          <strong data-fees></strong>
+        </div>
+        <div>
+          <p>Left from this load</p>
+          <strong data-profit></strong>
+        </div>
+        <div>
+          <p>Left per trip mile</p>
+          <strong data-profit-mile></strong>
+        </div>
+      </div>
+      <p class="calculator-note">This is arithmetic on the numbers you entered. Fixed bills and your own pay are not subtracted. It is not a quote and not financial advice.</p>
+    </div>
+  </div>
+</div>
+
+<article class="prose">
+  <h2 id="how-the-math-works">How the math works</h2>
+  <p>Trip miles are loaded miles plus deadhead. Fuel is trip miles divided by miles per gallon, times the diesel price. The dispatch fee and the factoring fee are each a percentage of the load pay. Subtract fuel, both fees, tolls and trip costs, and the per-mile maintenance amount from the pay. What remains is what the load adds before the truck's fixed bills and your own pay.</p>
+  <p>To see the fee arithmetic on its own, use the <a href="/tools/dispatch-fee/">dispatch fee calculator</a> and the <a href="/tools/factoring-cost/">factoring cost calculator</a>.</p>
+
+  <h2 id="what-it-leaves-out">What it leaves out</h2>
+  <p>Fixed costs are not in this number. To see what a month of payments, insurance, and permits adds per mile, start with the <a href="/tools/cost-per-mile/">cost per mile calculator</a>, then compare the two. Time matters too: a load that leaves a little more but ties up a day at a dock may be worse than it looks.</p>
+</article>
+
+{% if faq %}
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Questions people actually ask</h2>
+  {% for item in faq %}
+  <details>
+    <summary>{{ item.q }}</summary>
+    <p>{{ item.a }}</p>
+  </details>
+  {% endfor %}
+</section>
+{% endif %}

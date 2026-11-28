@@ -1,0 +1,91 @@
+{
+ "_readme": "SEO strategy for the Dispatch Cove autowriter. clusters define pillar and spokes; refill defines how new queue items must be generated when fewer than minTodo todo items remain.",
+ "clusters": {
+  "factoring-small-carriers": {
+   "name": "Factoring for small carriers and new authorities",
+   "silo": "factoring",
+   "pillar": "fac-pillar-owner-operators",
+   "affiliates": [
+    "summar",
+    "qp-trucking"
+   ],
+   "intent": "commercial"
+  },
+  "tms-dispatch-software": {
+   "name": "TMS and software for small dispatch offices",
+   "silo": "software",
+   "pillar": "tms-small-office",
+   "affiliates": [
+    "truxello",
+    "tmsdash"
+   ],
+   "intent": "commercial"
+  },
+  "load-boards-by-equipment": {
+   "name": "Load boards by equipment type, and broker vetting",
+   "silo": "load-boards",
+   "pillar": "lb-pillar-by-equipment",
+   "affiliates": [
+    "truxello"
+   ],
+   "intent": "commercial"
+  },
+  "cost-per-mile-rates": {
+   "name": "Cost per mile, rates and calculators",
+   "silo": "owner-operators",
+   "pillar": "cpm-pillar",
+   "affiliates": [],
+   "intent": "informational-with-tool"
+  },
+  "dispatch-business-clients": {
+   "name": "Dispatch business: first clients and choosing a dispatcher",
+   "silo": "getting-started",
+   "pillar": "clients-pillar",
+   "affiliates": [
+    "tmsdash"
+   ],
+   "intent": "commercial"
+  },
+  "dispatch-paperwork": {
+   "name": "Dispatcher paperwork and templates",
+   "silo": "getting-started",
+   "pillar": "rate-confirmation",
+   "affiliates": [],
+   "intent": "informational-linkable"
+  },
+  "new-authority-setup": {
+   "name": "New authority setup and compliance",
+   "silo": "compliance",
+   "pillar": "mc-number",
+   "affiliates": [],
+   "intent": "informational"
+  }
+ },
+ "refill": {
+  "minTodo": 5,
+  "topUpTo": 10,
+  "prefer": [
+   "Buyer or commercial intent long-tail tied to a planned affiliate category: factoring (QP Trucking, Summar), TMS and dispatch software (Truxello, TMSDASH), load boards, dispatch services, ELD.",
+   "Equipment-specific angles (box truck, cargo van, hotshot, power only, new authority) over head terms.",
+   "Topics that link a /tools/ calculator or a free template.",
+   "Skip head terms such as 'how to become a truck dispatcher', 'best load boards' and 'best factoring companies': DAT, Truckstop, FreightWaves, training companies and comparison sites own them."
+  ],
+  "requireEvidence": "Every new item needs a demand.evidence line: a Google autocomplete hit, a People Also Ask question, or a Reddit/TruckersReport thread. If there is no evidence set demand.level to weak and put it behind the evidence-backed items.",
+  "fields": [
+   "id",
+   "type",
+   "status",
+   "silo",
+   "topic",
+   "keyword",
+   "product",
+   "slug",
+   "url",
+   "cluster",
+   "role",
+   "intent",
+   "demand"
+  ],
+  "productRule": "Set product only to a key that exists in src/_data/products.js. Never create an affiliate URL; products without a live href show no offer box."
+ }
+}

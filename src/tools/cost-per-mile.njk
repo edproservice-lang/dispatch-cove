@@ -1,0 +1,146 @@
+---
+layout: layouts/tool.njk
+title: Cost per mile calculator for owner-operators
+metaTitle: Trucking cost per mile calculator · Dispatch Cove
+description: Free trucking cost per mile calculator. Enter monthly fixed costs, fuel, maintenance, and your own pay to find a break-even rate per mile. Example figures only.
+dek: "Cost per mile is what the truck costs in a month divided by the miles it ran, empty miles included. Put your own numbers in to see the rate a load has to beat."
+date: 2026-11-28
+updated: 2026-11-28
+permalink: /tools/cost-per-mile/
+toc:
+  - id: calculator
+    label: The calculator
+  - id: how-the-math-works
+    label: How the math works
+  - id: what-to-include
+    label: What to include
+related:
+  - href: /tools/true-rate-per-mile/
+    title: True rate per mile calculator
+    note: Compare one load's pay with every mile the trip needs.
+  - href: /tools/load-profit/
+    title: Load profit calculator
+    note: Take one load through fuel, the dispatch fee, and the factoring fee.
+  - href: /getting-started/how-much-do-truck-dispatchers-charge/
+    title: How much do truck dispatchers charge?
+    note: Fees that belong in your monthly costs if you use a dispatcher.
+  - href: /owner-operators/
+    title: Owner-Operators
+    note: The carrier side of a dispatch relationship.
+faq:
+  - q: How do you calculate cost per mile in trucking?
+    a: Add every cost for the month, fixed and variable, then divide by every mile the truck ran that month, loaded and empty. Fuel per mile is the diesel price divided by miles per gallon. The result is your break-even rate before profit.
+  - q: Should deadhead miles be counted?
+    a: Yes. The truck burns fuel and wears out on empty miles, and the payments do not pause. Dividing by total miles, not just loaded miles, gives the honest figure. The calculator also shows the rate you would need per loaded mile.
+  - q: Should I include my own pay?
+    a: If you want the number to answer "is this load worth booking," include a monthly draw for yourself. Leave it at zero if you only want to see the cost of running the truck.
+  - q: Are the starting numbers typical costs?
+    a: No. They are round example figures so the page has something to show. They are not an average, a benchmark, or a recommendation. Replace every field with your own receipts and statements.
+---
+<div class="calculator" id="calculator" data-calculator="cost-per-mile" role="group" aria-labelledby="calculator-title">
+  <h2 id="calculator-title">The calculator</h2>
+  <p class="field-hint">The starting numbers are examples, not averages. Use a typical month of your own.</p>
+  <div class="calculator-panel">
+    <div>
+      <label for="cpm-truck">Truck and trailer payments per month (dollars)</label>
+      <input id="cpm-truck" type="number" inputmode="decimal" min="0" step="1" value="2000">
+      <p class="field-hint">Use 0 if the equipment is paid off.</p>
+    </div>
+    <div>
+      <label for="cpm-insurance">Insurance per month (dollars)</label>
+      <input id="cpm-insurance" type="number" inputmode="decimal" min="0" step="1" value="1500">
+    </div>
+    <div>
+      <label for="cpm-other-fixed">Other fixed costs per month (dollars)</label>
+      <input id="cpm-other-fixed" type="number" inputmode="decimal" min="0" step="1" value="600">
+      <p class="field-hint">Permits, ELD, software, phone, parking, accounting. Spread yearly bills over twelve months.</p>
+    </div>
+    <div>
+      <label for="cpm-pay">Your own pay per month (dollars)</label>
+      <input id="cpm-pay" type="number" inputmode="decimal" min="0" step="1" value="4000">
+      <p class="field-hint">Optional. A draw for yourself, if you want it counted in the break-even.</p>
+    </div>
+    <div>
+      <label for="cpm-miles">Total miles per month, loaded and empty</label>
+      <input id="cpm-miles" type="number" inputmode="decimal" min="0" step="1" value="9000">
+    </div>
+    <div>
+      <label for="cpm-loaded">Loaded miles per month</label>
+      <input id="cpm-loaded" type="number" inputmode="decimal" min="0" step="1" value="7800">
+      <p class="field-hint">Must be no more than total miles. The gap is deadhead.</p>
+    </div>
+    <div>
+      <label for="cpm-mpg">Miles per gallon</label>
+      <input id="cpm-mpg" type="number" inputmode="decimal" min="0" step="0.1" value="6.5">
+    </div>
+    <div>
+      <label for="cpm-diesel">Diesel price per gallon (dollars)</label>
+      <input id="cpm-diesel" type="number" inputmode="decimal" min="0" step="0.01" value="4">
+    </div>
+    <div>
+      <label for="cpm-maint">Maintenance and tires per mile (dollars)</label>
+      <input id="cpm-maint" type="number" inputmode="decimal" min="0" step="0.01" value="0.2">
+    </div>
+    <div>
+      <label for="cpm-trip">Tolls and other trip costs per month (dollars)</label>
+      <input id="cpm-trip" type="number" inputmode="decimal" min="0" step="1" value="300">
+    </div>
+    <div>
+      <label for="cpm-margin">Margin you want on top (percent)</label>
+      <input id="cpm-margin" type="number" inputmode="decimal" min="0" step="0.5" value="10">
+      <p class="field-hint">Optional. Use 0 to see break-even only.</p>
+    </div>
+    <div class="calculator-actions">
+      <button class="btn" type="button" data-calculate>Calculate</button>
+    </div>
+    <div class="calculator-result" data-result aria-live="polite">
+      <h3>Estimate</h3>
+      <p class="calculator-error" data-error></p>
+      <div class="result-grid">
+        <div>
+          <p>Fixed costs per mile</p>
+          <strong data-fixed></strong>
+        </div>
+        <div>
+          <p>Fuel and maintenance per mile</p>
+          <strong data-variable></strong>
+        </div>
+        <div>
+          <p>Break-even cost per mile</p>
+          <strong data-cpm></strong>
+        </div>
+        <div>
+          <p>Rate per loaded mile to break even</p>
+          <strong data-loaded-rate></strong>
+        </div>
+        <div>
+          <p>Target rate with your margin</p>
+          <strong data-target></strong>
+        </div>
+      </div>
+      <p class="calculator-note">This is arithmetic on the numbers you entered. It is not a market rate, not a quote, and not tax or financial advice.</p>
+    </div>
+  </div>
+</div>
+
+<article class="prose">
+  <h2 id="how-the-math-works">How the math works</h2>
+  <p>Add the fixed costs for a month: payments, insurance, and the other bills that arrive whether the truck moves or not. Add the variable costs: fuel, which is the diesel price divided by miles per gallon for every mile, plus maintenance and tires per mile, plus tolls and trip costs. If you want your own pay counted, add it. Divide the total by every mile the truck ran, empty miles included.</p>
+  <p>That figure is the break-even cost per mile. Loaded miles are the ones that pay, so the second result spreads the same monthly bill over loaded miles only. It is the rate a load has to beat per loaded mile if the empty miles stay at the share you entered. For one specific trip, compare it with the <a href="/tools/true-rate-per-mile/">true rate per mile</a>, which already includes the deadhead to the pickup.</p>
+
+  <h2 id="what-to-include">What to include</h2>
+  <p>Use bills and statements, not memory. Count yearly costs once and divide them by twelve. If you pay a dispatcher a percentage, that fee comes out of each load, so test it separately with the <a href="/tools/dispatch-fee/">dispatch fee calculator</a> or run a full trip through the <a href="/tools/load-profit/">load profit calculator</a>.</p>
+  <p>The result is a planning number. Fuel prices, repairs, and empty miles change from month to month, so recalculate when they do.</p>
+</article>
+
+{% if faq %}
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Questions people actually ask</h2>
+  {% for item in faq %}
+  <details>
+    <summary>{{ item.q }}</summary>
+    <p>{{ item.a }}</p>
+  </details>
+  {% endfor %}
+</section>
+{% endif %}

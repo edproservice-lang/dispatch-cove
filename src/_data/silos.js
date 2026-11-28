@@ -108,6 +108,8 @@ export default [
       { href: "/tools/true-rate-per-mile/", name: "True rate per mile calculator", note: "What a load pays after the empty miles." },
       { href: "/tools/dispatch-fee/", name: "Dispatch fee calculator", note: "Compare a percentage fee with a flat weekly rate." },
       { href: "/tools/factoring-cost/", name: "Factoring cost calculator", note: "Advance, fee, and reserve on an invoice." },
+      { href: "/tools/cost-per-mile/", name: "Cost per mile calculator", note: "Turn monthly costs into a break-even rate per mile." },
+      { href: "/tools/load-profit/", name: "Load profit calculator", note: "What one load leaves after fuel, fees, and tolls." },
     ],
   },
   {

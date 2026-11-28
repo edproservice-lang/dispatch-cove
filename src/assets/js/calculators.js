@@ -244,10 +244,114 @@
     bindLive(root, run);
   }
 
+  function costPerMile(root) {
+    var ids = ["truck", "insurance", "other-fixed", "pay", "miles", "loaded", "mpg", "diesel", "maint", "trip", "margin"];
+    var el = {};
+    ids.forEach(function (id) { el[id] = root.querySelector("#cpm-" + id); });
+    var result = root.querySelector("[data-result]");
+    var error = root.querySelector("[data-error]");
+    var run = function () {
+      var v = {};
+      for (var i = 0; i < ids.length; i++) v[ids[i]] = num(el[ids[i]]);
+      if (ids.some(function (id) { return !Number.isFinite(v[id]); })) {
+        setText(error, "Enter a number in every field. Use 0 where something does not apply.");
+        show(result, false);
+        return;
+      }
+      if (ids.some(function (id) { return v[id] < 0; })) {
+        setText(error, "Amounts cannot be negative.");
+        show(result, false);
+        return;
+      }
+      if (v.miles <= 0 || v.loaded <= 0) {
+        setText(error, "Total miles and loaded miles have to be greater than zero.");
+        show(result, false);
+        return;
+      }
+      if (v.loaded > v.miles) {
+        setText(error, "Loaded miles cannot be more than total miles.");
+        show(result, false);
+        return;
+      }
+      if (v.mpg <= 0) {
+        setText(error, "Miles per gallon has to be greater than zero.");
+        show(result, false);
+        return;
+      }
+      var fixed = v.truck + v.insurance + v["other-fixed"] + v.pay + v.trip;
+      var fixedPerMile = fixed / v.miles;
+      var variablePerMile = v.diesel / v.mpg + v.maint;
+      var cpm = fixedPerMile + variablePerMile;
+      var monthly = cpm * v.miles;
+      var loadedRate = monthly / v.loaded;
+      var target = loadedRate * (1 + v.margin / 100);
+      setText(error, "");
+      setText(root.querySelector("[data-fixed]"), rpm(fixedPerMile) + " per mile");
+      setText(root.querySelector("[data-variable]"), rpm(variablePerMile) + " per mile");
+      setText(root.querySelector("[data-cpm]"), rpm(cpm) + " per mile (" + money(monthly) + " a month)");
+      setText(root.querySelector("[data-loaded-rate]"), rpm(loadedRate) + " per loaded mile");
+      setText(root.querySelector("[data-target]"), rpm(target) + " per loaded mile");
+      show(result, true);
+    };
+    bindLive(root, run);
+  }
+
+  function loadProfit(root) {
+    var ids = ["pay", "loaded", "deadhead", "mpg", "diesel", "maint", "trip", "dispatch", "factoring"];
+    var el = {};
+    ids.forEach(function (id) { el[id] = root.querySelector("#lp-" + id); });
+    var result = root.querySelector("[data-result]");
+    var error = root.querySelector("[data-error]");
+    var run = function () {
+      var v = {};
+      for (var i = 0; i < ids.length; i++) v[ids[i]] = num(el[ids[i]]);
+      if (ids.some(function (id) { return !Number.isFinite(v[id]); })) {
+        setText(error, "Enter a number in every field. Use 0 where something does not apply.");
+        show(result, false);
+        return;
+      }
+      if (ids.some(function (id) { return v[id] < 0; })) {
+        setText(error, "Amounts cannot be negative.");
+        show(result, false);
+        return;
+      }
+      if (v.loaded <= 0) {
+        setText(error, "Loaded miles have to be greater than zero.");
+        show(result, false);
+        return;
+      }
+      if (v.mpg <= 0) {
+        setText(error, "Miles per gallon has to be greater than zero.");
+        show(result, false);
+        return;
+      }
+      if (v.dispatch + v.factoring >= 100) {
+        setText(error, "The two fee percentages together have to be less than 100.");
+        show(result, false);
+        return;
+      }
+      var trip = v.loaded + v.deadhead;
+      var fuel = (trip / v.mpg) * v.diesel;
+      var dispatchFee = v.pay * (v.dispatch / 100);
+      var factoringFee = v.pay * (v.factoring / 100);
+      var maint = trip * v.maint;
+      var profit = v.pay - fuel - dispatchFee - factoringFee - maint - v.trip;
+      setText(error, "");
+      setText(root.querySelector("[data-fuel]"), money(fuel) + " for " + miles(trip) + " trip miles");
+      setText(root.querySelector("[data-fees]"), money(dispatchFee + factoringFee) + " (" + money(dispatchFee) + " dispatch, " + money(factoringFee) + " factoring)");
+      setText(root.querySelector("[data-profit]"), money(profit));
+      setText(root.querySelector("[data-profit-mile]"), rpm(profit / trip) + " per trip mile");
+      show(result, true);
+    };
+    bindLive(root, run);
+  }
+
   var runners = {
     "true-rate-per-mile": ratePerMile,
     "dispatch-fee": dispatchFee,
     "factoring-cost": factoringCost,
+    "cost-per-mile": costPerMile,
+    "load-profit": loadProfit,
   };
 
   document.querySelectorAll("[data-calculator]").forEach(function (root) {

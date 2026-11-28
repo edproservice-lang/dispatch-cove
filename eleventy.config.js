@@ -177,6 +177,8 @@ export default function (eleventyConfig) {
       throw new Error(`Unknown product "${id}"`);
     }
     const live = hasLiveHref(product);
+    // No visible placeholder before an affiliate program is approved: the box appears once products.js has a real href.
+    if (!live) return "";
     const points = product.points
       .map((point) => `<li>${esc(point)}</li>`)
       .join("");
