@@ -473,7 +473,7 @@ function autoFix(a, ctx) {
   if (product && product.href) {
     const has = mdLinks(a.body).some((l) => sameOffer(l.href, product.href));
     if (!has) {
-      const short = a.body.search(/\{%\s*product\s+"[a-z0-9]+"\s*%\}/);
+      const short = a.body.search(/\{%\s*product\s+"[a-z0-9-]+"\s*%\}/);
       const limit = short === -1 ? a.body.length : short;
       const paras = [...a.body.slice(0, limit).matchAll(/(^|\n\n)([^\n#{|>*-][^\n]*[.!?])(?=\n\n|\s*$)/g)];
       const pick = paras.reverse().find((m) => !/^\d+\./.test(m[2]) && !/\]\(https?:/.test(m[2]));
@@ -536,7 +536,7 @@ function checkArticle(a, ctx) {
   if (ctx.product) {
     const n = (body.match(new RegExp(`\\{%\\s*product\\s+"${ctx.product}"\\s*%\\}`, "g")) || []).length;
     if (n !== 1) errs.push(`body must contain the line {% product "${ctx.product}" %} exactly once`);
-    const short = body.search(/\{%\s*product\s+"[a-z0-9]+"\s*%\}/);
+    const short = body.search(/\{%\s*product\s+"[a-z0-9-]+"\s*%\}/);
     if (short !== -1) {
       const start = body.lastIndexOf("\n## ", short);
       const slice = body.slice(start === -1 ? 0 : start, short);
@@ -544,7 +544,7 @@ function checkArticle(a, ctx) {
       if (cons) errs.push(`sales section must be benefits-only (remove "${cons[0]}" from the paragraphs above the product box)`);
     }
   } else if (/\{%\s*product/.test(body)) errs.push("this article has no product; remove the product shortcode");
-  if (/\{%(?!\s*product\s+"[a-z0-9]+"\s*%\})/.test(body)) errs.push("no Nunjucks tags other than the product shortcode");
+  if (/\{%(?!\s*product\s+"[a-z0-9-]+"\s*%\})/.test(body)) errs.push("no Nunjucks tags other than the product shortcode");
   const internal = mdLinks(body).filter((l) => l.href.startsWith("/"));
   const known = new Set(ctx.existing.map((g) => g.url));
   const targets = internal.map((l) => l.href.split("#")[0]);
