@@ -47,6 +47,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-start-a-truck-dispatch-business",
+      "file": "src/assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp",
+      "sha256": "3db0e655e5071faaa94e6a093fd002296c14482018153163a28c5128567466c6",
+      "dhash": "0096b27316694600",
+      "sourceUrl": "https://pixabay.com/photos/apple-computer-desk-workspace-1868496/",
+      "sourceId": "1868496",
+      "role": "hero"
+    },
+    {
       "slug": "truck-dispatcher-vs-freight-broker",
       "file": "src/assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp",
       "sha256": "c7b2dcc6f4bc3d7b45ceb5d4def1703a431264d6230b23afd8def00e7b0b8672",
@@ -65,12 +74,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-start-a-truck-dispatch-business",
-      "file": "src/assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp",
-      "sha256": "3db0e655e5071faaa94e6a093fd002296c14482018153163a28c5128567466c6",
-      "dhash": "0096b27316694600",
-      "sourceUrl": "https://pixabay.com/photos/apple-computer-desk-workspace-1868496/",
-      "sourceId": "1868496",
+      "slug": "factoring-companies-for-owner-operators",
+      "file": "src/assets/images/guide-factoring-companies-for-owner-operators-1600.webp",
+      "sha256": "f5f7305e67f4c7791ae0a763628da6290ca520f69728bb212853195009b763a9",
+      "dhash": "30f0b8e8f29633ec",
+      "sourceUrl": "https://pixabay.com/photos/way-sky-clouds-street-forest-7642285/",
+      "sourceId": "7642285",
       "role": "hero"
     }
   ]
