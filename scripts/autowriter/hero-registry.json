@@ -99,6 +99,15 @@
       "sourceUrl": "https://pixabay.com/photos/home-office-workspace-desk-design-820389/",
       "sourceId": "820389",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-read-a-rate-confirmation",
+      "file": "src/assets/images/guide-how-to-read-a-rate-confirmation-1600.webp",
+      "sha256": "eac734cc355be46deed09c438c2f834db372927376007da6b19558d396e00e1a",
+      "dhash": "c89c9c9c2c4c1c28",
+      "sourceUrl": "https://pixabay.com/photos/woman-women-office-work-business-2773007/",
+      "sourceId": "2773007",
+      "role": "hero"
     }
   ]
 }
