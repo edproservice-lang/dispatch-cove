@@ -20,6 +20,15 @@
       "role": "hero"
     },
     {
+      "slug": "factoring-companies-for-owner-operators",
+      "file": "src/assets/images/guide-factoring-companies-for-owner-operators-1600.webp",
+      "sha256": "f5f7305e67f4c7791ae0a763628da6290ca520f69728bb212853195009b763a9",
+      "dhash": "30f0b8e8f29633ec",
+      "sourceUrl": "https://pixabay.com/photos/way-sky-clouds-street-forest-7642285/",
+      "sourceId": "7642285",
+      "role": "hero"
+    },
+    {
       "slug": "freight-factoring-recourse-vs-non-recourse",
       "file": "src/assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp",
       "sha256": "c9b05b8cc9ba6f5a7b44cdd6f4f1ab5ef122f9af60cf92520624f2bbf5f025e8",
@@ -74,12 +83,12 @@
       "role": "hero"
     },
     {
-      "slug": "factoring-companies-for-owner-operators",
-      "file": "src/assets/images/guide-factoring-companies-for-owner-operators-1600.webp",
-      "sha256": "f5f7305e67f4c7791ae0a763628da6290ca520f69728bb212853195009b763a9",
-      "dhash": "30f0b8e8f29633ec",
-      "sourceUrl": "https://pixabay.com/photos/way-sky-clouds-street-forest-7642285/",
-      "sourceId": "7642285",
+      "slug": "how-to-choose-a-load-board-by-equipment",
+      "file": "src/assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp",
+      "sha256": "f47e962fc712160553b4d984c9605067e2b8df20848ba9c3f951438b538b6d4f",
+      "dhash": "ececf8e8ececccec",
+      "sourceUrl": "https://pixabay.com/photos/truckload-freight-services-9483157/",
+      "sourceId": "9483157",
       "role": "hero"
     }
   ]
