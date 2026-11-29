@@ -44,6 +44,8 @@ for (const file of htmlFiles) {
     const expected = `${host}${urlPath}`;
     if (canonical[1] !== expected) fail(`${urlPath} canonical is ${canonical[1]}, expected ${expected}`);
   }
+  if (!html.includes('rel="alternate" type="application/rss+xml"')) fail(`${urlPath} is missing the RSS alternate link`);
+  if (!html.includes(`${host}/feed.xml`)) fail(`${urlPath} RSS alternate link is not absolute`);
   if (!html.includes('property="og:title"')) fail(`${urlPath} is missing Open Graph title`);
   if (!html.includes('property="og:description"')) fail(`${urlPath} is missing Open Graph description`);
   if (!html.includes('property="og:url"')) fail(`${urlPath} is missing Open Graph URL`);
@@ -230,6 +232,26 @@ for (const [urlPath, html] of pages) {
   if (!locSet.has(loc)) fail(`Page missing from sitemap: ${loc}`);
 }
 if (sitemap.includes("404")) fail("sitemap includes the 404 page");
+
+const feedPath = join(root, "feed.xml");
+if (!statSync(feedPath, { throwIfNoEntry: false })) {
+  fail("feed.xml is missing");
+} else {
+  const feed = readFileSync(feedPath, "utf8");
+  if (!feed.includes('<rss version="2.0"')) fail("feed.xml is not RSS 2.0");
+  if (!feed.includes("<title>Dispatch Cove</title>")) fail("feed.xml is missing the channel title");
+  if (!feed.includes(`<link>${host}/</link>`)) fail("feed.xml is missing the channel link");
+  const feedItems = [...feed.matchAll(/<item>/g)];
+  if (!feedItems.length) fail("feed.xml has no items");
+  if (feedItems.length > 30) fail(`feed.xml has ${feedItems.length} items, expected at most 30`);
+  if (/<link>\//.test(feed)) fail("feed.xml has a relative <link>");
+  if (!feed.includes("<enclosure ") || !feed.includes("<media:content ")) fail("feed.xml is missing hero image tags");
+  if (!feed.includes(`${host}/assets/images/`)) fail("feed.xml is missing absolute image URLs");
+  if (/content:encoded/.test(feed)) fail("feed.xml includes the full article body");
+  if (/(clickrtrckr|clickomundo|treejammer|tricklyn|flatmountains|pixlbonk)\.com/i.test(feed)) {
+    fail("feed.xml contains an affiliate link");
+  }
+}
 
 const AFFILIATE_NOTE = "We may earn a commission if you buy through our links, at no extra cost to you.";
 for (const [urlPath, html] of pages) {

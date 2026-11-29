@@ -6,6 +6,7 @@
   <title>{{ metaTitle or (title ~ " · Dispatch Cove") }}</title>
   <meta name="description" content="{{ description }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" type="application/rss+xml" title="Dispatch Cove" href="{{ site.url }}/feed.xml">
   {% if robots %}<meta name="robots" content="{{ robots }}">{% endif %}
   {% if site.googleSiteVerification %}
   <meta name="google-site-verification" content="{{ site.googleSiteVerification }}">
