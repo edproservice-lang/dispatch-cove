@@ -90,6 +90,15 @@
       "sourceUrl": "https://pixabay.com/photos/truckload-freight-services-9483157/",
       "sourceId": "9483157",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-find-owner-operators-to-dispatch",
+      "file": "src/assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp",
+      "sha256": "6e3d18521806637c854f71c38249a95a93f749e213fa6cfe73d612ee370a7027",
+      "dhash": "7969464e4676d0d1",
+      "sourceUrl": "https://pixabay.com/photos/home-office-workspace-desk-design-820389/",
+      "sourceId": "820389",
+      "role": "hero"
     }
   ]
 }
