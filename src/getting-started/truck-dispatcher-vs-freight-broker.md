@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: "Truck Dispatcher vs Freight Broker: What Is the Difference?"
-metaTitle: "Truck Dispatcher vs Freight Broker: Key Differences Explained"
+metaTitle: "Truck Dispatcher vs Freight Broker: The Differences"
 description: Understand the core differences between a truck dispatcher and freight broker. Learn who they represent, how they get paid, and licensing rules.
 dek: Knowing the difference between a truck dispatcher and a freight broker protects your authority, keeps your compliance clean, and clarifies who handles your freight negotiations.
 silo: getting-started
@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
 ogAlt: A truck dispatcher reviewing load boards and carrier documents in a US office.
 permalink: /getting-started/truck-dispatcher-vs-freight-broker/
+story:
+  slug: truck-dispatcher-vs-freight-broker
+  pages:
+    - id: cover
+      title: "Dispatcher or broker?"
+      text: "They are not the same job, and they are not paid the same way."
+      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      tone: ink
+    - id: who
+      title: "Who you represent"
+      text: "A dispatcher works for the carrier. A broker works between shipper and carrier."
+      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      tone: moss
+    - id: auth
+      title: "Authority is the line"
+      text: "Brokerage generally needs broker authority. Dispatching, as dispatching, does not."
+      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      tone: clay
+    - id: pay
+      title: "How each gets paid"
+      text: "A dispatch fee is usually paid by the carrier. A broker’s margin is built into the rate."
+      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "The difference, the licensing question, and official starting points."
+      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/
     title: How to Become a Truck Dispatcher With No Experience

@@ -17,10 +17,59 @@ heroCaption: "Photo by AymaneJed on Pixabay."
 ogImage: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
 ogAlt: "A person writing notes beside a laptop while planning work at a desk."
 permalink: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/
+story:
+  slug: how-to-become-a-truck-dispatcher-with-no-experience
+  pages:
+    - id: cover
+      title: "You can start without a CDL"
+      text: "The work is booking trucks, not driving them."
+      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      tone: ink
+    - id: work
+      title: "What the job actually is"
+      text: "You book freight for a carrier under a written arrangement."
+      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      tone: moss
+    - id: line
+      title: "Dispatching is not brokerage"
+      text: "The line is who you represent, and whether you need broker authority."
+      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      tone: clay
+    - id: tools
+      title: "The first tools"
+      text: "A load board, a rate confirmation habit, and a clear fee."
+      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "The work, the agreement, and where dispatching ends."
+      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      tone: moss
 related:
+  - href: /getting-started/how-to-start-a-truck-dispatch-business/
+    title: How to start a truck dispatch business
+    note: The office, the agreement, and the tools once you decide to take on trucks.
   - href: /load-boards/dat-vs-truckstop-for-a-new-dispatcher/
     title: DAT vs Truckstop for a new dispatcher
     note: The two load boards you will be asked to learn first.
+  - href: /tools/dispatch-fee/
+    title: Dispatch fee calculator
+    note: See a percentage or a flat weekly fee against the load pay.
   - href: /factoring/freight-factoring-recourse-vs-non-recourse/
     title: Freight factoring, recourse vs non-recourse
     note: How carriers get paid before broker terms come due.

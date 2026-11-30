@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-how-to-read-a-rate-confirmation-1600.webp
 ogAlt: A truck dispatcher auditing a printed freight rate confirmation document at a desk with a laptop.
 permalink: /getting-started/how-to-read-a-rate-confirmation/
+story:
+  slug: how-to-read-a-rate-confirmation
+  pages:
+    - id: cover
+      title: "Read the rate confirmation"
+      text: "It is the document that decides the pay, the miles, and the stops."
+      image: /assets/images/guide-how-to-read-a-rate-confirmation-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher auditing a printed freight rate confirmation document at a desk with a laptop."
+      tone: ink
+    - id: pay
+      title: "Check the money first"
+      text: "Rate, accessorials, and what is or is not included should be on the page."
+      image: /assets/images/guide-how-to-read-a-rate-confirmation-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher auditing a printed freight rate confirmation document at a desk with a laptop."
+      tone: moss
+    - id: miles
+      title: "Then the miles and the clock"
+      text: "Loaded miles, deadhead, and appointment times decide if the load is runnable."
+      image: /assets/images/guide-how-to-read-a-rate-confirmation-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher auditing a printed freight rate confirmation document at a desk with a laptop."
+      tone: clay
+    - id: run
+      title: "Run the numbers"
+      text: "A true rate per mile includes the empty miles back, not only the loaded haul."
+      image: /assets/images/guide-how-to-read-a-rate-confirmation-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher auditing a printed freight rate confirmation document at a desk with a laptop."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "What to check on a rate confirmation before you accept it."
+      image: /assets/images/guide-how-to-read-a-rate-confirmation-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher auditing a printed freight rate confirmation document at a desk with a laptop."
+      tone: moss
 related:
   - href: /compliance/hours-of-service-for-dispatchers/
     title: Hours of Service for Dispatchers

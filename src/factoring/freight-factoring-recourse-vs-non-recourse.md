@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "Freight Factoring, Recourse vs Non-Recourse"
 metaTitle: "Freight Factoring: Recourse vs Non-Recourse"
-description: "Freight factoring advances cash on a delivered invoice. Recourse leaves you responsible if the broker does not pay. Non-recourse shifts some credit risk — if the contract says so."
+description: "Freight factoring advances cash on a delivered invoice. Recourse leaves you liable if the broker does not pay; non-recourse can shift some of that credit risk."
 dek: "Factoring is designed to close the gap between delivery and the broker’s payment terms. The chargeback clause decides who holds the risk when that payment never arrives."
 silo: factoring
 siloName: Factoring
@@ -17,10 +17,56 @@ heroCaption: "Photo by iModDesign on Pixabay."
 ogImage: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
 ogAlt: "A calculator and financial paperwork on a wooden desk."
 permalink: /factoring/freight-factoring-recourse-vs-non-recourse/
+story:
+  slug: freight-factoring-recourse-vs-non-recourse
+  pages:
+    - id: cover
+      title: "Recourse or non-recourse?"
+      text: "The words decide who holds the credit risk if a broker does not pay."
+      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      tone: ink
+    - id: what
+      title: "What factoring does"
+      text: "It advances cash on an eligible delivered invoice, minus a fee in the contract."
+      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      tone: moss
+    - id: rec
+      title: "Recourse leaves you responsible"
+      text: "If the broker does not pay, the invoice can come back to the carrier."
+      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      tone: clay
+    - id: non
+      title: "Non-recourse has exceptions"
+      text: "Many agreements still charge back disputes, short pays, or paperwork problems."
+      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "The difference, and what to read in the chargeback clause."
+      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      tone: moss
 related:
-  - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/
-    title: How to become a truck dispatcher with no experience
-    note: Where dispatch work ends and the carrier’s money begins.
+  - href: /factoring/factoring-companies-for-owner-operators/
+    title: Factoring companies for owner-operators
+    note: What to compare once you understand recourse and non-recourse.
+  - href: /tools/factoring-cost/
+    title: Factoring cost calculator
+    note: Estimate the advance today and the settlement later.
   - href: /load-boards/dat-vs-truckstop-for-a-new-dispatcher/
     title: DAT vs Truckstop for a new dispatcher
     note: Credit and factorability data live on the load boards too.

@@ -158,6 +158,11 @@ export default function (eleventyConfig) {
   };
   eleventyConfig.setLibrary("md", markdown);
 
+  eleventyConfig.addCollection("storyGuides", (api) =>
+    api.getFilteredByTag("guide")
+      .filter((item) => item.data.story && item.data.story.slug && item.data.story.pages)
+      .sort((a, b) => String(a.data.title || "").localeCompare(String(b.data.title || "")))
+  );
   eleventyConfig.addFilter("inSilo", (guides, slug) =>
     (guides || []).filter((post) => post.data.silo === slug)
   );

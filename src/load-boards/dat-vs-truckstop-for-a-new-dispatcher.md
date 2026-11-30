@@ -17,10 +17,59 @@ heroCaption: "Photo by chapay on Pixabay."
 ogImage: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
 ogAlt: "A freight truck traveling on an open highway through open country."
 permalink: /load-boards/dat-vs-truckstop-for-a-new-dispatcher/
+story:
+  slug: dat-vs-truckstop-for-a-new-dispatcher
+  pages:
+    - id: cover
+      title: "DAT or Truckstop?"
+      text: "The two boards most new dispatchers are asked about first."
+      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      tone: ink
+    - id: both
+      title: "Both search for freight"
+      text: "Load search, truck posting, and some form of rate and credit data."
+      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      tone: moss
+    - id: plan
+      title: "The plan is the question"
+      text: "Pricing and features change. Read the current official plan pages."
+      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      tone: clay
+    - id: rate
+      title: "A posted rate is not the true rate"
+      text: "Add deadhead before you treat a board number as what the truck will earn."
+      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "How a new dispatcher uses DAT and Truckstop, not a paid ranking."
+      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/
     title: How to become a truck dispatcher with no experience
     note: The job, the carrier agreement, and where dispatching ends.
+  - href: /load-boards/how-to-choose-a-load-board-by-equipment/
+    title: How to choose a load board by equipment type
+    note: Which board and filters matter once you know the trailer you are booking.
+  - href: /tools/true-rate-per-mile/
+    title: True rate per mile calculator
+    note: Add empty miles to the posted rate before you book.
   - href: /factoring/freight-factoring-recourse-vs-non-recourse/
     title: Freight factoring, recourse vs non-recourse
     note: Why credit and factorability data matter before you book.

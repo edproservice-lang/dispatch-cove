@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
 ogAlt: Semi truck driving on a US highway representing steady freight cash flow.
 permalink: /factoring/factoring-companies-for-owner-operators/
+story:
+  slug: factoring-companies-for-owner-operators
+  pages:
+    - id: cover
+      title: "Comparing factoring companies"
+      text: "The advance and the fee are only the start of the contract."
+      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      tone: ink
+    - id: terms
+      title: "Read the chargeback rules"
+      text: "Recourse, non-recourse, and the exceptions decide who holds the risk."
+      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      tone: moss
+    - id: cost
+      title: "Run the cost on paper"
+      text: "A calculator can show an advance today and a settlement later. It is not a quote."
+      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      tone: clay
+    - id: fit
+      title: "Fit matters more than a logo"
+      text: "Volume minimums, reserves, and which invoices you can factor vary."
+      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "What owner-operators should compare before signing."
+      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      tone: moss
 related:
   - href: /factoring/freight-factoring-recourse-vs-non-recourse/
     title: Freight Factoring, Recourse vs Non-Recourse

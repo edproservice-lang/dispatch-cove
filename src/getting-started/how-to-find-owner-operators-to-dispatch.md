@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: "How to find owner operators to dispatch: Your first clients"
-metaTitle: "How to Find Owner Operators to Dispatch: First Carrier Clients"
+metaTitle: "How to Find Owner Operators to Dispatch"
 description: Learn how to find owner-operators to dispatch, pitch your services, secure your first carrier clients, and build a sustainable independent dispatch business.
 dek: Landing your first carrier clients takes more than a cold call. Here is how independent dispatchers find, vet, and sign owner-operators.
 silo: getting-started
@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
 ogAlt: An independent truck dispatcher reviewing load boards and carrier documents in a home office.
 permalink: /getting-started/how-to-find-owner-operators-to-dispatch/
+story:
+  slug: how-to-find-owner-operators-to-dispatch
+  pages:
+    - id: cover
+      title: "Finding the first trucks"
+      text: "The first carrier clients are the hard part of a new dispatch office."
+      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      tone: ink
+    - id: pitch
+      title: "Pitch the work, not a slogan"
+      text: "Owner-operators care about rates, empty miles, and how you communicate."
+      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      tone: moss
+    - id: agree
+      title: "Get the agreement in writing"
+      text: "A clear arrangement comes before you book the first load."
+      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      tone: clay
+    - id: keep
+      title: "Keep the trucks you win"
+      text: "Reliable booking and honest rates keep a small roster from turning over."
+      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "How to find owner-operators and keep the first clients."
+      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      tone: moss
 related:
   - href: /getting-started/how-to-start-a-truck-dispatch-business/
     title: How to Start a Truck Dispatch Business
