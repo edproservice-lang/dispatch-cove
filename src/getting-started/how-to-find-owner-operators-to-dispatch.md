@@ -7,6 +7,7 @@ description: Learn how to find owner-operators to dispatch, pitch your services,
 dek: Landing your first carrier clients takes more than a cold call. Here is how independent dispatchers find, vet, and sign owner-operators.
 silo: getting-started
 siloName: Getting Started
+authorId: emma-collins
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 6 min read

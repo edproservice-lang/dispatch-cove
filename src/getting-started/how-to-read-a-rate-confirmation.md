@@ -7,6 +7,7 @@ description: Learn how to read a freight rate confirmation line by line. Review 
 dek: A rate confirmation is a legally binding contract between a freight broker and a carrier. Here is how to audit every line before signing.
 silo: getting-started
 siloName: Getting Started
+authorId: emma-collins
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 8 min read

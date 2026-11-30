@@ -7,6 +7,7 @@ description: Learn how much truck dispatchers charge for independent carrier ser
 dek: Discover the typical fee structures independent truck dispatchers use, from percentage-of-load splits to flat weekly rates.
 silo: getting-started
 siloName: Getting Started
+authorId: emma-collins
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 6 min read

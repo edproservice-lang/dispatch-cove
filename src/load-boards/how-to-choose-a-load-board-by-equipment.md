@@ -7,6 +7,7 @@ description: Learn how to choose a load board for box trucks, cargo vans, hotsho
 dek: Matching your equipment to the right freight platform keeps your truck moving and eliminates wasted miles. Here is how to select a load board built for your exact trailer type.
 silo: load-boards
 siloName: Load Boards
+authorId: nate-brooks
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 6 min read

@@ -7,6 +7,7 @@ description: "IFTA quarterly returns are due April 30, July 31, October 31, and 
 dek: "The International Fuel Tax Agreement sets a simple rule: the return and payment are due on the last day of the month after the quarter. When that day is a weekend or legal holiday, the next business day applies."
 silo: compliance
 siloName: Compliance
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-29
 readTime: 9 min read

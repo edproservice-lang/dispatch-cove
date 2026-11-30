@@ -7,6 +7,7 @@ description: Understand the core differences between a truck dispatcher and frei
 dek: Knowing the difference between a truck dispatcher and a freight broker protects your authority, keeps your compliance clean, and clarifies who handles your freight negotiations.
 silo: getting-started
 siloName: Getting Started
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 6 min read

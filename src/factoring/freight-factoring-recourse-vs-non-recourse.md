@@ -7,6 +7,7 @@ description: "Freight factoring advances cash on a delivered invoice. Recourse l
 dek: "Factoring is designed to close the gap between delivery and the broker’s payment terms. The chargeback clause decides who holds the risk when that payment never arrives."
 silo: factoring
 siloName: Factoring
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 9 min read

@@ -7,6 +7,7 @@ description: "DAT and Truckstop are the two load boards a new dispatcher meets f
 dek: "Both boards will let you search freight and post trucks. The useful difference is which rate and credit tools you need in the first months, and which paid plan you can justify."
 silo: load-boards
 siloName: Load Boards
+authorId: nate-brooks
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 8 min read
