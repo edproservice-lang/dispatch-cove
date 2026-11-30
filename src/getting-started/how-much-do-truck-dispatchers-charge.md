@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
 ogAlt: A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office.
 permalink: /getting-started/how-much-do-truck-dispatchers-charge/
+story:
+  slug: how-much-do-truck-dispatchers-charge
+  pages:
+    - id: cover
+      title: "What dispatchers charge"
+      text: "Percentage fees and flat weekly rates are the usual patterns."
+      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      tone: ink
+    - id: pct
+      title: "A percentage of the load"
+      text: "Many offices quote a share of linehaul or gross. The contract decides which."
+      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      tone: moss
+    - id: flat
+      title: "Or a flat weekly fee"
+      text: "Some carriers prefer a fixed weekly number, especially on a small fleet."
+      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      tone: clay
+    - id: run
+      title: "Run the numbers first"
+      text: "A calculator can show a percentage and a weekly fee on the same load."
+      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "How fees are quoted, and what to spell out in writing."
+      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      tone: moss
 related:
   - href: /getting-started/truck-dispatcher-vs-freight-broker/
     title: "Truck Dispatcher vs Freight Broker: What Is the Difference?"

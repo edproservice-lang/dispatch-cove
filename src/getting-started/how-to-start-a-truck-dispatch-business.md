@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
 ogAlt: A truck dispatcher working at a dual-monitor computer setup with maps and load boards.
 permalink: /getting-started/how-to-start-a-truck-dispatch-business/
+story:
+  slug: how-to-start-a-truck-dispatch-business
+  pages:
+    - id: cover
+      title: "Starting a dispatch office"
+      text: "The agreement, the tools, and the first trucks."
+      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      tone: ink
+    - id: agree
+      title: "A written arrangement"
+      text: "You need a clear deal with the carrier whose trucks you will book."
+      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      tone: moss
+    - id: tools
+      title: "Tools before a logo"
+      text: "A load board, a fee structure, and a way to check a rate."
+      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      tone: clay
+    - id: clock
+      title: "The clocks still apply"
+      text: "Hours of service and filing dates sit behind every booked load."
+      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "A 2026 walkthrough of how to start, without income promises."
+      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/
     title: How to Become a Truck Dispatcher With No Experience
@@ -27,6 +70,12 @@ related:
   - href: /load-boards/dat-vs-truckstop-for-a-new-dispatcher/
     title: DAT vs Truckstop for a New Dispatcher
     note: Compare the search tools, rate data, and credit features of the two major load boards every new dispatcher encounters.
+  - href: /factoring/freight-factoring-recourse-vs-non-recourse/
+    title: Freight factoring, recourse vs non-recourse
+    note: How the carriers you dispatch get paid before broker terms come due.
+  - href: /tools/true-rate-per-mile/
+    title: True rate per mile calculator
+    note: Include deadhead before you accept a rate on behalf of a truck.
 toc:
   - id: the-short-answer
     label: The short answer

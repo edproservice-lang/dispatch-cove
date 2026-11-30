@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
+import amphtmlValidator from "amphtml-validator";
 import site from "../src/_data/site.js";
 import indexnow from "../src/_data/indexnow.js";
 
@@ -44,8 +45,11 @@ for (const file of htmlFiles) {
     const expected = `${host}${urlPath}`;
     if (canonical[1] !== expected) fail(`${urlPath} canonical is ${canonical[1]}, expected ${expected}`);
   }
-  if (!html.includes('rel="alternate" type="application/rss+xml"')) fail(`${urlPath} is missing the RSS alternate link`);
-  if (!html.includes(`${host}/feed.xml`)) fail(`${urlPath} RSS alternate link is not absolute`);
+  const isStoryDoc = urlPath.startsWith("/stories/") && urlPath !== "/stories/";
+  if (!isStoryDoc) {
+    if (!html.includes('rel="alternate" type="application/rss+xml"')) fail(`${urlPath} is missing the RSS alternate link`);
+    if (!html.includes(`${host}/feed.xml`)) fail(`${urlPath} RSS alternate link is not absolute`);
+  }
   if (!html.includes('property="og:title"')) fail(`${urlPath} is missing Open Graph title`);
   if (!html.includes('property="og:description"')) fail(`${urlPath} is missing Open Graph description`);
   if (!html.includes('property="og:url"')) fail(`${urlPath} is missing Open Graph URL`);
@@ -90,6 +94,9 @@ for (const required of [
   "/factoring/freight-factoring-recourse-vs-non-recourse/",
   "/compliance/hours-of-service-for-dispatchers/",
   "/compliance/ifta-due-dates/",
+  "/stories/",
+  "/stories/ifta-due-dates/",
+  "/stories/how-to-become-a-truck-dispatcher-with-no-experience/",
 ]) {
   if (!pages.has(required)) fail(`Missing required page ${required}`);
 }
@@ -263,6 +270,70 @@ for (const [urlPath, html] of pages) {
   }
   const noteAt = html.indexOf(AFFILIATE_NOTE);
   if (noteAt > firstOffer) fail(`${urlPath} places the affiliate commission note after the first offer link`);
+}
+
+
+function webpSize(buffer) {
+  const format = buffer.toString("ascii", 12, 16);
+  if (format === "VP8X") {
+    return { width: 1 + buffer.readUIntLE(24, 3), height: 1 + buffer.readUIntLE(27, 3) };
+  }
+  if (format === "VP8 ") {
+    return { width: buffer.readUInt16LE(26) & 0x3fff, height: buffer.readUInt16LE(28) & 0x3fff };
+  }
+  if (format === "VP8L") {
+    const bits = buffer.readUInt32LE(21);
+    return { width: (bits & 0x3fff) + 1, height: ((bits >> 14) & 0x3fff) + 1 };
+  }
+  return null;
+}
+
+const storyDir = join(root, "assets", "images", "stories");
+if (!statSync(storyDir, { throwIfNoEntry: false })?.isDirectory()) {
+  fail("Story poster directory is missing");
+} else {
+  for (const name of readdirSync(storyDir).filter((file) => file.endsWith(".webp"))) {
+    const size = webpSize(readFileSync(join(storyDir, name)));
+    if (!size || size.width < 640 || size.height < 853) {
+      fail(`Story poster ${name} must be at least 640 by 853 pixels`);
+    }
+  }
+}
+
+for (const [urlPath, html] of pages) {
+  if (!urlPath.startsWith("/stories/") || urlPath === "/stories/") continue;
+  if (/rel=["']sponsored["']/i.test(html) || /class="[^"]*affiliate-link/i.test(html)) {
+    fail(`${urlPath} contains an affiliate link`);
+  }
+  if (!html.includes('poster-portrait-src="') || !html.includes('publisher-logo-src="') || !html.includes("<amp-story")) {
+    fail(`${urlPath} is missing required Web Story metadata`);
+  }
+  const storyPages = [...html.matchAll(/<amp-story-page id="([^"]+)"[\s\S]*?<\/amp-story-page>/gi)];
+  if (!storyPages.length) fail(`${urlPath} has no story pages`);
+  for (const page of storyPages) {
+    if (!/<amp-img\b/i.test(page[0])) fail(`${urlPath} story page ${page[1]} has no image`);
+  }
+}
+
+// Web Stories are standalone AMP documents. Pairing them with rel=amphtml
+// on the long-form guide makes Search Console report "amp-story canonical error".
+for (const [urlPath, html] of pages) {
+  if (/rel=["']amphtml["']/i.test(html)) {
+    fail(`${urlPath} has rel=amphtml; Web Stories must not be declared as the AMP version of a guide`);
+  }
+}
+
+const ampValidator = await amphtmlValidator.getInstance();
+for (const [urlPath, html] of pages) {
+  if (!html.includes("<html amp")) continue;
+  const result = ampValidator.validateString(html);
+  if (result.status !== "PASS") {
+    const details = result.errors
+      .filter((error) => error.severity === "ERROR")
+      .map((error) => `line ${error.line}: ${error.message}`)
+      .join("; ");
+    fail(`${urlPath} failed AMP validation (${result.status}): ${details}`);
+  }
 }
 
 if (errors.length) {

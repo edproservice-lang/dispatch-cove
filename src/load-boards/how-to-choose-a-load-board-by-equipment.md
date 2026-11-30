@@ -17,6 +17,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
 ogAlt: A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads.
 permalink: /load-boards/how-to-choose-a-load-board-by-equipment/
+story:
+  slug: how-to-choose-a-load-board-by-equipment
+  pages:
+    - id: cover
+      title: "Choose a board by equipment"
+      text: "The trailer you book changes which freight you will see."
+      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      tone: ink
+    - id: type
+      title: "Start with the equipment"
+      text: "Dry van, flatbed, reefer, and hotshot are not the same search."
+      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      tone: moss
+    - id: board
+      title: "Then look at the board"
+      text: "DAT and Truckstop both search loads, but filters and data differ."
+      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      tone: clay
+    - id: rate
+      title: "Always add the empty miles"
+      text: "A true rate per mile includes deadhead, not only the loaded haul."
+      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "How to pick a load board once you know the equipment."
+      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      tone: moss
 related:
   - href: /load-boards/dat-vs-truckstop-for-a-new-dispatcher/
     title: DAT vs Truckstop for a New Dispatcher
@@ -24,9 +67,9 @@ related:
   - href: /tools/true-rate-per-mile/
     title: True rate per mile calculator
     note: Calculate your true rate per mile after accounting for loaded miles and deadhead.
-  - href: /software/
-    title: Software guides
-    note: Explore digital dispatch tools and management systems designed for small carrier offices.
+  - href: /tools/load-profit/
+    title: Load profit calculator
+    note: See what one load leaves after fuel, fees, and trip costs.
 toc:
   - id: the-short-answer
     label: The short answer

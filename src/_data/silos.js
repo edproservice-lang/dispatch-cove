@@ -89,7 +89,7 @@ export default [
     number: "05",
     summary: "Equipment types, authority, and the checklist around hiring a dispatcher.",
     description:
-      "Guides for U.S. owner-operators and small fleets: hotshot vs dry van dispatch, ELD choices for a new authority, and an insurance checklist when you hire a dispatcher.",
+      "Guides for U.S. owner-operators and small fleets: equipment choices, a new authority, and what to review before you hire a dispatcher.",
     dek: "The carrier side of the relationship: equipment, authority, and the items to review before someone else books your truck.",
     image: "/assets/images/shelf-owner-operators",
     width: 1600,
@@ -118,7 +118,7 @@ export default [
     number: "06",
     summary: "Hours of service, IFTA due dates, and the filings a small carrier cannot miss.",
     description:
-      "Compliance guides for U.S. dispatchers and owner-operators: hours of service when booking a load, IFTA quarterly due dates, and the related filings that keep a small authority in good standing.",
+      "Compliance guides for U.S. dispatchers and owner-operators: hours of service when booking a load, and IFTA quarterly due dates for a small authority.",
     dek: "The clocks and calendars that sit behind a booked load: hours of service for the driver, and the fuel-tax and filing dates for the carrier.",
     image: "/assets/images/shelf-compliance",
     width: 1600,

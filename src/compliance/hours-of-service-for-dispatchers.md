@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "Hours of Service for Dispatchers"
 metaTitle: "Hours of Service for Dispatchers"
-description: "A dispatcher has to book loads a driver can legally run. Here are the federal hours-of-service limits that decide a trip, and a practical check before you accept a rate confirmation."
+description: "A dispatcher has to book loads a driver can legally run. Here are the federal hours-of-service limits and a check to run before you accept a rate confirmation."
 dek: "The posted rate does not matter if the driver cannot legally get there. Hours of service are a booking constraint, not a rule the dispatcher can work around after the fact."
 silo: compliance
 siloName: Compliance
@@ -17,6 +17,49 @@ heroCaption: "Photo by Shashidhara Halady, via Wikimedia Commons, CC BY-SA 4.0."
 ogImage: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
 ogAlt: "Freight trucks parked in a row at a highway lot under a clear sky."
 permalink: /compliance/hours-of-service-for-dispatchers/
+story:
+  slug: hours-of-service-for-dispatchers
+  pages:
+    - id: cover
+      title: "Hours of service, for dispatchers"
+      text: "A rate is only useful if the driver can legally run the trip."
+      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      tone: ink
+    - id: clock
+      title: "The clock is a booking problem"
+      text: "Federal hours-of-service limits decide whether a load fits the day."
+      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      tone: moss
+    - id: check
+      title: "Check before you accept"
+      text: "Miles, appointment times, and remaining hours have to add up."
+      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      tone: clay
+    - id: source
+      title: "Use official rules"
+      text: "This is a practical check, not legal advice. Confirm the current FMCSR."
+      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "The limits that decide a trip, and a check before you book."
+      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/
     title: How to become a truck dispatcher with no experience

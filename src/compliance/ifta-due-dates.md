@@ -1,15 +1,15 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: "IFTA Due Dates"
-metaTitle: "IFTA Due Dates"
-description: "IFTA quarterly returns are due on April 30, July 31, October 31, and January 31, or the next business day after a weekend or legal holiday. Here are the official dates and the 2026–2027 calendar."
+title: "IFTA Due Dates and Filing Deadlines for Dispatchers"
+metaTitle: "IFTA Due Dates and Filing Deadlines for Dispatchers"
+description: "IFTA quarterly returns are due April 30, July 31, October 31, and January 31, or the next business day. Official dates and the 2026–2027 calendar."
 dek: "The International Fuel Tax Agreement sets a simple rule: the return and payment are due on the last day of the month after the quarter. When that day is a weekend or legal holiday, the next business day applies."
 silo: compliance
 siloName: Compliance
 date: 2026-11-26
-updated: 2026-11-26
-readTime: 7 min read
+updated: 2026-11-29
+readTime: 9 min read
 hero: /assets/images/guide-ifta-due-dates
 heroHeight: 900
 heroAlt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
@@ -17,16 +17,59 @@ heroCaption: "Photo by DanTD, via Wikimedia Commons, CC BY-SA 3.0."
 ogImage: /assets/images/guide-ifta-due-dates-1600.webp
 ogAlt: "Trucks at a Flying J travel plaza, including a Pilot tanker under the fuel canopy."
 permalink: /compliance/ifta-due-dates/
+story:
+  slug: ifta-due-dates
+  pages:
+    - id: cover
+      title: "IFTA due dates"
+      text: "Returns are due at the end of the month after the quarter."
+      image: /assets/images/guide-ifta-due-dates-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      tone: ink
+    - id: dates
+      title: "The four standard dates"
+      text: "April 30, July 31, October 31, and January 31 of the next year."
+      image: /assets/images/guide-ifta-due-dates-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      tone: moss
+    - id: weekend
+      title: "Weekends move the last day"
+      text: "If that date is a weekend or legal holiday, the next business day applies."
+      image: /assets/images/guide-ifta-due-dates-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      tone: clay
+    - id: who
+      title: "The carrier files"
+      text: "The license and the return belong to the licensee and the base jurisdiction."
+      image: /assets/images/guide-ifta-due-dates-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "Official dates, the 2026–2027 calendar, and what to have ready."
+      image: /assets/images/guide-ifta-due-dates-1600.webp
+      imageWidth: 1600
+      imageHeight: 900
+      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      tone: moss
 related:
   - href: /compliance/hours-of-service-for-dispatchers/
     title: Hours of service for dispatchers
     note: The other clock a small carrier has to respect on the road.
+  - href: /tools/cost-per-mile/
+    title: Cost per mile calculator
+    note: Turn fuel and other monthly costs into a break-even rate per mile.
   - href: /owner-operators/
     title: Owner-Operators
     note: Authority, equipment, and the filings that come with running your own truck.
-  - href: /compliance/
-    title: Compliance
-    note: This shelf will also cover how to file IFTA, Form 2290, and UCR.
 toc:
   - id: the-short-answer
     label: The short answer
@@ -36,6 +79,12 @@ toc:
     label: 2026 and 2027 dates
   - id: a-return-is-still-due
     label: A return is still due
+  - id: who-files-the-return
+    label: Who files
+  - id: what-to-have-ready-when-the-quarter-closes
+    label: What to have ready
+  - id: how-this-calendar-helps-a-dispatcher
+    label: For dispatchers
   - id: ifta-is-not-irp
     label: IFTA is not IRP
   - id: sources
@@ -111,6 +160,27 @@ How to complete a quarterly return, and the related federal filings such as Form
     decoding="async">
   <figcaption>Photo by Theodoros0, via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
 </figure>
+
+
+## Who files the return
+
+The IFTA license, the decals, and the quarterly return belong to the carrier — the licensee — and are filed with that carrier’s base jurisdiction. IFTA, Inc.’s carrier page is written for that licensee, not for a third-party dispatcher.
+
+A dispatcher may put the due dates on a shared calendar, or gather trip and fuel records if the written arrangement with the carrier says so. The due date does not change because someone else is booking the freight. Who actually signs and submits the return should be clear in that arrangement. This page is general information, not tax or legal advice, and it does not tell you how to complete a return.
+
+## What to have ready when the quarter closes
+
+The reporting period ends on the last day of March, June, September, or December. The return is then due at the end of the following month, or on the next business day when that last day is a weekend or legal holiday. That gap is the time to assemble the records that support the return: miles by jurisdiction, fuel purchases, and the receipts IFTA, Inc. tells carriers to keep.
+
+IFTA, Inc. tells carriers to retain supporting records for at least four years from the return due date or the filing date, whichever is later, and to confirm the complete requirement with the base jurisdiction. Starting that file as the quarter closes is safer than starting it on the due date. You may file earlier; the weekend rule only moves the last day.
+
+Fuel is also a line in a truck’s running costs. If you are looking at what a mile actually costs, use the [cost per mile calculator](/tools/cost-per-mile/). The calculator uses example figures and is not a tax return.
+
+## How this calendar helps a dispatcher
+
+If you dispatch for a small carrier, treat these dates as a planning calendar. A missed IFTA filing can put the license and decals at risk, which can also stop trucks you are trying to book. Put the four standard due dates, and the Monday shifts shown in the 2026–2027 table, on a reminder that the carrier will actually see.
+
+Then send the carrier to their base jurisdiction for the return itself, and to [IFTA, Inc.’s carrier information page](https://www.iftach.org/Carriers/) for the official calendar. Do not treat this guide as a filing packet, and do not treat an IFTA due date as an IRP, Form 2290, or UCR due date.
 
 ## IFTA is not IRP
 

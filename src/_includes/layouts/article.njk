@@ -23,6 +23,7 @@ ogType: article
       <span>Reviewed {{ date | prettyDate }}</span>
     {% endif %}
     <span>{{ readTime }}</span>
+    {% if story and story.slug %}<a class="story-link" href="/stories/{{ story.slug }}/">View as a story</a>{% endif %}
   </p>
   <div class="article-grid">
     <figure class="frame article-hero">
@@ -48,6 +49,21 @@ ogType: article
           <p>{{ item.a }}</p>
         </details>
         {% endfor %}
+      </section>
+      {% endif %}
+      {% set numbers = toolLinks or calculators[silo] %}
+      {% if numbers and numbers.length %}
+      <section class="run-numbers" id="run-the-numbers" aria-labelledby="run-numbers-title">
+        <h2 id="run-numbers-title">Run the numbers</h2>
+        <p>Use a free calculator before you accept a rate or quote a fee. The figures are examples, not a quote or advice.</p>
+        <ul class="related-list">
+          {% for tool in numbers %}
+          <li>
+            <a href="{{ tool.href }}">{{ tool.name }}</a>
+            {% if tool.note %}<p>{{ tool.note }}</p>{% endif %}
+          </li>
+          {% endfor %}
+        </ul>
       </section>
       {% endif %}
       <aside class="author">
@@ -77,6 +93,7 @@ ogType: article
         <li><a href="#{{ item.id }}">{{ item.label }}</a></li>
         {% endfor %}
         {% if faq %}<li><a href="#faq-title">Questions</a></li>{% endif %}
+        {% if (toolLinks or calculators[silo]) and (toolLinks or calculators[silo]).length %}<li><a href="#run-the-numbers">Run the numbers</a></li>{% endif %}
       </ol>
     </nav>
   </div>
