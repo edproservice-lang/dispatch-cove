@@ -1,0 +1,71 @@
+{
+  "timezone": "America/Fortaleza",
+  "start": "2026-12-01",
+  "maxPerAuthorPerDay": 4,
+  "note": "Backfill of existing guides to the author's Facebook Page and Instagram only (not the site page). Quota is 4 articles per author per day across dailyinsightdesk.com and dispatchcove.com combined. Times are America/Fortaleza.",
+  "slots": [
+    {
+      "id": 1,
+      "cron": "17 12 * * *",
+      "localTime": "09:17"
+    },
+    {
+      "id": 2,
+      "cron": "41 15 * * *",
+      "localTime": "12:41"
+    },
+    {
+      "id": 3,
+      "cron": "8 19 * * *",
+      "localTime": "16:08"
+    },
+    {
+      "id": 4,
+      "cron": "53 22 * * *",
+      "localTime": "19:53"
+    }
+  ],
+  "days": {
+    "2026-12-01": {
+      "1": [
+        "freight-factoring-recourse-vs-non-recourse",
+        "dat-vs-truckstop-for-a-new-dispatcher"
+      ],
+      "3": [
+        "hours-of-service-for-dispatchers"
+      ]
+    },
+    "2026-12-02": {
+      "1": [
+        "how-to-become-a-truck-dispatcher-with-no-experience"
+      ],
+      "3": [
+        "ifta-due-dates"
+      ]
+    },
+    "2026-12-03": {
+      "1": [
+        "truck-dispatcher-vs-freight-broker"
+      ],
+      "3": [
+        "how-much-do-truck-dispatchers-charge"
+      ]
+    },
+    "2026-12-04": {
+      "1": [
+        "how-to-start-a-truck-dispatch-business"
+      ],
+      "3": [
+        "factoring-companies-for-owner-operators"
+      ]
+    },
+    "2026-12-05": {
+      "1": [
+        "how-to-find-owner-operators-to-dispatch"
+      ],
+      "3": [
+        "how-to-read-a-rate-confirmation"
+      ]
+    }
+  }
+}
