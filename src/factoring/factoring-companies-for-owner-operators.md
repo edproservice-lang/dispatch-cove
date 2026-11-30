@@ -7,6 +7,7 @@ description: Learn how factoring companies for owner operators work, what fees a
 dek: Cash flow is the lifeblood of any small fleet. Understanding how freight factoring works helps you pick the right partner without locking yourself into bad terms.
 silo: factoring
 siloName: Factoring
+authorId: emma-collins
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 6 min read

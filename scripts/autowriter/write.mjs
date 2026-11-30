@@ -7,6 +7,7 @@ import { execSync, execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import yaml from "js-yaml";
+import { assignAuthor } from "../../src/_data/authors.js";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -1076,6 +1077,7 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
   const fm = {
     layout: "layouts/article.njk", tags: "guide", title: a.title, metaTitle: a.metaTitle, description: a.description, dek: a.dek,
     silo: item.silo, siloName: silo ? silo.name : item.silo, date: TODAY, updated: TODAY, readTime: `${Math.max(4, Math.round(wc / 200))} min read`,
+    authorId: assignAuthor(item.silo, a.slug),
     hero: `/assets/images/guide-${a.slug}`, heroHeight: 900, heroAlt: a.heroAlt, heroCaption: heroCredit.startsWith("Dispatch Cove") ? "Illustration by Dispatch Cove." : `Stock photo: ${heroCredit}`,
     ogImage: `/assets/images/guide-${a.slug}-1600.webp`, ogAlt: a.heroAlt, permalink: `/${item.silo}/${a.slug}/`,
     related: a.related.slice(0, 3), toc, faq: a.faq.map((f) => ({ q: f.q, a: f.a })),
@@ -1264,6 +1266,7 @@ async function writeArticle(item, existing) {
   for (const w of [1600, 800]) {
     await heroSharp(hero.buf, w).toFile(join(imgDir, `guide-${a.slug}-${w}.webp`));
   }
+  await sharp(hero.buf).rotate().resize(1600, Math.round((1600 * 9) / 16), { fit: "cover", position: "attention" }).jpeg({ quality: 84 }).toFile(join(imgDir, `guide-${a.slug}-1600.jpg`));
   await rememberHero({
     slug: a.slug,
     file: join(imgDir, `guide-${a.slug}-1600.webp`),

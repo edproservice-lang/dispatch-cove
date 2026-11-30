@@ -7,6 +7,7 @@ description: Learn how to start a truck dispatch business with this practical, s
 dek: Starting an independent truck dispatch service lets you run your own schedule from home. Here is how to set up your business, attract carriers, and manage loads legally.
 silo: getting-started
 siloName: Getting Started
+authorId: emma-collins
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 6 min read

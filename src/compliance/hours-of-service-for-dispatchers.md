@@ -7,6 +7,7 @@ description: "A dispatcher has to book loads a driver can legally run. Here are 
 dek: "The posted rate does not matter if the driver cannot legally get there. Hours of service are a booking constraint, not a rule the dispatcher can work around after the fact."
 silo: compliance
 siloName: Compliance
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 8 min read

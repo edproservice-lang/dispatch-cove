@@ -7,6 +7,7 @@ description: "You can start dispatching trucks in the U.S. without a CDL. Here i
 dek: "You do not need a CDL to dispatch. You do need a written arrangement with a carrier, a load board, and a clear line between booking trucks and brokering freight."
 silo: getting-started
 siloName: Getting Started
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 9 min read
