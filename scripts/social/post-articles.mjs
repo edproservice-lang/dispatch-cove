@@ -6,7 +6,7 @@
  * Default (push to main): only newly added guide markdown files under src/, and only if
  * they are not already in scripts/social/posted-log.json.
  * Manual: ONLY_SLUGS=slug-a,slug-b node scripts/social/post-articles.mjs
- * Backfill slot: BACKFILL=true BACKFILL_SLOT=1 SKIP_SITE_POSTS=true node scripts/social/post-articles.mjs
+ * Backfill slot: BACKFILL=true BACKFILL_SLOT=1 node scripts/social/post-articles.mjs
  * Dry run: DRY_RUN=true ...
  *
  * Never prints access tokens.
@@ -82,6 +82,7 @@ function localAccounts() {
   const wanted = {
     "Emma Collins": "emma",
     "Nate Brooks": "nate",
+    [site.name]: "site",
   };
   const out = {};
   for (const item of list) {
@@ -102,12 +103,12 @@ function loadAccounts() {
   const local = (process.env.GITHUB_ACTIONS || process.env.CI) ? {} : localAccounts();
   const emma = envAccount("META_EMMA") || local.emma || null;
   const nate = envAccount("META_NATE") || local.nate || null;
-  const siteAcct = envAccount("META_SITE");
+  const siteAcct = envAccount("META_SITE") || local.site || null;
   const ready = (acct) => acct && acct.pageId && acct.token;
   return {
     "emma-collins": ready(emma) ? emma : null,
     "nate-brooks": ready(nate) ? nate : null,
-    site: ready(siteAcct) ? siteAcct : (siteAcct && (siteAcct.pageId || siteAcct.token || siteAcct.igId) ? siteAcct : null),
+    site: ready(siteAcct) ? siteAcct : null,
   };
 }
 

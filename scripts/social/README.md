@@ -11,15 +11,15 @@ These GitHub Actions secrets are already set:
 
 They are Page tokens (they do not expire) for Emma Collins and Nate Brooks. Do not print them.
 
-## Adding the site Facebook Page and Instagram later
+## Site Facebook Page and Instagram
 
-When the site’s own Page and professional Instagram exist, generate a new long-lived user token that includes that Page, extend it in the Access Token Debugger, then exchange it for the Page token (`/me/accounts`). Set these three secrets on this repository and leave the author secrets as they are:
+These GitHub Actions secrets are already set for the Dispatch Cove Page and Instagram (`@dispatchcove`):
 
 - `META_SITE_PAGE_ID`
 - `META_SITE_PAGE_TOKEN`
-- `META_SITE_IG_ID` (Instagram business account id linked to the Page)
+- `META_SITE_IG_ID`
 
-The workflow will start posting each new article to the site Page and Instagram as well. Already-logged author posts are not repeated; a one-off `workflow_dispatch` with the article slug can fill in the site posts for a recent article if needed.
+`social-post.yml` posts each new article to the author’s accounts, then to the site Page and Instagram. Already-logged author posts are not repeated.
 
 ## Manual run
 
@@ -27,4 +27,4 @@ In Actions, run **Post new articles to Facebook and Instagram** and pass one or 
 
 ## Backfill of older guides
 
-Existing guides that were published before auto-posting are queued in `backfill-plan.json`. The **Backfill older articles to Facebook and Instagram** workflow posts them to the author’s Facebook Page and Instagram only (Dispatch Cove has no site Page yet), at four varied times per day in America/Fortaleza: 09:17, 12:41, 16:08, and 19:53. The cap is four articles per author per day across dailyinsightdesk.com and dispatchcove.com combined. The plan starts on 1 December 2026 and the Dispatch backlog finishes on 5 December 2026. Already-logged test posts are skipped.
+Existing guides that were published before auto-posting are queued in `backfill-plan.json`. The **Backfill older articles to Facebook and Instagram** workflow posts each queued Dispatch article to the author’s Facebook Page and Instagram, and to the Dispatch Cove Page and Instagram, at four varied times per day in America/Fortaleza: 09:17, 12:41, 16:08, and 19:53. Author posts are capped at four per author per day across dailyinsightdesk.com and dispatchcove.com combined. Site Page and Instagram posts are capped at about four per day. The plan starts on 1 December 2026 and the Dispatch backlog finishes on 5 December 2026. Already-logged test posts are skipped.

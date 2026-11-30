@@ -786,6 +786,12 @@ h3.recommend-title {
   flex-shrink: 0;
 }
 
+.footer-social {
+  display: flex;
+  gap: 0.9rem;
+  margin: 0.6rem 0 0;
+}
+
 .footer-grid a { color: var(--ink); text-decoration: none; display: inline-block; padding: 0.18rem 0; }
 .footer-grid a:hover { text-decoration: underline; }
 .footer-grid p { margin-top: 0; }
