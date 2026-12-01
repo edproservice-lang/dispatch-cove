@@ -80,7 +80,6 @@ export default [
       "Guides here will cover what a small office actually needs — dispatch boards, invoicing, driver updates, and simple settlements — and where a full TMS starts to pay for itself. Upcoming pieces include tools for a small dispatch office.",
     ],
     soon: [
-      "TMS tools for a small dispatch office",
     ],
   },
   {

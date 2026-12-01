@@ -56,6 +56,24 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-find-owner-operators-to-dispatch",
+      "file": "src/assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp",
+      "sha256": "6e3d18521806637c854f71c38249a95a93f749e213fa6cfe73d612ee370a7027",
+      "dhash": "7969464e4676d0d1",
+      "sourceUrl": "https://pixabay.com/photos/home-office-workspace-desk-design-820389/",
+      "sourceId": "820389",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-read-a-rate-confirmation",
+      "file": "src/assets/images/guide-how-to-read-a-rate-confirmation-1600.webp",
+      "sha256": "eac734cc355be46deed09c438c2f834db372927376007da6b19558d396e00e1a",
+      "dhash": "c89c9c9c2c4c1c28",
+      "sourceUrl": "https://pixabay.com/photos/woman-women-office-work-business-2773007/",
+      "sourceId": "2773007",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-start-a-truck-dispatch-business",
       "file": "src/assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp",
       "sha256": "3db0e655e5071faaa94e6a093fd002296c14482018153163a28c5128567466c6",
@@ -92,21 +110,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-find-owner-operators-to-dispatch",
-      "file": "src/assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp",
-      "sha256": "6e3d18521806637c854f71c38249a95a93f749e213fa6cfe73d612ee370a7027",
-      "dhash": "7969464e4676d0d1",
-      "sourceUrl": "https://pixabay.com/photos/home-office-workspace-desk-design-820389/",
-      "sourceId": "820389",
-      "role": "hero"
-    },
-    {
-      "slug": "how-to-read-a-rate-confirmation",
-      "file": "src/assets/images/guide-how-to-read-a-rate-confirmation-1600.webp",
-      "sha256": "eac734cc355be46deed09c438c2f834db372927376007da6b19558d396e00e1a",
-      "dhash": "c89c9c9c2c4c1c28",
-      "sourceUrl": "https://pixabay.com/photos/woman-women-office-work-business-2773007/",
-      "sourceId": "2773007",
+      "slug": "best-tms-for-owner-operators",
+      "file": "src/assets/images/guide-best-tms-for-owner-operators-1600.webp",
+      "sha256": "d51cbc7fcdeb4cfdd53baba742d5b026fdb8f0d3ab4a4d27fe06190a029f9de8",
+      "dhash": "8e3622420383cfcf",
+      "sourceUrl": "https://pixabay.com/photos/office-work-desk-computer-932926/",
+      "sourceId": "932926",
       "role": "hero"
     }
   ]
