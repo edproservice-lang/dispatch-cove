@@ -18,6 +18,49 @@ heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-best-tms-for-owner-operators-1600.webp
 ogAlt: An independent truck dispatcher reviewing load details on a computer screen in a home office.
 permalink: /software/best-tms-for-owner-operators/
+story:
+  slug: best-tms-for-owner-operators
+  pages:
+    - id: cover
+      title: "Choosing a TMS"
+      text: "The right system keeps load boards, rate cons, and invoices in one place."
+      image: /assets/images/stories/best-tms-for-owner-operators/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A laptop, notebook, and pen on a wooden desk."
+      tone: ink
+    - id: needs
+      title: "Start with the office"
+      text: "You need intake, a dispatch board, and clean records—not enterprise extras."
+      image: /assets/images/stories/best-tms-for-owner-operators/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Hands typing on a laptop at a small office desk."
+      tone: moss
+    - id: test
+      title: "Test the real work"
+      text: "Upload a rate confirmation and see if the load appears without retyping."
+      image: /assets/images/stories/best-tms-for-owner-operators/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A person reviewing printed documents next to a laptop."
+      tone: clay
+    - id: check
+      title: "Check before you commit"
+      text: "Ask how documents, tracking, and invoicing work before you move your data."
+      image: /assets/images/stories/best-tms-for-owner-operators/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A to-do notepad and pen ready for a checklist."
+      tone: ink
+    - id: read
+      title: "Read the full guide"
+      text: "Criteria, a checklist, and how a small office should compare tools."
+      image: /assets/images/stories/best-tms-for-owner-operators/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Semi-trucks traveling on a two-lane highway."
+      tone: moss
 related:
   - href: /software/
     title: Software guides

@@ -53,6 +53,13 @@ function requiredTerms(query) {
 // Different, on-topic photo searches for each existing story slide.
 // First query is preferred; later ones are fallbacks.
 const QUERIES = {
+  "best-tms-for-owner-operators": [
+    ["dispatcher computer office", "logistics laptop desk", "home office dual monitor"],
+    ["small office desk computer", "home office paperwork laptop", "organized work desk laptop"],
+    ["reviewing document computer", "hands document laptop desk", "business paperwork laptop"],
+    ["checklist paper pen desk", "to do list notebook office", "business checklist documents"],
+    ['"semi truck" highway', "eighteen wheeler interstate", "freight truck american highway"],
+  ],
   "hours-of-service-for-dispatchers": [
     ["semi truck highway dusk", "american truck road", "freight truck interstate"],
     ["semi truck dashboard gauges", "truck instrument cluster", "simple office wall clock"],
