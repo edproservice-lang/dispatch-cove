@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "What dispatchers charge"
       text: "Percentage fees and flat weekly rates are the usual patterns."
-      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      image: /assets/images/stories/how-much-do-truck-dispatchers-charge/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A calculator and pen used to figure dispatch fees."
       tone: ink
     - id: pct
       title: "A percentage of the load"
       text: "Many offices quote a share of linehaul or gross. The contract decides which."
-      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      image: /assets/images/stories/how-much-do-truck-dispatchers-charge/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A desktop calculator used to figure a dispatch fee."
       tone: moss
     - id: flat
       title: "Or a flat weekly fee"
       text: "Some carriers prefer a fixed weekly number, especially on a small fleet."
-      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      image: /assets/images/stories/how-much-do-truck-dispatchers-charge/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A weekly planner and calendar on a desk."
       tone: clay
     - id: run
       title: "Run the numbers first"
       text: "A calculator can show a percentage and a weekly fee on the same load."
-      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      image: /assets/images/stories/how-much-do-truck-dispatchers-charge/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A handwritten accounting ledger with columns of figures."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "How fees are quoted, and what to spell out in writing."
-      image: /assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier agreements on dual computer monitors in a bright office."
+      image: /assets/images/stories/how-much-do-truck-dispatchers-charge/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A dispatcher at a desk with computer monitors."
       tone: moss
 related:
   - href: /getting-started/truck-dispatcher-vs-freight-broker/

@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Comparing factoring companies"
       text: "The advance and the fee are only the start of the contract."
-      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      image: /assets/images/stories/factoring-companies-for-owner-operators/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A calculator, glasses, and a phone on an office desk."
       tone: ink
     - id: terms
       title: "Read the chargeback rules"
       text: "Recourse, non-recourse, and the exceptions decide who holds the risk."
-      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      image: /assets/images/stories/factoring-companies-for-owner-operators/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A printed contract and a pen on a desk."
       tone: moss
     - id: cost
       title: "Run the cost on paper"
       text: "A calculator can show an advance today and a settlement later. It is not a quote."
-      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      image: /assets/images/stories/factoring-companies-for-owner-operators/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A notebook and pen on a desk used to work out factoring costs."
       tone: clay
     - id: fit
       title: "Fit matters more than a logo"
       text: "Volume minimums, reserves, and which invoices you can factor vary."
-      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      image: /assets/images/stories/factoring-companies-for-owner-operators/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A laptop open on a clean office desk."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "What owner-operators should compare before signing."
-      image: /assets/images/guide-factoring-companies-for-owner-operators-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "Semi truck driving on a US highway representing steady freight cash flow."
+      image: /assets/images/stories/factoring-companies-for-owner-operators/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A blue semi-truck facing the camera in a yard."
       tone: moss
 related:
   - href: /factoring/freight-factoring-recourse-vs-non-recourse/

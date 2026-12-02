@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "You can start without a CDL"
       text: "The work is booking trucks, not driving them."
-      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      image: /assets/images/stories/how-to-become-a-truck-dispatcher-with-no-experience/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A laptop on a home-office desk."
       tone: ink
     - id: work
       title: "What the job actually is"
       text: "You book freight for a carrier under a written arrangement."
-      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      image: /assets/images/stories/how-to-become-a-truck-dispatcher-with-no-experience/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "An office desk with a computer, notes, and a calculator."
       tone: moss
     - id: line
       title: "Dispatching is not brokerage"
       text: "The line is who you represent, and whether you need broker authority."
-      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      image: /assets/images/stories/how-to-become-a-truck-dispatcher-with-no-experience/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A workspace with a computer and office shelves."
       tone: clay
     - id: tools
       title: "The first tools"
       text: "A load board, a rate confirmation habit, and a clear fee."
-      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      image: /assets/images/stories/how-to-become-a-truck-dispatcher-with-no-experience/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A simple work desk with a laptop and notebook."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "The work, the agreement, and where dispatching ends."
-      image: /assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A person writing notes beside a laptop, the everyday desk work of a truck dispatcher booking freight"
+      image: /assets/images/stories/how-to-become-a-truck-dispatcher-with-no-experience/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A desk with more than one computer monitor."
       tone: moss
 related:
   - href: /getting-started/how-to-start-a-truck-dispatch-business/

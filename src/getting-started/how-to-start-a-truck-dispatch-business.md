@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Starting a dispatch office"
       text: "The agreement, the tools, and the first trucks."
-      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      image: /assets/images/stories/how-to-start-a-truck-dispatch-business/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A typewriter and notebook on a desk in a home office."
       tone: ink
     - id: agree
       title: "A written arrangement"
       text: "You need a clear deal with the carrier whose trucks you will book."
-      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      image: /assets/images/stories/how-to-start-a-truck-dispatch-business/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A close-up of a hand signing a written contract."
       tone: moss
     - id: tools
       title: "Tools before a logo"
       text: "A load board, a fee structure, and a way to check a rate."
-      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      image: /assets/images/stories/how-to-start-a-truck-dispatch-business/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A notebook and pencil on an office desk."
       tone: clay
     - id: clock
       title: "The clocks still apply"
       text: "Hours of service and filing dates sit behind every booked load."
-      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      image: /assets/images/stories/how-to-start-a-truck-dispatch-business/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A large analog clock on a city building."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "A 2026 walkthrough of how to start, without income promises."
-      image: /assets/images/guide-how-to-start-a-truck-dispatch-business-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher working at a dual-monitor computer setup with maps and load boards."
+      image: /assets/images/stories/how-to-start-a-truck-dispatch-business/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A small team meeting around an office table."
       tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/

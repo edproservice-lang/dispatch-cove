@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Hours of service, for dispatchers"
       text: "A rate is only useful if the driver can legally run the trip."
-      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      image: /assets/images/stories/hours-of-service-for-dispatchers/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Semi-trucks parked along a highway rest area."
       tone: ink
     - id: clock
       title: "The clock is a booking problem"
       text: "Federal hours-of-service limits decide whether a load fits the day."
-      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      image: /assets/images/stories/hours-of-service-for-dispatchers/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A truck cab interior with analog dashboard gauges and a steering wheel."
       tone: moss
     - id: check
       title: "Check before you accept"
       text: "Miles, appointment times, and remaining hours have to add up."
-      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      image: /assets/images/stories/hours-of-service-for-dispatchers/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A dispatcher working at a computer in an office."
       tone: clay
     - id: source
       title: "Use official rules"
       text: "This is a practical check, not legal advice. Confirm the current FMCSR."
-      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      image: /assets/images/stories/hours-of-service-for-dispatchers/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A clipboard and documents on an office desk."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "The limits that decide a trip, and a check before you book."
-      image: /assets/images/guide-hours-of-service-for-dispatchers-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A row of freight trucks parked at a lot under a clear sky, the kind of legal rest a driver needs when hours of service run out"
+      image: /assets/images/stories/hours-of-service-for-dispatchers/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Trucks traveling in traffic on a highway."
       tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/

@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "DAT or Truckstop?"
       text: "The two boards most new dispatchers are asked about first."
-      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      image: /assets/images/stories/dat-vs-truckstop-for-a-new-dispatcher/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A person typing on a laptop at an office desk."
       tone: ink
     - id: both
       title: "Both search for freight"
       text: "Load search, truck posting, and some form of rate and credit data."
-      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      image: /assets/images/stories/dat-vs-truckstop-for-a-new-dispatcher/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Hands typing on a laptop while reviewing a data table."
       tone: moss
     - id: plan
       title: "The plan is the question"
       text: "Pricing and features change. Read the current official plan pages."
-      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      image: /assets/images/stories/dat-vs-truckstop-for-a-new-dispatcher/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "An open notebook and pencil on a paper map."
       tone: clay
     - id: rate
       title: "A posted rate is not the true rate"
       text: "Add deadhead before you treat a board number as what the truck will earn."
-      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      image: /assets/images/stories/dat-vs-truckstop-for-a-new-dispatcher/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A calculator and notepad on a desk beside a laptop."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "How a new dispatcher uses DAT and Truckstop, not a paid ranking."
-      image: /assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A freight truck on an open highway, the kind of lane a dispatcher searches on a load board"
+      image: /assets/images/stories/dat-vs-truckstop-for-a-new-dispatcher/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A semi-truck driving along a mountain highway."
       tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/

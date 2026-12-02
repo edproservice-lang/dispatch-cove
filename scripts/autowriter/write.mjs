@@ -1,4 +1,4 @@
-// Dispatch Cove autowriter: writes N guides with Gemini (primary) and Groq (fallback). Web Stories are disabled.
+// Dispatch Cove autowriter: writes N guides with Gemini (primary) and Groq (fallback). Web Stories are enabled (7 unique images per story).
 // Usage: GEMINI_API_KEY=... GROQ_API_KEY=... node scripts/autowriter/write.mjs [count]
 // FORCE_PROVIDER=groq|gemini skips the other writer (for tests).
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
@@ -29,15 +29,13 @@ const FORCE_PROVIDER = (process.env.FORCE_PROVIDER || "").trim().toLowerCase();
 const GROQ_TPM = Math.max(1000, Number(process.env.GROQ_TPM || 8000) || 8000);
 const GROQ_RATE_BUDGET_MS = Math.max(30_000, Number(process.env.GROQ_RATE_BUDGET_MS || 180_000) || 180_000);
 const UA = "DispatchCoveBot/1.0 (+https://dispatchcove.com/contact/)";
-const ENABLE_STORIES = false;
+const ENABLE_STORIES = true;
 const TEST_PIXABAY = process.argv[2] === "--test-pixabay";
 function loadPixabayKey() {
   const fromEnv = (process.env.PIXABAY_API_KEY || "").trim();
   if (fromEnv) return fromEnv;
-  if (TEST_PIXABAY) {
-    const p = join(process.env.HOME || "", ".secrets", "pixabay_api_key");
-    if (existsSync(p)) return readFileSync(p, "utf8").trim();
-  }
+  const p = join(process.env.HOME || "", ".secrets", "pixabay_api_key");
+  if (existsSync(p)) return readFileSync(p, "utf8").trim();
   return "";
 }
 const PIXABAY = loadPixabayKey();
@@ -667,11 +665,12 @@ ${toolNudge} Calculator pages live under /tools/ and count toward the 3-6 intern
 5. FAQ: 4-6 real questions people search, answers 2-4 sentences.
 5b. STYLE: US spelling (color, not colour). Named agencies, load boards, and official tools are fine when they are the subject. Do not invent brands. Do not copy the product facts word for word; paraphrase briefly and let the product box carry the details. Only attribute a claim to a source if that page is specifically about it; otherwise state general advice without attribution. Internal links must read naturally: if a target is only loosely related, write a short bridging sentence that gives the reader a real reason to click.
 5c. ADVICE: this is general information, not legal, tax, insurance, or financial advice. Do not claim the guide is advice of that kind, and do not invent deadlines, tax rates, penalties, coverage outcomes, or case results. When you mention rules or filings, point readers to the official source and, if a decision is at stake, to a qualified professional or their base jurisdiction.
-6. "related": choose the 3 most related existing articles (href from the list) with a one-sentence note on why.
-7. Mid-article photo: do not put any image, figure, or HTML in the body (the publisher inserts one photo later). Set "midImageSection" to the exact H2 text of a practical how-to section near the middle (not "The short answer", not pros/cons, not "who it's ideal for" or "who it is for"). Set "midImageQuery" to a 2-4 word stock-photo search for a real scene that illustrates that section (no brand names, no text in the scene). Set "midImageAlt" to one descriptive sentence for that photo that naturally includes the target keyword.
+6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene from U.S. trucking or a dispatch office, no brand names, no logos, no text in the scene) and alt text describing that scene. Every card must have a different imageQuery so the publisher can fetch a different photo for each slide. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'}
+7. "related": choose the 3 most related existing articles (href from the list) with a one-sentence note on why.
+8. Mid-article photo: do not put any image, figure, or HTML in the body (the publisher inserts one photo later). Set "midImageSection" to the exact H2 text of a practical how-to section near the middle (not "The short answer", not pros/cons, not "who it's ideal for" or "who it is for"). Set "midImageQuery" to a 2-4 word stock-photo search for a real scene that illustrates that section (no brand names, no text in the scene). Set "midImageAlt" to one descriptive sentence for that photo that naturally includes the target keyword.
 
 Return ONLY JSON with this shape:
-{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}]}
+{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
 ${feedback ? `\nYOUR PREVIOUS DRAFT FAILED THESE CHECKS. Fix every one:\n- ${feedback.join("\n- ")}\n` : ""}`;
 }
 
@@ -1092,7 +1091,7 @@ CRITICAL FOR THIS DRAFT:
 - The "body" field MUST be 1,350-1,650 words of markdown. Count the words before you return. A short body will be rejected.
 - Do not put "## Sources", "## FAQ", or "## Frequently asked questions" in the body; those belong in the faq and sources JSON fields.
 - Include at least one ### heading, 5+ ## sections, and open with "## The short answer" followed by a 40-60 word paragraph.
-- "faq" must have 4-6 items as a top-level JSON field (not a body section). Do not include a story field.
+- "faq" must have 4-6 items and "story" must have exactly 7 cards as top-level JSON fields (not body sections).
 - "description" must be 140-160 characters.
 - If a product is provided, include the exact {% product "..." %} line once and at least two in-sentence affiliate Markdown CTAs.
 - Include 3-6 in-sentence internal links to existing article URLs from the list.
@@ -1141,8 +1140,8 @@ async function repairDraft(a, errs, item, existing, provider) {
   const prompt = `You previously wrote a Dispatch Cove article as JSON. It failed these quality checks:
 - ${errs.join("\n- ")}
 
-Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related).
-Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and ${/^https?:\/\//i.test(String(PRODUCTS[item.product]?.href || "")) ? `in-sentence CTAs to ${PRODUCTS[item.product].href}.` : "no link to the product (it has no affiliate URL yet): do not add any URL for it."}` : "Do not add a product shortcode."}
+Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story).
+Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards, each with a different imageQuery. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and ${/^https?:\/\//i.test(String(PRODUCTS[item.product]?.href || "")) ? `in-sentence CTAs to ${PRODUCTS[item.product].href}.` : "no link to the product (it has no affiliate URL yet): do not add any URL for it."}` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 
 PREVIOUS JSON:
