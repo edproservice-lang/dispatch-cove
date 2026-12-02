@@ -8,7 +8,7 @@ The GitHub Action `.github/workflows/daily-articles.yml` runs every day at 12:17
 GEMINI_API_KEY=... GROQ_API_KEY=... PIXABAY_API_KEY=... node scripts/autowriter/write.mjs 1
 ```
 
-Web Stories are disabled for this site (`ENABLE_STORIES = false`). Affiliate URLs in `src/_data/products.js` are marked TODO until the applications are approved; the writer must not invent offer links. The site inserts the affiliate disclosure before the first offer link. The insurance checklist topic is an explainer, not advice.
+Web Stories are enabled (`ENABLE_STORIES = true`). Each new guide gets a 7-card Web Story with a different photo on every slide (Pixabay first, then other free stock). Existing stories can be backfilled with `node scripts/autowriter/fill-story-images.mjs`. The Pixabay key is read from `PIXABAY_API_KEY` or `~/.secrets/pixabay_api_key`. Affiliate URLs in `src/_data/products.js` are marked TODO until the applications are approved; the writer must not invent offer links. The site inserts the affiliate disclosure before the first offer link. The insurance checklist topic is an explainer, not advice.
 
 ## SEO strategy and the queue (added 2026-11-28)
 

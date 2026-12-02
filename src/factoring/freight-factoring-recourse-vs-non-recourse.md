@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Recourse or non-recourse?"
       text: "The words decide who holds the credit risk if a broker does not pay."
-      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      image: /assets/images/stories/freight-factoring-recourse-vs-non-recourse/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Paper files and documents stacked on a desk."
       tone: ink
     - id: what
       title: "What factoring does"
       text: "It advances cash on an eligible delivered invoice, minus a fee in the contract."
-      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      image: /assets/images/stories/freight-factoring-recourse-vs-non-recourse/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A calculator resting on invoice paperwork."
       tone: moss
     - id: rec
       title: "Recourse leaves you responsible"
       text: "If the broker does not pay, the invoice can come back to the carrier."
-      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      image: /assets/images/stories/freight-factoring-recourse-vs-non-recourse/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A pen signing the signature line of a contract."
       tone: clay
     - id: non
       title: "Non-recourse has exceptions"
       text: "Many agreements still charge back disputes, short pays, or paperwork problems."
-      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      image: /assets/images/stories/freight-factoring-recourse-vs-non-recourse/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A close look at printed contract pages."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "The difference, and what to read in the chargeback clause."
-      image: /assets/images/guide-freight-factoring-recourse-vs-non-recourse-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A calculator and financial documents on a desk, standing in for the invoice work behind freight factoring"
+      image: /assets/images/stories/freight-factoring-recourse-vs-non-recourse/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A person at an office desk reviewing paperwork."
       tone: moss
 related:
   - href: /factoring/factoring-companies-for-owner-operators/

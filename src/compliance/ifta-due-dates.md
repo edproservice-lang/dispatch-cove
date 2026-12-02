@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "IFTA due dates"
       text: "Returns are due at the end of the month after the quarter."
-      image: /assets/images/guide-ifta-due-dates-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      image: /assets/images/stories/ifta-due-dates/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A spiral desk calendar with a pen marking a date."
       tone: ink
     - id: dates
       title: "The four standard dates"
       text: "April 30, July 31, October 31, and January 31 of the next year."
-      image: /assets/images/guide-ifta-due-dates-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      image: /assets/images/stories/ifta-due-dates/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A laptop and an open planner on a desk."
       tone: moss
     - id: weekend
       title: "Weekends move the last day"
       text: "If that date is a weekend or legal holiday, the next business day applies."
-      image: /assets/images/guide-ifta-due-dates-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      image: /assets/images/stories/ifta-due-dates/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A printed calendar open on a desk."
       tone: clay
     - id: who
       title: "The carrier files"
       text: "The license and the return belong to the licensee and the base jurisdiction."
-      image: /assets/images/guide-ifta-due-dates-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      image: /assets/images/stories/ifta-due-dates/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A tanker semi-truck parked at a fuel island with mountains in the background."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "Official dates, the 2026–2027 calendar, and what to have ready."
-      image: /assets/images/guide-ifta-due-dates-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A Pilot tanker and other trucks at a Flying J travel plaza, the kind of diesel stop that shows up on an IFTA fuel receipt"
+      image: /assets/images/stories/ifta-due-dates/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A hand holding a fuel nozzle while refueling a vehicle."
       tone: moss
 related:
   - href: /compliance/hours-of-service-for-dispatchers/

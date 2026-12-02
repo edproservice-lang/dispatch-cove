@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Dispatcher or broker?"
       text: "They are not the same job, and they are not paid the same way."
-      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      image: /assets/images/stories/truck-dispatcher-vs-freight-broker/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A person working on a laptop in an office."
       tone: ink
     - id: who
       title: "Who you represent"
       text: "A dispatcher works for the carrier. A broker works between shipper and carrier."
-      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      image: /assets/images/stories/truck-dispatcher-vs-freight-broker/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A business call on a mobile phone."
       tone: moss
     - id: auth
       title: "Authority is the line"
       text: "Brokerage generally needs broker authority. Dispatching, as dispatching, does not."
-      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      image: /assets/images/stories/truck-dispatcher-vs-freight-broker/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A rubber stamp and ink pad on an office desk."
       tone: clay
     - id: pay
       title: "How each gets paid"
       text: "A dispatch fee is usually paid by the carrier. A broker’s margin is built into the rate."
-      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      image: /assets/images/stories/truck-dispatcher-vs-freight-broker/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A printed check and payment document."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "The difference, the licensing question, and official starting points."
-      image: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A truck dispatcher reviewing load boards and carrier documents in a US office."
+      image: /assets/images/stories/truck-dispatcher-vs-freight-broker/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A semi-truck on the road."
       tone: moss
 related:
   - href: /getting-started/how-to-become-a-truck-dispatcher-with-no-experience/

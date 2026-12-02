@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Finding the first trucks"
       text: "The first carrier clients are the hard part of a new dispatch office."
-      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      image: /assets/images/stories/how-to-find-owner-operators-to-dispatch/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A yellow semi-truck with a dry van trailer parked in a lot."
       tone: ink
     - id: pitch
       title: "Pitch the work, not a slogan"
       text: "Owner-operators care about rates, empty miles, and how you communicate."
-      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      image: /assets/images/stories/how-to-find-owner-operators-to-dispatch/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Two people talking across a desk in an office."
       tone: moss
     - id: agree
       title: "Get the agreement in writing"
       text: "A clear arrangement comes before you book the first load."
-      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      image: /assets/images/stories/how-to-find-owner-operators-to-dispatch/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Hands signing a business agreement with a pen."
       tone: clay
     - id: keep
       title: "Keep the trucks you win"
       text: "Reliable booking and honest rates keep a small roster from turning over."
-      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      image: /assets/images/stories/how-to-find-owner-operators-to-dispatch/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A driver’s hand on a truck steering wheel."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "How to find owner-operators and keep the first clients."
-      image: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "An independent truck dispatcher reviewing load boards and carrier documents in a home office."
+      image: /assets/images/stories/how-to-find-owner-operators-to-dispatch/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "Trucks and traffic crossing a highway bridge."
       tone: moss
 related:
   - href: /getting-started/how-to-start-a-truck-dispatch-business/

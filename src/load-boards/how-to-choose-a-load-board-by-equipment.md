@@ -24,42 +24,42 @@ story:
     - id: cover
       title: "Choose a board by equipment"
       text: "The trailer you book changes which freight you will see."
-      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      image: /assets/images/stories/how-to-choose-a-load-board-by-equipment/p1.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A white box truck parked outdoors under a night sky."
       tone: ink
     - id: type
       title: "Start with the equipment"
       text: "Dry van, flatbed, reefer, and hotshot are not the same search."
-      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      image: /assets/images/stories/how-to-choose-a-load-board-by-equipment/p2.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A flatbed truck carrying a load of pipe and cargo."
       tone: moss
     - id: board
       title: "Then look at the board"
       text: "DAT and Truckstop both search loads, but filters and data differ."
-      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      image: /assets/images/stories/how-to-choose-a-load-board-by-equipment/p3.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "People reviewing papers and devices around an office table."
       tone: clay
     - id: rate
       title: "Always add the empty miles"
       text: "A true rate per mile includes deadhead, not only the loaded haul."
-      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      image: /assets/images/stories/how-to-choose-a-load-board-by-equipment/p4.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "An open stretch of highway representing empty miles."
       tone: ink
     - id: read
       title: "Read the full guide"
       text: "How to pick a load board once you know the equipment."
-      image: /assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp
-      imageWidth: 1600
-      imageHeight: 900
-      alt: "A box truck parked at a warehouse loading dock while a dispatcher reviews freight loads."
+      image: /assets/images/stories/how-to-choose-a-load-board-by-equipment/p5.webp
+      imageWidth: 720
+      imageHeight: 960
+      alt: "A semi-truck in a parking lot among other trucks."
       tone: moss
 related:
   - href: /load-boards/dat-vs-truckstop-for-a-new-dispatcher/
