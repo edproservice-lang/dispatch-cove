@@ -102,6 +102,8 @@ faq:
     a: On day one, a computer, a phone, email, a PDF tool, and a load-board login will get work done. A transportation management system starts to matter when you are tracking several trucks, invoices, and documents at once. Tools built for a small office, such as Truxello or TMSDASH, are designed for that stage.
   - q: How do independent dispatchers usually charge?
     a: Common structures are a percentage of the load, a weekly or monthly flat fee, or a mix of the two. The rate, what is included (booking, check calls, invoicing, factoring paperwork), and how unpaid or cancelled loads are handled belong in a written agreement. There is no official standard fee.---
+  - q: "Can I work as a truck dispatcher from home with no experience?"
+    a: "Yes. Many independent dispatchers work remotely with a phone, a laptop, load board access, and a written agreement with each carrier. Start with one or two owner-operators, learn to read a rate confirmation, and track every load with a simple system."
 
 ---
 ## The short answer

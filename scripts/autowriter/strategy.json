@@ -59,6 +59,20 @@
    "pillar": "mc-number",
    "affiliates": [],
    "intent": "informational"
+  },
+  "dispatcher-income": {
+   "name": "Dispatcher income and training",
+   "silo": "getting-started",
+   "pillar": "dispatcher-salary",
+   "affiliates": [],
+   "intent": "informational"
+  },
+  "hours-of-service-basics": {
+   "name": "Hours-of-service basics",
+   "silo": "compliance",
+   "pillar": "hos-70-hour",
+   "affiliates": [],
+   "intent": "informational"
   }
  },
  "refill": {

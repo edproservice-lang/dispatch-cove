@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: Choosing the Best TMS for Owner Operators and Dispatchers
 metaTitle: "Best TMS for Owner Operators: Software Selection Guide"
-description: Discover how to choose the best TMS for owner operators and small dispatch offices. Learn key features, workflows, and tools to streamline your freight operations.
+description: "How to choose the best TMS for owner operators and small dispatch offices: the features, workflows and tools that matter for your freight operation."
 dek: Running a small fleet or independent dispatch office means juggling load boards, rate confirmations, and billing. Finding the right software keeps your trucks moving without drowning you in paperwork.
 silo: software
 siloName: Software
