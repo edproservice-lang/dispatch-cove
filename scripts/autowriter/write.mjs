@@ -98,8 +98,14 @@ function linkablePages() {
 function suggestedTools(item) {
   const hay = `${item.topic || ""} ${item.keyword || ""} ${item.slug || ""} ${item.id || ""}`.toLowerCase();
   const out = [];
-  if (/rate per mile|deadhead|negotiat(?:e|ing) (?:freight )?rates|cost per mile|true rate/.test(hay)) {
+  if (/rate per mile|deadhead|negotiat(?:e|ing) (?:freight )?rates|cost per mile|true rate|break-even/.test(hay)) {
     out.push("/tools/true-rate-per-mile/");
+  }
+  if (/cost per mile|break-even|true rate/.test(hay)) {
+    out.push("/tools/cost-per-mile/");
+  }
+  if (/load profit|deadhead|cost per mile|true rate|negotiat(?:e|ing) (?:freight )?rates/.test(hay)) {
+    out.push("/tools/load-profit/");
   }
   if (/dispatch fee|how much do truck dispatchers charge|how dispatch services charge|percentage vs flat|flat-fee dispatcher|dispatch and factoring fees/.test(hay)) {
     out.push("/tools/dispatch-fee/");
@@ -713,7 +719,7 @@ function insertMidImage(body, figure, headingHint) {
   const rest = body.slice(at);
   const lead = rest.match(/^\n+(?:\{%[\s\S]*?%\}[ \t]*\n+|[^#\n][^\n]*(?:\n(?!## |### |$)[^\n]*)*\n*)/);
   if (lead) at += lead[0].length;
-  return `${body.slice(0, at).replace(/\n*$/, "\n\n")}${figure}\n${body.slice(at).replace(/^\n*/, "")}`;
+  return `${body.slice(0, at).replace(/\n*$/, "\n\n")}${figure}\n\n${body.slice(at).replace(/^\n*/, "")}`;
 }
 function producerMidPath(product) {
   if (!product) return "";
