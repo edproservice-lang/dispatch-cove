@@ -101,6 +101,10 @@ faq:
     a: Not under every program. Some factors let you choose which invoices to submit, and some accounts have no monthly minimum volume. Others expect more of your receivables. Spot factoring can be useful for a new authority; a full-schedule account can be simpler once volume is steady. The agreement should say which model you are in.
   - q: Should a dispatcher choose the factor for the carrier?
     a: A dispatcher can help gather quotes and paperwork, but the carrier is the one signing the agreement and living with the fees and chargebacks. Disclose any referral relationship you have with a factor, and do not steer a client toward a contract you have not read.---
+  - q: "What is non-recourse freight factoring?"
+    a: "In non-recourse factoring, the factor typically takes on the credit risk if a broker or shipper cannot pay because of insolvency, under the terms of your agreement. Disputes, paperwork errors, and other exclusions are usually still charged back, so read the contract."
+  - q: "Is non-recourse factoring a good fit for owner-operators and small carriers?"
+    a: "It can be when you want protection against a customer's non-payment and a steadier cash flow. Compare the fee, the reserve, and what the contract excludes before you choose, and use the factoring cost calculator to see the numbers on a real invoice."
 
 ---
 ## The short answer

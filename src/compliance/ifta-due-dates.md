@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: "IFTA Due Dates and Filing Deadlines for Dispatchers"
-metaTitle: "IFTA Due Dates and Filing Deadlines for Dispatchers"
+metaTitle: "IFTA Due Dates & Filing Periods: 2026–2027 Calendar"
 description: "IFTA quarterly returns are due April 30, July 31, October 31, and January 31, or the next business day. Official dates and the 2026–2027 calendar."
 dek: "The International Fuel Tax Agreement sets a simple rule: the return and payment are due on the last day of the month after the quarter. When that day is a weekend or legal holiday, the next business day applies."
 silo: compliance
@@ -99,6 +99,8 @@ faq:
     a: IFTA, Inc. tells carriers that a quarterly return is generally required even if you did not operate during that quarter. The Articles of Agreement require a return even if no operations were conducted or no taxable fuel was used. Confirm any exception with your base jurisdiction.
   - q: Is this tax advice?
     a: No. This page explains the published due-date rule and applies the weekend rule to the calendar. It is general information, not tax or legal advice. File with your base jurisdiction, and use that jurisdiction’s instructions.
+  - q: "What are the IFTA reporting periods?"
+    a: "IFTA uses four calendar-quarter periods: January–March (due April 30), April–June (due July 31), July–September (due October 31), and October–December (due January 31). If the due date lands on a weekend or legal holiday, the next business day applies."
 ---
 
 ## The short answer
