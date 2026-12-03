@@ -117,6 +117,15 @@
       "sourceUrl": "https://pixabay.com/photos/office-work-desk-computer-932926/",
       "sourceId": "932926",
       "role": "hero"
+    },
+    {
+      "slug": "trucking-cost-per-mile-how-to-calculate-it",
+      "file": "src/assets/images/guide-trucking-cost-per-mile-how-to-calculate-it-1600.webp",
+      "sha256": "978b580b945669298a0532f47cdefe7cec536f1a3db3f68925299eede867e212",
+      "dhash": "f7bdbf9b99dbbd7b",
+      "sourceUrl": "https://pixabay.com/photos/truck-semi-transportation-3401529/",
+      "sourceId": "3401529",
+      "role": "hero"
     }
   ]
 }
