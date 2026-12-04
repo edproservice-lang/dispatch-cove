@@ -144,6 +144,15 @@
       "sourceUrl": "https://pixabay.com/photos/truck-heavy-load-tractor-transport-2920533/",
       "sourceId": "2920533",
       "role": "hero"
+    },
+    {
+      "slug": "factoring-companies-for-box-trucks",
+      "file": "src/assets/images/guide-factoring-companies-for-box-trucks-1600.webp",
+      "sha256": "910bf583dcc9b2cfbc3bb310788e4ad30b6a61f7698a11263583c5de2b15f899",
+      "dhash": "b0a03c70d2283ccc",
+      "sourceUrl": "https://pixabay.com/photos/semi-trailer-truck-road-follower-534577/",
+      "sourceId": "534577",
+      "role": "hero"
     }
   ]
 }
