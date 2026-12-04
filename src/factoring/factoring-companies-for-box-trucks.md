@@ -13,10 +13,10 @@ readTime: 7 min read
 authorId: emma-collins
 hero: /assets/images/guide-factoring-companies-for-box-trucks
 heroHeight: 900
-heroAlt: A commercial white box truck traveling down an open highway carrying freight.
+heroAlt: A white box truck parked outdoors under a night sky.
 heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-factoring-companies-for-box-trucks-1600.webp
-ogAlt: A commercial white box truck traveling down an open highway carrying freight.
+ogAlt: A white box truck parked outdoors under a night sky.
 permalink: /factoring/factoring-companies-for-box-trucks/
 related:
   - href: /factoring/factoring-companies-for-owner-operators/
@@ -53,7 +53,7 @@ faq:
   - q: How does factoring work for box truck carriers?
     a: Factoring companies buy your open freight invoices after a load is delivered. They advance cash directly to your bank account or fuel card and collect payment from the freight broker according to the credit terms.
   - q: Can new authority box truck owner-operators get factoring?
-    a: Yes. Most factoring providers approve carriers based on the creditworthiness of the paying freight broker rather than the length of time the carrier has held active motor carrier authority.
+    a: Yes. Many factoring providers approve carriers based on the creditworthiness of the paying freight broker rather than the length of time the carrier has held active motor carrier authority.
   - q: What paperwork is required to factor a box truck invoice?
     a: Carriers typically need the signed rate confirmation, a clean bill of lading or proof of delivery signed by the consignee, and any applicable rate adjustment receipts or accessorial documentation.
   - q: What is the difference between recourse and non-recourse factoring?
@@ -72,7 +72,7 @@ story:
       image: /assets/images/stories/factoring-companies-for-box-trucks/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A white box truck driving on a U.S. highway.
+      alt: A white box truck parked outdoors under a night sky.
       tone: ink
     - id: card-2
       title: Understand Cash Flow
@@ -143,8 +143,8 @@ Dispatchers booking loads for straight trucks must understand how invoice proces
 Selecting a financial partner requires looking beyond surface-level rate marketing. Box truck carriers should analyze contract terms against their specific operational habits, load velocity, and administrative capacity. Consider these core criteria when evaluating prospective funding programs.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/factoring-companies-for-box-trucks.jpg" alt="A dispatcher evaluating freight rate confirmations and factoring options for box trucks." width="1200" height="800" loading="lazy" decoding="async">
-<figcaption>Photo: <a href="https://pixabay.com/photos/peterbilt-truck-tractor-tanker-3578297/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
+<img src="/assets/images/articles/factoring-companies-for-box-trucks.jpg" alt="Calculator and financial documents on a desk, used to review invoice funding terms." width="1200" height="800" loading="lazy" decoding="async">
+<figcaption>Photo: <a href="https://pixabay.com/photos/business-accounting-finance-2700757/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
 ### 1. Verification requirements for box truck bills of lading
@@ -171,13 +171,13 @@ Small carriers frequently experience seasonal freight fluctuations. Avoid rigid 
 
 Evaluating potential invoice funding agreements involves reviewing operational parameters that directly touch daily dispatch workflows. Use the matrix below to compare essential account features.
 
-| Feature | Basic Funding Plan | Advanced Carrier Plan | Dedicated Fleet Option |
-| :--- | :--- | :--- | :--- |
-| **Funding Speed** | Next-business-day ACH | Same-day wire / ACH | Same-day wire / fuel card transfer |
-| **Broker Credit Checks** | Manual portal request | Unlimited instant lookup | Automated TMS integration |
-| **Paperwork Method** | Email PDF attachment | Mobile app image capture | API load management upload |
-| **Volume Requirement** | Fixed monthly minimum | Flexible tiered minimum | No monthly volume minimum |
-| **Risk Protection** | Full recourse standard | Optional non-recourse | Full credit loss protection |
+| What to compare | Why it matters for box trucks |
+| :--- | :--- |
+| **Funding speed and cutoff times** | Late-day deliveries still need to settle before the next morning's dispatch. |
+| **Broker credit checks** | Lets you vet the broker before you accept the rate confirmation. |
+| **Paperwork method** | Digital or mobile uploads fit deliveries that use signed PODs or store stamps. |
+| **Volume and term commitments** | Seasonal freight swings are harder to live with if a contract has a monthly minimum. |
+| **Recourse vs non-recourse** | Makes clear who carries the loss if an approved broker does not pay. |
 
 ## Check before you commit
 
