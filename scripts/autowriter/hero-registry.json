@@ -20,12 +20,30 @@
       "role": "hero"
     },
     {
+      "slug": "factoring-companies-for-box-trucks",
+      "file": "src/assets/images/guide-factoring-companies-for-box-trucks-1600.webp",
+      "sha256": "8c7a34314cbf197ecef70c01d642d6e482cd7258e1b27628995cf65d580b1bf7",
+      "dhash": "d9f9f9e0b61c6462",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "factoring-companies-for-owner-operators",
       "file": "src/assets/images/guide-factoring-companies-for-owner-operators-1600.webp",
       "sha256": "f5f7305e67f4c7791ae0a763628da6290ca520f69728bb212853195009b763a9",
       "dhash": "30f0b8e8f29633ec",
       "sourceUrl": "https://pixabay.com/photos/way-sky-clouds-street-forest-7642285/",
       "sourceId": "7642285",
+      "role": "hero"
+    },
+    {
+      "slug": "factoring-for-hotshot",
+      "file": "src/assets/images/guide-factoring-for-hotshot-1600.webp",
+      "sha256": "4f389d350219a9c9f41a6daf7c49424f619b320386dcd5813b94acd0654da7a0",
+      "dhash": "6222a2aa2b2a2c3c",
+      "sourceUrl": "https://pixabay.com/photos/truck-heavy-load-tractor-transport-2920533/",
+      "sourceId": "2920533",
       "role": "hero"
     },
     {
@@ -137,21 +155,12 @@
       "role": "hero"
     },
     {
-      "slug": "factoring-for-hotshot",
-      "file": "src/assets/images/guide-factoring-for-hotshot-1600.webp",
-      "sha256": "4f389d350219a9c9f41a6daf7c49424f619b320386dcd5813b94acd0654da7a0",
-      "dhash": "6222a2aa2b2a2c3c",
-      "sourceUrl": "https://pixabay.com/photos/truck-heavy-load-tractor-transport-2920533/",
-      "sourceId": "2920533",
-      "role": "hero"
-    },
-    {
-      "slug": "factoring-companies-for-box-trucks",
-      "file": "src/assets/images/guide-factoring-companies-for-box-trucks-1600.webp",
-      "sha256": "8c7a34314cbf197ecef70c01d642d6e482cd7258e1b27628995cf65d580b1bf7",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
+      "slug": "new-mc-authority-freight-factoring",
+      "file": "src/assets/images/guide-new-mc-authority-freight-factoring-1600.webp",
+      "sha256": "01e1bd20a8307ed8f76cc7268f7e5eab32946646a0eeacdc43b96816f9890ac2",
+      "dhash": "6462656172636368",
+      "sourceUrl": "https://pixabay.com/photos/truck-snow-winter-nature-landscape-4666300/",
+      "sourceId": "4666300",
       "role": "hero"
     }
   ]
