@@ -1,7 +1,7 @@
 // Backfill unique portrait images for existing Dispatch Cove Web Stories.
 // Usage: node scripts/autowriter/fill-story-images.mjs
 // Uses PIXABAY_API_KEY or ~/.secrets/pixabay_api_key. Never logs the key.
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
+import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
 import yaml from "js-yaml";
@@ -459,7 +459,8 @@ async function main() {
     const next = updatePages(g.raw, slug, updated);
     writeFileSync(g.file, next);
     if (updated.some((p) => p.n === 1)) {
-      await sharp(join(STORIES, slug, "p1.webp")).toFile(join(STORIES, `${slug}.webp`));
+      // Byte-for-byte copy: sharp().toFile() re-encodes WebP and would fail a Buffer.equals cover check.
+      copyFileSync(join(STORIES, slug, "p1.webp"), join(STORIES, `${slug}.webp`));
     }
   }
 

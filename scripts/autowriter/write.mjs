@@ -1,7 +1,7 @@
 // Dispatch Cove autowriter: writes N guides with Gemini (primary) and Groq (fallback). Web Stories are enabled (7 unique images per story).
 // Usage: GEMINI_API_KEY=... GROQ_API_KEY=... node scripts/autowriter/write.mjs [count]
 // FORCE_PROVIDER=groq|gemini skips the other writer (for tests).
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, copyFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { execSync, execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -1365,7 +1365,8 @@ async function writeArticle(item, existing) {
   a._imageReport = imageReport;
   if (hero.house) a.heroAlt = silo?.alt || "Photograph related to truck dispatch work";
   if (ENABLE_STORIES && storyPages.length) {
-    await sharp(join(imgDir, "stories", a.slug, "p1.webp")).toFile(join(imgDir, "stories", `${a.slug}.webp`));
+    // Byte-for-byte copy: sharp().toFile() re-encodes WebP and would fail a Buffer.equals cover check.
+    copyFileSync(join(imgDir, "stories", a.slug, "p1.webp"), join(imgDir, "stories", `${a.slug}.webp`));
   }
   // body + sources section
   const sourcesNote = item.product ? "\n\nProduct details come from the seller's page and can change.\n" : "\n";
