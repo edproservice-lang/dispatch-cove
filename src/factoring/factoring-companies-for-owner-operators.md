@@ -107,7 +107,7 @@ autowriter:
 
 ## The short answer
 
-Factoring companies for owner operators purchase your delivered freight bills at a slight discount to advance cash immediately, rather than waiting thirty to sixty days for a broker to pay. This process bridges the gap between delivering a load and paying for fuel, maintenance, and driver settlements.
+Factoring companies for owner operators purchase your delivered freight bills at a slight discount to [advance cash immediately](/factoring/fuel-card-factoring-how-fuel-advances-work/), rather than waiting thirty to sixty days for a broker to pay. This process bridges the gap between delivering a load and paying for fuel, maintenance, and driver settlements.
 
 **Who this is for:** Independent owner-operators and small fleet owners who need fast cash flow to cover daily operating expenses without waiting on slow-paying freight brokers.
 

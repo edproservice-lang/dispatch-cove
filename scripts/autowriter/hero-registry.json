@@ -162,6 +162,15 @@
       "sourceUrl": "https://pixabay.com/photos/truck-snow-winter-nature-landscape-4666300/",
       "sourceId": "4666300",
       "role": "hero"
+    },
+    {
+      "slug": "fuel-card-factoring-how-fuel-advances-work",
+      "file": "src/assets/images/guide-fuel-card-factoring-how-fuel-advances-work-1600.webp",
+      "sha256": "3c13e1ac993229f47e39368e2b9150282f1a4374543592d9804ea00815059d68",
+      "dhash": "f1d9cbdae14e79f4",
+      "sourceUrl": "https://pixabay.com/photos/kenworth-truck-tanker-3270560/",
+      "sourceId": "3270560",
+      "role": "hero"
     }
   ]
 }
