@@ -38,6 +38,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-much-freight-factoring-costs",
+      "file": "src/assets/images/guide-how-much-freight-factoring-costs-1600.webp",
+      "sha256": "62992a29ee3148d84b06d2d139531251dd16c1f4b55556dc06459223748a5da8",
+      "dhash": "eeec383a38383913",
+      "sourceUrl": "https://pixabay.com/photos/trucker-sunrise-truck-stop-sunset-2946821/",
+      "sourceId": "2946821",
+      "role": "hero"
+    },
+    {
       "slug": "how-much-do-truck-dispatchers-charge",
       "file": "src/assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp",
       "sha256": "6629801ab098bcf30bdb84afb425f597855ffe12f007509478a0bebc8244894a",
@@ -128,12 +137,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-much-freight-factoring-costs",
-      "file": "src/assets/images/guide-how-much-freight-factoring-costs-1600.webp",
-      "sha256": "62992a29ee3148d84b06d2d139531251dd16c1f4b55556dc06459223748a5da8",
-      "dhash": "eeec383a38383913",
-      "sourceUrl": "https://pixabay.com/photos/trucker-sunrise-truck-stop-sunset-2946821/",
-      "sourceId": "2946821",
+      "slug": "factoring-for-hotshot",
+      "file": "src/assets/images/guide-factoring-for-hotshot-1600.webp",
+      "sha256": "4f389d350219a9c9f41a6daf7c49424f619b320386dcd5813b94acd0654da7a0",
+      "dhash": "6222a2aa2b2a2c3c",
+      "sourceUrl": "https://pixabay.com/photos/truck-heavy-load-tractor-transport-2920533/",
+      "sourceId": "2920533",
       "role": "hero"
     }
   ]

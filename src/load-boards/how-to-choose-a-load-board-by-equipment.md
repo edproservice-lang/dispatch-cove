@@ -111,7 +111,7 @@ Choosing a load board for box trucks requires filtering by liftgate requirements
 
 ## Understanding equipment-specific freight matching
 
-Every commercial vehicle class operates under different physical constraints. A standard dry van board will drown a box truck dispatcher in loads that require a 53-foot swing door and tandem axles. Conversely, a hotshot runner needs flatbed dimensions and tarp requirements clearly stated before bidding on a lane. When you search for loads, the platform must let you narrow parameters down to the exact door height, ramp availability, and payload limits.
+Every commercial vehicle class operates under different physical constraints. A standard dry van board will drown a box truck dispatcher in loads that require a 53-foot swing door and tandem axles. Conversely, a [hotshot runner needs flatbed dimensions](/factoring/factoring-for-hotshot/) and tarp requirements clearly stated before bidding on a lane. When you search for loads, the platform must let you narrow parameters down to the exact door height, ramp availability, and payload limits.
 
 Finding the right freight matching service means looking beyond simple city-to-city mileage and focusing intensely on the physical capabilities of your specific truck. If your fleet consists of specialized units, generic freight boards will often present massive hurdles. You need specialized filters that understand the nuances of non-semis commercial transport.
 
