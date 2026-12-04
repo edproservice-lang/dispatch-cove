@@ -137,7 +137,7 @@ Freight factoring rates represent the transaction fee a factor charges to advanc
 
 Understanding freight cash flow is fundamental to managing a commercial carrier business. When a motor carrier delivers a load, the customer or broker usually operates on 30-day to 60-day credit terms. Factoring companies bridge this gap by purchasing delivered invoices for an immediate cash advance, retaining a service fee when settlement occurs.
 
-Managing your total financial commitment requires looking beyond a single headline percentage. To understand how invoice financing fits your broader operating costs, start by review of [freight factoring for owner-operators and new authorities: how it works and what to compare](/factoring/factoring-companies-for-owner-operators/). A clear understanding of cash turnaround helps small carriers keep trucks moving without accumulating high-interest debt.
+Managing your total financial commitment requires looking beyond a single headline percentage. To understand how invoice financing fits your broader operating costs, start by reviewing [freight factoring for owner-operators and new authorities: how it works and what to compare](/factoring/factoring-companies-for-owner-operators/). A clear understanding of cash turnaround helps small carriers keep trucks moving without accumulating high-interest debt.
 
 Every percentage point dedicated to invoice processing reduces your net margin. When evaluating load offers, dispatchers and owner-operators must factor operational fees into their baseline rate calculations. You can evaluate your baseline operating costs using a [cost per mile calculator](/tools/cost-per-mile/) to ensure invoice financing costs do not push load returns below profit targets.
 
