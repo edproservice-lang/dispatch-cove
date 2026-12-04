@@ -171,6 +171,15 @@
       "sourceUrl": "https://pixabay.com/photos/kenworth-truck-tanker-3270560/",
       "sourceId": "3270560",
       "role": "hero"
+    },
+    {
+      "slug": "truck-dispatcher-salary",
+      "file": "src/assets/images/guide-truck-dispatcher-salary-1600.webp",
+      "sha256": "a82476f1477e71adc4deb67d5df7ed33b0538bd3735bb53f45498fc9397d5c02",
+      "dhash": "1a181d2636362f2f",
+      "sourceUrl": "https://pixabay.com/photos/laptop-woman-education-study-young-3087585/",
+      "sourceId": "3087585",
+      "role": "hero"
     }
   ]
 }
