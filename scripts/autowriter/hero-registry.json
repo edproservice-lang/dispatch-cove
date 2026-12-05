@@ -92,6 +92,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-much-do-truck-dispatchers-make-per-load",
+      "file": "src/assets/images/guide-how-much-do-truck-dispatchers-make-per-load-1600.webp",
+      "sha256": "dff41e2b1560acdcc302a727f54878c6ee8e9506b3f2c406d884ee120ed61f30",
+      "dhash": "edfdddddbb388cea",
+      "sourceUrl": "https://pixabay.com/photos/ambulance-fire-fighters-970037/",
+      "sourceId": "970037",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-become-a-truck-dispatcher-with-no-experience",
       "file": "src/assets/images/guide-how-to-become-a-truck-dispatcher-with-no-experience-1600.webp",
       "sha256": "6e326ed7e8ee2ba142d26402833bce14b6437abb41d0a85f0d452b5eb5491a8f",
@@ -182,12 +191,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-much-do-truck-dispatchers-make-per-load",
-      "file": "src/assets/images/guide-how-much-do-truck-dispatchers-make-per-load-1600.webp",
-      "sha256": "dff41e2b1560acdcc302a727f54878c6ee8e9506b3f2c406d884ee120ed61f30",
-      "dhash": "edfdddddbb388cea",
-      "sourceUrl": "https://pixabay.com/photos/ambulance-fire-fighters-970037/",
-      "sourceId": "970037",
+      "slug": "truck-dispatcher-training-course",
+      "file": "src/assets/images/guide-truck-dispatcher-training-course-1600.webp",
+      "sha256": "04bf42de45d963266dca9c98127d6b9dc4e1e853ede69d99d58e522188a40023",
+      "dhash": "f9f9d1dbbb23e6f8",
+      "sourceUrl": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/",
+      "sourceId": "2982270",
       "role": "hero"
     }
   ]
