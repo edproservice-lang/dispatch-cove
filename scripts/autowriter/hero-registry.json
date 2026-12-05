@@ -198,6 +198,15 @@
       "sourceUrl": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/",
       "sourceId": "2982270",
       "role": "hero"
+    },
+    {
+      "slug": "70-hour-8-day-recap-calculator",
+      "file": "src/assets/images/guide-70-hour-8-day-recap-calculator-1600.webp",
+      "sha256": "cc27bc34583c6970bbd023055a5a02c1c3c5c29816c4d2ad02dd9902df9e20e7",
+      "dhash": "2105494949490ccc",
+      "sourceUrl": "https://pixabay.com/photos/digital-print-truck-driver-1198854/",
+      "sourceId": "1198854",
+      "role": "hero"
     }
   ]
 }
