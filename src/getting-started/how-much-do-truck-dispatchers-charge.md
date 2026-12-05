@@ -107,7 +107,7 @@ autowriter:
 
 ## The short answer
 
-Independent truck dispatchers typically charge between 5% and 10% of gross freight revenue for percentage-based agreements, or a flat fee ranging from $150 to $300 per week per truck. The exact cost depends on your fleet size, the specific lanes you run, and whether the dispatcher handles billing, broker check-ins, and paperwork.
+Independent truck dispatchers typically charge between 5% and 10% of [gross freight revenue](/getting-started/how-much-do-truck-dispatchers-make-per-load/) for percentage-based agreements, or a flat fee ranging from $150 to $300 per week per truck. The exact cost depends on your fleet size, the specific lanes you run, and whether the dispatcher handles billing, broker check-ins, and paperwork.
 
 ## Understanding Independent Dispatcher Pay
 

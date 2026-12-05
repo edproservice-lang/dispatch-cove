@@ -56,12 +56,30 @@
       "role": "hero"
     },
     {
+      "slug": "fuel-card-factoring-how-fuel-advances-work",
+      "file": "src/assets/images/guide-fuel-card-factoring-how-fuel-advances-work-1600.webp",
+      "sha256": "3c13e1ac993229f47e39368e2b9150282f1a4374543592d9804ea00815059d68",
+      "dhash": "f1d9cbdae14e79f4",
+      "sourceUrl": "https://pixabay.com/photos/kenworth-truck-tanker-3270560/",
+      "sourceId": "3270560",
+      "role": "hero"
+    },
+    {
       "slug": "how-much-freight-factoring-costs",
       "file": "src/assets/images/guide-how-much-freight-factoring-costs-1600.webp",
       "sha256": "62992a29ee3148d84b06d2d139531251dd16c1f4b55556dc06459223748a5da8",
       "dhash": "eeec383a38383913",
       "sourceUrl": "https://pixabay.com/photos/trucker-sunrise-truck-stop-sunset-2946821/",
       "sourceId": "2946821",
+      "role": "hero"
+    },
+    {
+      "slug": "new-mc-authority-freight-factoring",
+      "file": "src/assets/images/guide-new-mc-authority-freight-factoring-1600.webp",
+      "sha256": "01e1bd20a8307ed8f76cc7268f7e5eab32946646a0eeacdc43b96816f9890ac2",
+      "dhash": "6462656172636368",
+      "sourceUrl": "https://pixabay.com/photos/truck-snow-winter-nature-landscape-4666300/",
+      "sourceId": "4666300",
       "role": "hero"
     },
     {
@@ -110,6 +128,15 @@
       "role": "hero"
     },
     {
+      "slug": "truck-dispatcher-salary",
+      "file": "src/assets/images/guide-truck-dispatcher-salary-1600.webp",
+      "sha256": "a82476f1477e71adc4deb67d5df7ed33b0538bd3735bb53f45498fc9397d5c02",
+      "dhash": "1a181d2636362f2f",
+      "sourceUrl": "https://pixabay.com/photos/laptop-woman-education-study-young-3087585/",
+      "sourceId": "3087585",
+      "role": "hero"
+    },
+    {
       "slug": "truck-dispatcher-vs-freight-broker",
       "file": "src/assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp",
       "sha256": "c7b2dcc6f4bc3d7b45ceb5d4def1703a431264d6230b23afd8def00e7b0b8672",
@@ -155,30 +182,12 @@
       "role": "hero"
     },
     {
-      "slug": "new-mc-authority-freight-factoring",
-      "file": "src/assets/images/guide-new-mc-authority-freight-factoring-1600.webp",
-      "sha256": "01e1bd20a8307ed8f76cc7268f7e5eab32946646a0eeacdc43b96816f9890ac2",
-      "dhash": "6462656172636368",
-      "sourceUrl": "https://pixabay.com/photos/truck-snow-winter-nature-landscape-4666300/",
-      "sourceId": "4666300",
-      "role": "hero"
-    },
-    {
-      "slug": "fuel-card-factoring-how-fuel-advances-work",
-      "file": "src/assets/images/guide-fuel-card-factoring-how-fuel-advances-work-1600.webp",
-      "sha256": "3c13e1ac993229f47e39368e2b9150282f1a4374543592d9804ea00815059d68",
-      "dhash": "f1d9cbdae14e79f4",
-      "sourceUrl": "https://pixabay.com/photos/kenworth-truck-tanker-3270560/",
-      "sourceId": "3270560",
-      "role": "hero"
-    },
-    {
-      "slug": "truck-dispatcher-salary",
-      "file": "src/assets/images/guide-truck-dispatcher-salary-1600.webp",
-      "sha256": "a82476f1477e71adc4deb67d5df7ed33b0538bd3735bb53f45498fc9397d5c02",
-      "dhash": "1a181d2636362f2f",
-      "sourceUrl": "https://pixabay.com/photos/laptop-woman-education-study-young-3087585/",
-      "sourceId": "3087585",
+      "slug": "how-much-do-truck-dispatchers-make-per-load",
+      "file": "src/assets/images/guide-how-much-do-truck-dispatchers-make-per-load-1600.webp",
+      "sha256": "dff41e2b1560acdcc302a727f54878c6ee8e9506b3f2c406d884ee120ed61f30",
+      "dhash": "edfdddddbb388cea",
+      "sourceUrl": "https://pixabay.com/photos/ambulance-fire-fighters-970037/",
+      "sourceId": "970037",
       "role": "hero"
     }
   ]
