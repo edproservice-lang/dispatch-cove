@@ -2,6 +2,15 @@
   "_readme": "Hero images already used on the site. The autowriter skips these by source URL/ID and by file or perceptual hash when picking a new hero. Mid-article photos also skip any hero.",
   "heroes": [
     {
+      "slug": "70-hour-8-day-recap-calculator",
+      "file": "src/assets/images/guide-70-hour-8-day-recap-calculator-1600.webp",
+      "sha256": "cc27bc34583c6970bbd023055a5a02c1c3c5c29816c4d2ad02dd9902df9e20e7",
+      "dhash": "2105494949490ccc",
+      "sourceUrl": "https://pixabay.com/photos/digital-print-truck-driver-1198854/",
+      "sourceId": "1198854",
+      "role": "hero"
+    },
+    {
       "slug": "hours-of-service-for-dispatchers",
       "file": "src/assets/images/guide-hours-of-service-for-dispatchers-1600.webp",
       "sha256": "6f3ca330a43eb2414e887f5d3c85dc7fa92a333c2ef07e875ad001e8a90ca7d1",
@@ -146,6 +155,15 @@
       "role": "hero"
     },
     {
+      "slug": "truck-dispatcher-training-course",
+      "file": "src/assets/images/guide-truck-dispatcher-training-course-1600.webp",
+      "sha256": "04bf42de45d963266dca9c98127d6b9dc4e1e853ede69d99d58e522188a40023",
+      "dhash": "f9f9d1dbbb23e6f8",
+      "sourceUrl": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/",
+      "sourceId": "2982270",
+      "role": "hero"
+    },
+    {
       "slug": "truck-dispatcher-vs-freight-broker",
       "file": "src/assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp",
       "sha256": "c7b2dcc6f4bc3d7b45ceb5d4def1703a431264d6230b23afd8def00e7b0b8672",
@@ -191,21 +209,12 @@
       "role": "hero"
     },
     {
-      "slug": "truck-dispatcher-training-course",
-      "file": "src/assets/images/guide-truck-dispatcher-training-course-1600.webp",
-      "sha256": "04bf42de45d963266dca9c98127d6b9dc4e1e853ede69d99d58e522188a40023",
-      "dhash": "f9f9d1dbbb23e6f8",
-      "sourceUrl": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/",
-      "sourceId": "2982270",
-      "role": "hero"
-    },
-    {
-      "slug": "70-hour-8-day-recap-calculator",
-      "file": "src/assets/images/guide-70-hour-8-day-recap-calculator-1600.webp",
-      "sha256": "cc27bc34583c6970bbd023055a5a02c1c3c5c29816c4d2ad02dd9902df9e20e7",
-      "dhash": "2105494949490ccc",
-      "sourceUrl": "https://pixabay.com/photos/digital-print-truck-driver-1198854/",
-      "sourceId": "1198854",
+      "slug": "dispatch-factoring-fees-same-load",
+      "file": "src/assets/images/guide-dispatch-factoring-fees-same-load-1600.webp",
+      "sha256": "1dd2899e1506acfb60db7c88baf5f91412b52d080f48f8cdec7da6493ccf201d",
+      "dhash": "c392312858dc8c8c",
+      "sourceUrl": "https://pixabay.com/photos/woman-call-police-emergency-911-2821623/",
+      "sourceId": "2821623",
       "role": "hero"
     }
   ]
