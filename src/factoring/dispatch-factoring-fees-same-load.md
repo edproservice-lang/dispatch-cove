@@ -206,7 +206,7 @@ When you need both services, evaluate each option against these criteria:
 Small fleets and owner‑operators who need both load‑generation support and quick cash to cover fuel, maintenance, and payroll will benefit most. The model works well when the dispatcher’s percentage is modest (3‑5 %) and the factor’s fee stays under 3 % of the invoice, keeping net profit healthy.
 
 ## Choosing the right tools
-A reliable Transportation Management System (TMS) can automate the fee calculations. See the guide on [Choosing the Best TMS for Owner Operators and Dispatchers](/software/best-tms-for-owner-operators/) for features that integrate dispatch fees and factoring advances in a single dashboard.
+A reliable [Transportation Management System (TMS)](/software/free-tms-for-dispatchers/) can automate the fee calculations. See the guide on [Choosing the Best TMS for Owner Operators and Dispatchers](/software/best-tms-for-owner-operators/) for features that integrate dispatch fees and factoring advances in a single dashboard.
 
 <figure class="frame mid-figure">
 <img src="/assets/images/articles/dispatch-factoring-fees-same-load.jpg" alt="Spreadsheet showing dispatch and factoring fee calculations for a single load, illustrating the keyword dispatch and factoring fees" width="1200" height="800" loading="lazy" decoding="async">

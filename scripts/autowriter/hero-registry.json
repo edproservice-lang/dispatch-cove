@@ -29,6 +29,15 @@
       "role": "hero"
     },
     {
+      "slug": "dispatch-factoring-fees-same-load",
+      "file": "src/assets/images/guide-dispatch-factoring-fees-same-load-1600.webp",
+      "sha256": "1dd2899e1506acfb60db7c88baf5f91412b52d080f48f8cdec7da6493ccf201d",
+      "dhash": "c392312858dc8c8c",
+      "sourceUrl": "https://pixabay.com/photos/woman-call-police-emergency-911-2821623/",
+      "sourceId": "2821623",
+      "role": "hero"
+    },
+    {
       "slug": "factoring-companies-for-box-trucks",
       "file": "src/assets/images/guide-factoring-companies-for-box-trucks-1600.webp",
       "sha256": "8c7a34314cbf197ecef70c01d642d6e482cd7258e1b27628995cf65d580b1bf7",
@@ -209,12 +218,12 @@
       "role": "hero"
     },
     {
-      "slug": "dispatch-factoring-fees-same-load",
-      "file": "src/assets/images/guide-dispatch-factoring-fees-same-load-1600.webp",
-      "sha256": "1dd2899e1506acfb60db7c88baf5f91412b52d080f48f8cdec7da6493ccf201d",
-      "dhash": "c392312858dc8c8c",
-      "sourceUrl": "https://pixabay.com/photos/woman-call-police-emergency-911-2821623/",
-      "sourceId": "2821623",
+      "slug": "free-tms-for-dispatchers",
+      "file": "src/assets/images/guide-free-tms-for-dispatchers-1600.webp",
+      "sha256": "17b284a72e0b43d6a9ea77f4561d8174350fed290877ef2125450a3657be8117",
+      "dhash": "ccecc9c8c8cc8ccc",
+      "sourceUrl": "https://pixabay.com/photos/woman-working-bed-laptop-typing-731894/",
+      "sourceId": "731894",
       "role": "hero"
     }
   ]
