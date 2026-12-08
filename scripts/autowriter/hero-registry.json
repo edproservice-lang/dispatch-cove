@@ -252,6 +252,15 @@
       "sourceUrl": "https://pixabay.com/photos/transport-india-delhi-gurugram-7177099/",
       "sourceId": "7177099",
       "role": "hero"
+    },
+    {
+      "slug": "eld-for-box-truck",
+      "file": "src/assets/images/guide-eld-for-box-truck-1600.webp",
+      "sha256": "3f6e046a98a6c261a0cb6031af750345a2b01e3aaaff2cb5e1a6ace9dccc218e",
+      "dhash": "010071783c6636f8",
+      "sourceUrl": "https://pixabay.com/photos/on-the-move-slow-shutter-truck-road-2284405/",
+      "sourceId": "2284405",
+      "role": "hero"
     }
   ]
 }
