@@ -116,7 +116,7 @@ A truck dispatcher’s job is to keep a carrier’s trucks productive. In practi
 
 The work is mostly phone, email, and a load board, not a steering wheel. You will still think like a driver. A beautiful rate that requires a pickup the driver cannot legally make, or a delivery that parks the truck in a dead lane, is not a good load. The dispatcher who lasts is the one who books freight the truck can actually run.
 
-You may also handle pieces of the back office: sending the rate confirmation to the driver, collecting the bill of lading and proof of delivery, preparing an invoice, or submitting a packet to a factoring company. Those tasks are not optional extras on many independent-dispatcher agreements. Spell them out before you start.
+You may also handle pieces of the back office: sending the rate confirmation to the driver, collecting the bill of lading and proof of delivery, [preparing an invoice](/software/trucking-invoice-software-for-small-carriers/), or submitting a packet to a factoring company. Those tasks are not optional extras on many independent-dispatcher agreements. Spell them out before you start.
 
 ## Dispatcher or broker
 

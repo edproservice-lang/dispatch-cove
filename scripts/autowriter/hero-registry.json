@@ -234,6 +234,15 @@
       "sourceUrl": "https://pixabay.com/photos/man-work-desk-business-person-597178/",
       "sourceId": "597178",
       "role": "hero"
+    },
+    {
+      "slug": "trucking-invoice-software-for-small-carriers",
+      "file": "src/assets/images/guide-trucking-invoice-software-for-small-carriers-1600.webp",
+      "sha256": "e0badc1c3f7dd3e747f202fee7cd23275ad1680c411c16228a1054c5906a5bcd",
+      "dhash": "cdad76b6dad81a1f",
+      "sourceUrl": "https://pixabay.com/photos/man-write-plan-desk-notes-pen-593333/",
+      "sourceId": "593333",
+      "role": "hero"
     }
   ]
 }

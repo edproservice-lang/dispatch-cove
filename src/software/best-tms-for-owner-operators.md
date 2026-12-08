@@ -105,7 +105,7 @@ autowriter:
 
 ## The short answer
 
-The best TMS for owner operators is a cloud-based [transportation management system](/software/free-tms-for-dispatchers/) that automates load entry from rate confirmations, provides a visual dispatch board, tracks live freight in real time, and streamlines invoicing without adding administrative overhead or complex training cycles.
+The best TMS for owner operators is a cloud-based [transportation management system](/software/free-tms-for-dispatchers/) that automates load entry from rate confirmations, provides a visual dispatch board, tracks live freight in real time, and [streamlines invoicing](/software/trucking-invoice-software-for-small-carriers/) without adding administrative overhead or complex training cycles.
 
 **Who this is for:** Independent owner-operators and small dispatch offices managing a handful of trucks who want to replace manual spreadsheets with an integrated digital workflow.
 
