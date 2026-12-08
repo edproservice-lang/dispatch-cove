@@ -101,7 +101,6 @@ export default [
     soon: [
       "Hotshot vs dry van dispatch",
       "Insurance checklist when hiring a dispatcher",
-      "ELD options for new authority",
     ],
     tools: [
       { href: "/tools/true-rate-per-mile/", name: "True rate per mile calculator", note: "What a load pays after the empty miles." },

@@ -243,6 +243,15 @@
       "sourceUrl": "https://pixabay.com/photos/man-write-plan-desk-notes-pen-593333/",
       "sourceId": "593333",
       "role": "hero"
+    },
+    {
+      "slug": "best-eld-for-owner-operators",
+      "file": "src/assets/images/guide-best-eld-for-owner-operators-1600.webp",
+      "sha256": "71e6502ab1a02f89e2d7808c725d121daea6823e04d3203f7af106aebd5c120a",
+      "dhash": "1716a9a9b0f4b494",
+      "sourceUrl": "https://pixabay.com/photos/transport-india-delhi-gurugram-7177099/",
+      "sourceId": "7177099",
+      "role": "hero"
     }
   ]
 }
