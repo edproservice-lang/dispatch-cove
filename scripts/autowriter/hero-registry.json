@@ -225,6 +225,15 @@
       "sourceUrl": "https://pixabay.com/photos/woman-working-bed-laptop-typing-731894/",
       "sourceId": "731894",
       "role": "hero"
+    },
+    {
+      "slug": "truck-dispatch-software-vs-spreadsheet",
+      "file": "src/assets/images/guide-truck-dispatch-software-vs-spreadsheet-1600.webp",
+      "sha256": "913d8abdf97d45ee9f531960d5891f59b627e2cdc67344cca79cf5f3ff095a19",
+      "dhash": "6e4e4ec64e4b6b2b",
+      "sourceUrl": "https://pixabay.com/photos/man-work-desk-business-person-597178/",
+      "sourceId": "597178",
+      "role": "hero"
     }
   ]
 }
