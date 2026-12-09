@@ -20,6 +20,8 @@ ogAlt: A truck dispatcher working at a dual-monitor computer setup with maps and
 permalink: /getting-started/how-to-start-a-truck-dispatch-business/
 story:
   slug: how-to-start-a-truck-dispatch-business
+  metaTitle: "Launch a Dispatch Office: Quick Slides"
+  metaDescription: "Swipe through the quick visual essentials of launching a dispatch office: a written arrangement, the right tools and first trucks. Then read the full guide."
   pages:
     - id: cover
       title: "Starting a dispatch office"

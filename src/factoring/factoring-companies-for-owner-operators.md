@@ -20,6 +20,8 @@ ogAlt: Semi truck driving on a US highway representing steady freight cash flow.
 permalink: /factoring/factoring-companies-for-owner-operators/
 story:
   slug: factoring-companies-for-owner-operators
+  metaTitle: "Factoring Contract Checklist in Slides"
+  metaDescription: "A quick visual checklist for owner-operators comparing freight factoring: chargeback rules, real cost and fit. Swipe through, then read the full guide."
   pages:
     - id: cover
       title: "Comparing factoring companies"
