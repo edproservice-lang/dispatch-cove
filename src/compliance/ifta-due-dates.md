@@ -20,6 +20,8 @@ ogAlt: "Trucks at a Flying J travel plaza, including a Pilot tanker under the fu
 permalink: /compliance/ifta-due-dates/
 story:
   slug: ifta-due-dates
+  metaTitle: "IFTA Quarterly Calendar at a Glance"
+  metaDescription: "Swipe through the four quarterly IFTA filing dates, how weekends move the deadline, and who files. A quick visual reference, then read the full guide."
   pages:
     - id: cover
       title: "IFTA due dates"

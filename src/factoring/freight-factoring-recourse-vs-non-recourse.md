@@ -20,6 +20,8 @@ ogAlt: "A calculator and financial paperwork on a wooden desk."
 permalink: /factoring/freight-factoring-recourse-vs-non-recourse/
 story:
   slug: freight-factoring-recourse-vs-non-recourse
+  metaTitle: "Who Holds the Credit Risk? Factoring Slides"
+  metaDescription: "A quick visual explainer of how recourse and non-recourse factoring split the credit risk when a broker does not pay. Swipe through, then read the full guide."
   pages:
     - id: cover
       title: "Recourse or non-recourse?"
@@ -107,6 +109,7 @@ faq:
     a: "It can be when you want protection against a customer's non-payment and a steadier cash flow. Compare the fee, the reserve, and what the contract excludes before you choose, and use the factoring cost calculator to see the numbers on a real invoice."
 
 ---
+
 ## The short answer
 
 Freight factoring turns a delivered load's invoice into cash before the broker's payment terms come due. Under a recourse agreement, you remain responsible if the broker does not pay. Non-recourse factoring is designed to shift certain credit risks to the factor, but the contract still decides what a chargeback can cover. Read those rules before you sign.

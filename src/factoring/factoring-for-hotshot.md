@@ -64,6 +64,8 @@ autowriter:
   queueId: fac-hotshot
 story:
   slug: factoring-for-hotshot
+  metaTitle: "Hotshot Factoring Checklist in Slides"
+  metaDescription: "Swipe through a quick visual checklist for hotshot carriers choosing factoring: advance rates, recourse terms and signing checks. Then read the full guide."
   product: qp-trucking
   pages:
     - id: story-1

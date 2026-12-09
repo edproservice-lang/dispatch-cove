@@ -20,6 +20,8 @@ ogAlt: A truck dispatcher reviewing load boards and carrier documents in a US of
 permalink: /getting-started/truck-dispatcher-vs-freight-broker/
 story:
   slug: truck-dispatcher-vs-freight-broker
+  metaTitle: "Who Represents Whom? Dispatcher vs Broker"
+  metaDescription: "Swipe through a quick visual comparison of truck dispatchers and freight brokers: who each represents and how each gets paid. Then read the full guide."
   pages:
     - id: cover
       title: "Dispatcher or broker?"

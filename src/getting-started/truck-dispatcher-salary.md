@@ -64,6 +64,8 @@ autowriter:
   queueId: dispatcher-salary
 story:
   slug: truck-dispatcher-salary
+  metaTitle: "Dispatcher Pay Models at a Glance"
+  metaDescription: "A quick visual look at how independent truck dispatchers get paid, from per-load percentages to fleet size. Swipe through, then read the full guide."
   pages:
     - id: card-1
       title: Truck Dispatcher Salary Basics

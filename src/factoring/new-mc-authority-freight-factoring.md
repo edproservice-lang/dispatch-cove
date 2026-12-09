@@ -64,6 +64,8 @@ autowriter:
   queueId: fac-new-authority
 story:
   slug: new-mc-authority-freight-factoring
+  metaTitle: "New MC Authority? Factoring Quick Start"
+  metaDescription: "A quick visual start to freight factoring for brand-new MC authorities: how it works, choosing a provider, next steps. Swipe through, then read the full guide."
   product: qp-trucking
   pages:
     - id: card1

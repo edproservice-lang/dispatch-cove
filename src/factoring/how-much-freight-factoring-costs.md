@@ -68,6 +68,8 @@ autowriter:
   queueId: factoring-fees
 story:
   slug: how-much-freight-factoring-costs
+  metaTitle: "Factoring Fees at a Glance"
+  metaDescription: "Swipe through a quick visual breakdown of freight factoring rates, volume discounts and extra charges to watch for. Then read the full guide."
   pages:
     - id: card-1
       title: Understanding Factoring Costs
