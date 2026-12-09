@@ -2,13 +2,13 @@
 layout: layouts/article.njk
 tags: guide
 title: "Truck Dispatcher Salary: What Independents Earn and Pay Models"
-metaTitle: "Truck Dispatcher Salary: Independent Earnings and Pay Models"
-description: Learn how truck dispatcher salary structures work for independent dispatchers, small fleets, and owner-operators, including percentage splits and flat fees.
+metaTitle: "Truck Dispatcher Salary: How Dispatchers Make Money Per Load"
+description: "Truck dispatcher salary explained: how dispatchers make money, how much they make per load, and how percentage splits and flat fees per truck work."
 dek: Independent truck dispatchers earn money through percentage splits or flat fees per truck. Here is how their compensation works and what you can expect to make.
 silo: getting-started
 siloName: Getting Started
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-09
 readTime: 6 min read
 authorId: emma-collins
 hero: /assets/images/guide-truck-dispatcher-salary
@@ -54,6 +54,10 @@ faq:
     a: Dispatchers typically send weekly invoices to their carrier clients accompanied by copies of signed rate confirmations and bills of lading. Carriers usually pay via direct deposit, ACH transfer, or check on agreed-upon net-7 or net-15 terms.
   - q: How many trucks can one independent dispatcher manage?
     a: A solo dispatcher typically manages between five and eight trucks comfortably. Managing more than that often requires hiring additional dispatch staff or utilizing advanced transportation management software to handle the load volume.
+  - q: "How much do truck dispatchers make per load?"
+    a: "Independent dispatchers usually earn a percentage of each load's gross linehaul revenue or a flat fee per truck per week, so pay per load depends on the fee terms in the dispatch agreement and on how many loads each truck runs. Our guide on how much truck dispatchers make per load walks through the math with examples."
+  - q: "How do dispatchers make money?"
+    a: "Dispatchers make money by charging the carriers they serve: typically a percentage of the linehaul on each booked load, or a flat weekly fee per truck. Clear fee terms in a written dispatch agreement keep payments predictable for both sides."
 autowriter:
   provider: gemini
   model: gemini-3.5-flash-lite
@@ -150,6 +154,8 @@ Independent dispatchers generally use one of three main pricing models to calcul
 Using a [dispatch fee calculator](/tools/dispatch-fee/) helps you model these percentages against your monthly operational goals. To understand how carrier overhead impacts what they can pay you, review [trucking cost per mile: how to calculate it](/owner-operators/trucking-cost-per-mile-how-to-calculate-it/) so you know their break-even points.
 
 ### Analyzing Percentage Splits vs Flat Fees
+
+For a closer look at the third model, see [how much truck dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/).
 
 Percentage splits align your incentives directly with the carrier's success. When spot market rates surge, you make more money. When rates drop, your income drops with them. This model is favored by carriers who want their dispatcher to fight for every extra dollar on the load board.
 

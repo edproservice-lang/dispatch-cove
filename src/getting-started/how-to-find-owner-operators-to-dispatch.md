@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: "How to find owner operators to dispatch: Your first clients"
-metaTitle: "How to Find Owner Operators to Dispatch"
-description: Learn how to find owner-operators to dispatch, pitch your services, secure your first carrier clients, and build a sustainable independent dispatch business.
+metaTitle: "How to Find Owner Operators & Carriers as a Dispatcher"
+description: "How to find owner operators to dispatch and carriers as a dispatcher: where carrier clients look, how to pitch your services, and how to sign your first clients."
 dek: Landing your first carrier clients takes more than a cold call. Here is how independent dispatchers find, vet, and sign owner-operators.
 silo: getting-started
 siloName: Getting Started
 authorId: emma-collins
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-09
 readTime: 6 min read
 hero: /assets/images/guide-how-to-find-owner-operators-to-dispatch
 heroHeight: 900
@@ -99,6 +99,8 @@ faq:
     a: Yes, truck dispatching is a remote-friendly business model. You only need reliable internet access, a phone, and load board subscriptions to communicate with drivers and book freight from a home office.
   - q: What documents do I need from an owner-operator before dispatching them?
     a: You need a signed dispatch agreement, a limited power of attorney form if you sign broker packets on their behalf, a copy of their motor carrier authority letter, a W-9 form, and a current certificate of insurance.
+  - q: "How do I find carriers as a dispatcher?"
+    a: "Dispatchers find carriers where owner-operators already look for help: truck stops and fuel islands, local freight and trucking groups on social media, active motor carrier lists, and load boards where carriers post their trucks. Lead with a clear pitch that shows how you find better-paying loads and handle broker paperwork, then follow up quickly with carriers who respond."
 autowriter:
   provider: gemini
   model: gemini-3.5-flash-lite
