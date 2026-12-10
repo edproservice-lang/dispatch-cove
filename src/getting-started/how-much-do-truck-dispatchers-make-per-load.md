@@ -8,7 +8,7 @@ dek: A practical guide showing realistic per‑load earnings for dispatchers, wi
 silo: getting-started
 siloName: Getting Started
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-10
 readTime: 7 min read
 authorId: emma-collins
 hero: /assets/images/guide-how-much-do-truck-dispatchers-make-per-load
@@ -60,6 +60,10 @@ faq:
     a: Review your rates quarterly or whenever market conditions shift, such as during peak seasons or when you add new value‑added services.
   - q: Do I need a license to work as an independent truck dispatcher?
     a: A dispatcher does not need a freight broker’s MC authority, but you must comply with FMCSA regulations and maintain proper carrier agreements.
+  - q: How much does an independent truck dispatcher make?
+    a: Earnings depend on your fee structure, whether you use percentage or flat rates, the number of trucks you manage, and prevailing load rates. Learn more in the [Truck dispatcher salary guide](/getting-started/truck-dispatcher-salary/) or estimate potential earnings using the [Dispatch fee calculator](/tools/dispatch-fee/).
+  - q: How do truck dispatchers make money?
+    a: Truck dispatchers make money through a percentage of gross line haul revenue, a flat fee per load, or a recurring weekly or monthly retainer paid by carriers.
 autowriter:
   provider: groq
   model: openai/gpt-oss-120b
