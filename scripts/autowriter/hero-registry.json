@@ -191,12 +191,39 @@
       "role": "hero"
     },
     {
+      "slug": "free-load-boards-for-cargo-vans",
+      "file": "src/assets/images/guide-free-load-boards-for-cargo-vans-1600.webp",
+      "sha256": "2b167788b0b868e005ed911527d72f26ce0b07cb297d21a7d5231aff883e4c87",
+      "dhash": "b63cd87833936068",
+      "sourceUrl": "https://pixabay.com/photos/arches-national-park-van-drive-1846759/",
+      "sourceId": "1846759",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-choose-a-load-board-by-equipment",
       "file": "src/assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp",
       "sha256": "f47e962fc712160553b4d984c9605067e2b8df20848ba9c3f951438b538b6d4f",
       "dhash": "ececf8e8ececccec",
       "sourceUrl": "https://pixabay.com/photos/truckload-freight-services-9483157/",
       "sourceId": "9483157",
+      "role": "hero"
+    },
+    {
+      "slug": "best-eld-for-owner-operators",
+      "file": "src/assets/images/guide-best-eld-for-owner-operators-1600.webp",
+      "sha256": "71e6502ab1a02f89e2d7808c725d121daea6823e04d3203f7af106aebd5c120a",
+      "dhash": "1716a9a9b0f4b494",
+      "sourceUrl": "https://pixabay.com/photos/transport-india-delhi-gurugram-7177099/",
+      "sourceId": "7177099",
+      "role": "hero"
+    },
+    {
+      "slug": "eld-for-box-truck",
+      "file": "src/assets/images/guide-eld-for-box-truck-1600.webp",
+      "sha256": "3f6e046a98a6c261a0cb6031af750345a2b01e3aaaff2cb5e1a6ace9dccc218e",
+      "dhash": "010071783c6636f8",
+      "sourceUrl": "https://pixabay.com/photos/on-the-move-slow-shutter-truck-road-2284405/",
+      "sourceId": "2284405",
       "role": "hero"
     },
     {
@@ -245,30 +272,12 @@
       "role": "hero"
     },
     {
-      "slug": "best-eld-for-owner-operators",
-      "file": "src/assets/images/guide-best-eld-for-owner-operators-1600.webp",
-      "sha256": "71e6502ab1a02f89e2d7808c725d121daea6823e04d3203f7af106aebd5c120a",
-      "dhash": "1716a9a9b0f4b494",
-      "sourceUrl": "https://pixabay.com/photos/transport-india-delhi-gurugram-7177099/",
-      "sourceId": "7177099",
-      "role": "hero"
-    },
-    {
-      "slug": "eld-for-box-truck",
-      "file": "src/assets/images/guide-eld-for-box-truck-1600.webp",
-      "sha256": "3f6e046a98a6c261a0cb6031af750345a2b01e3aaaff2cb5e1a6ace9dccc218e",
-      "dhash": "010071783c6636f8",
-      "sourceUrl": "https://pixabay.com/photos/on-the-move-slow-shutter-truck-road-2284405/",
-      "sourceId": "2284405",
-      "role": "hero"
-    },
-    {
-      "slug": "free-load-boards-for-cargo-vans",
-      "file": "src/assets/images/guide-free-load-boards-for-cargo-vans-1600.webp",
-      "sha256": "2b167788b0b868e005ed911527d72f26ce0b07cb297d21a7d5231aff883e4c87",
-      "dhash": "b63cd87833936068",
-      "sourceUrl": "https://pixabay.com/photos/arches-national-park-van-drive-1846759/",
-      "sourceId": "1846759",
+      "slug": "load-boards-for-hotshot-trucking-free-vs-paid",
+      "file": "src/assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid-1600.webp",
+      "sha256": "9ef5f438e48565192c2bdba5e5198a43e02a361d8d7af8e2a399c0ac4bbb1fe6",
+      "dhash": "cd92c60686370f00",
+      "sourceUrl": "https://pixabay.com/photos/peterbilt-usa-truck-united-states-2650184/",
+      "sourceId": "2650184",
       "role": "hero"
     }
   ]

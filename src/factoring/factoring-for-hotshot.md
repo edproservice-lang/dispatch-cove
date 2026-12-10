@@ -140,7 +140,7 @@ That is exactly where specialized programs step in to protect your business. Fac
 
 ### The cash flow pressure points in hotshot lanes
 
-Unlike traditional semi-truck operations that might book heavy, long-haul contracted freight months in advance, hotshots rely heavily on spot market loads. Spot loads often feature faster delivery windows and higher fuel consumption relative to the total payout. When fuel prices spike overnight, your operating margins shrink immediately. If a broker takes sixty days to pay a standard invoice, your working capital is completely tied up, leaving you unable to book the next profitable load. Factoring converts those receivables into immediate liquidity, giving you the purchasing power to fuel up and keep rolling across state lines.
+Unlike traditional semi-truck operations that might book heavy, long-haul contracted freight months in advance, hotshots rely heavily on [spot market loads](/load-boards/load-boards-for-hotshot-trucking-free-vs-paid/). Spot loads often feature faster delivery windows and higher fuel consumption relative to the total payout. When fuel prices spike overnight, your operating margins shrink immediately. If a broker takes sixty days to pay a standard invoice, your working capital is completely tied up, leaving you unable to book the next profitable load. Factoring converts those receivables into immediate liquidity, giving you the purchasing power to fuel up and keep rolling across state lines.
 
 ## How to choose a hotshot factoring program
 
