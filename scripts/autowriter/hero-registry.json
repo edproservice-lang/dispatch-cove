@@ -279,6 +279,15 @@
       "sourceUrl": "https://pixabay.com/photos/peterbilt-usa-truck-united-states-2650184/",
       "sourceId": "2650184",
       "role": "hero"
+    },
+    {
+      "slug": "best-load-board-for-new-authority",
+      "file": "src/assets/images/guide-best-load-board-for-new-authority-1600.webp",
+      "sha256": "928d43b4a344964fadfb9c62c3ff6efaa6a3fe41477b22b74c88db0cc456924e",
+      "dhash": "e038e4f2f0f0f2e4",
+      "sourceUrl": "https://pixabay.com/photos/car-travel-transport-the-vehicle-9942887/",
+      "sourceId": "9942887",
+      "role": "hero"
     }
   ]
 }
