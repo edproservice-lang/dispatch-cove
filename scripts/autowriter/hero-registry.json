@@ -182,6 +182,15 @@
       "role": "hero"
     },
     {
+      "slug": "best-load-board-for-new-authority",
+      "file": "src/assets/images/guide-best-load-board-for-new-authority-1600.webp",
+      "sha256": "928d43b4a344964fadfb9c62c3ff6efaa6a3fe41477b22b74c88db0cc456924e",
+      "dhash": "e038e4f2f0f0f2e4",
+      "sourceUrl": "https://pixabay.com/photos/car-travel-transport-the-vehicle-9942887/",
+      "sourceId": "9942887",
+      "role": "hero"
+    },
+    {
       "slug": "dat-vs-truckstop-for-a-new-dispatcher",
       "file": "src/assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp",
       "sha256": "2bc72bdd08908681c992fa1ab82cd026b4771464daf7817db0dd2be98bc6f78d",
@@ -206,6 +215,15 @@
       "dhash": "ececf8e8ececccec",
       "sourceUrl": "https://pixabay.com/photos/truckload-freight-services-9483157/",
       "sourceId": "9483157",
+      "role": "hero"
+    },
+    {
+      "slug": "load-boards-for-hotshot-trucking-free-vs-paid",
+      "file": "src/assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid-1600.webp",
+      "sha256": "9ef5f438e48565192c2bdba5e5198a43e02a361d8d7af8e2a399c0ac4bbb1fe6",
+      "dhash": "cd92c60686370f00",
+      "sourceUrl": "https://pixabay.com/photos/peterbilt-usa-truck-united-states-2650184/",
+      "sourceId": "2650184",
       "role": "hero"
     },
     {
@@ -272,21 +290,12 @@
       "role": "hero"
     },
     {
-      "slug": "load-boards-for-hotshot-trucking-free-vs-paid",
-      "file": "src/assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid-1600.webp",
-      "sha256": "9ef5f438e48565192c2bdba5e5198a43e02a361d8d7af8e2a399c0ac4bbb1fe6",
-      "dhash": "cd92c60686370f00",
-      "sourceUrl": "https://pixabay.com/photos/peterbilt-usa-truck-united-states-2650184/",
-      "sourceId": "2650184",
-      "role": "hero"
-    },
-    {
-      "slug": "best-load-board-for-new-authority",
-      "file": "src/assets/images/guide-best-load-board-for-new-authority-1600.webp",
-      "sha256": "928d43b4a344964fadfb9c62c3ff6efaa6a3fe41477b22b74c88db0cc456924e",
-      "dhash": "e038e4f2f0f0f2e4",
-      "sourceUrl": "https://pixabay.com/photos/car-travel-transport-the-vehicle-9942887/",
-      "sourceId": "9942887",
+      "slug": "load-board-without-mc-number",
+      "file": "src/assets/images/guide-load-board-without-mc-number-1600.webp",
+      "sha256": "0eef839a7217a2503c60e02a1ad01e84138338a95e9a6952412c4d3dd2ce24c0",
+      "dhash": "81b1b180a9e9999c",
+      "sourceUrl": "https://pixabay.com/photos/home-office-pc-computer-1207834/",
+      "sourceId": "1207834",
       "role": "hero"
     }
   ]
