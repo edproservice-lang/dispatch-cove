@@ -1,0 +1,54 @@
+name: Push Notify
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**/*.md"
+  workflow_dispatch:
+    inputs:
+      article-path:
+        description: "Article slug or path to test with (optional)"
+        required: false
+        default: ""
+      dry-run:
+        description: "Set to true to skip sending pushes"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: push-notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build site
+        run: npm run build
+
+      - name: Run push notification script
+        env:
+          PUSH_WORKER_URL: ${{ secrets.PUSH_WORKER_URL }}
+          PUSH_NOTIFY_SECRET: ${{ secrets.PUSH_NOTIFY_SECRET }}
+          DRY_RUN: ${{ github.event.inputs.dry-run }}
+          ARTICLE_PATH: ${{ github.event.inputs.article-path }}
+        run: |
+          set +e
+          node scripts/push-notify.mjs || true
+          set -e
