@@ -218,6 +218,15 @@
       "role": "hero"
     },
     {
+      "slug": "load-board-without-mc-number",
+      "file": "src/assets/images/guide-load-board-without-mc-number-1600.webp",
+      "sha256": "0eef839a7217a2503c60e02a1ad01e84138338a95e9a6952412c4d3dd2ce24c0",
+      "dhash": "81b1b180a9e9999c",
+      "sourceUrl": "https://pixabay.com/photos/home-office-pc-computer-1207834/",
+      "sourceId": "1207834",
+      "role": "hero"
+    },
+    {
       "slug": "load-boards-for-hotshot-trucking-free-vs-paid",
       "file": "src/assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid-1600.webp",
       "sha256": "9ef5f438e48565192c2bdba5e5198a43e02a361d8d7af8e2a399c0ac4bbb1fe6",
@@ -290,12 +299,12 @@
       "role": "hero"
     },
     {
-      "slug": "load-board-without-mc-number",
-      "file": "src/assets/images/guide-load-board-without-mc-number-1600.webp",
-      "sha256": "0eef839a7217a2503c60e02a1ad01e84138338a95e9a6952412c4d3dd2ce24c0",
-      "dhash": "81b1b180a9e9999c",
-      "sourceUrl": "https://pixabay.com/photos/home-office-pc-computer-1207834/",
-      "sourceId": "1207834",
+      "slug": "check-broker-credit-before-you-book",
+      "file": "src/assets/images/guide-check-broker-credit-before-you-book-1600.webp",
+      "sha256": "7cb7bfd5e970d3f5b57ee49eddb6b054cd13e0e30d9223b6e43cbdb15a02ff3b",
+      "dhash": "f3499a9a2bb88dc5",
+      "sourceUrl": "https://pixabay.com/photos/jobsite-security-camera-2427499/",
+      "sourceId": "2427499",
       "role": "hero"
     }
   ]
