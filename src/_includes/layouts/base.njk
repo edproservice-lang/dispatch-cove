@@ -131,7 +131,7 @@
       var acceptAll = document.getElementById('accept-all');
       var essentialOnly = document.getElementById('essential-only');
       var privacyChoices = document.getElementById('privacy-choices');
-      var storedConsent = localStorage.getItem('cookie_consent');
+      try { var storedConsent = localStorage.getItem('cookie_consent'); } catch (e) { var storedConsent = null; }
 
       function showBanner() {
         banner.removeAttribute('hidden');
@@ -196,6 +196,6 @@
       }
     })();
   </script>
-  <script src="/assets/js/site.js" defer>
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
