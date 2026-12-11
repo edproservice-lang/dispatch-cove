@@ -1050,6 +1050,53 @@ h3.recommend-title {
   display: grid;
   gap: 1rem;
 }
+
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: var(--moss);
+  color: var(--paper);
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.65;
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+.cookie-banner p {
+  margin: 0;
+}
+
+.cookie-banner a {
+  color: var(--moss-soft);
+  text-decoration: underline;
+}
+
+.cookie-banner .btn {
+  min-height: auto;
+  padding: 0.5rem 1rem;
+  font-size: 0.88rem;
+}
+
+#privacy-choices {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  cursor: pointer;
+  display: inline-block;
+}
+
+#privacy-choices:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
 .author-index-card a {
   display: grid;
   gap: 1rem;
