@@ -145,7 +145,7 @@ The U.S. federal government registers freight opportunities through official pro
 
 ### Premium load board free trials and basic tiers
 
-Major load board networks frequently offer trial periods or limited free tiers. While platforms like DAT and Truckstop typically operate on monthly subscriptions, taking advantage of promotional trials allows new operators to book initial runs while building cash flow. Before committing long-term, review our detailed guide on [DAT vs Truckstop for a new dispatcher](/load-boards/dat-vs-truckstop-for-a-new-dispatcher/) to understand how premium load matching systems structure their search tools and rate databases.
+Major load board networks frequently offer trial periods or limited free tiers. While platforms like [DAT and Truckstop](/load-boards/dat-vs-truckstop-vs-123loadboard-how-to-compare-plans/) typically operate on monthly subscriptions, taking advantage of promotional trials allows new operators to book initial runs while building cash flow. Before committing long-term, review our detailed guide on [DAT vs Truckstop for a new dispatcher](/load-boards/dat-vs-truckstop-for-a-new-dispatcher/) to understand how premium load matching systems structure their search tools and rate databases.
 
 ### Free freight aggregators and public forums
 

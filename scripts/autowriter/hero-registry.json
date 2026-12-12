@@ -191,6 +191,15 @@
       "role": "hero"
     },
     {
+      "slug": "check-broker-credit-before-you-book",
+      "file": "src/assets/images/guide-check-broker-credit-before-you-book-1600.webp",
+      "sha256": "7cb7bfd5e970d3f5b57ee49eddb6b054cd13e0e30d9223b6e43cbdb15a02ff3b",
+      "dhash": "f3499a9a2bb88dc5",
+      "sourceUrl": "https://pixabay.com/photos/jobsite-security-camera-2427499/",
+      "sourceId": "2427499",
+      "role": "hero"
+    },
+    {
       "slug": "dat-vs-truckstop-for-a-new-dispatcher",
       "file": "src/assets/images/guide-dat-vs-truckstop-for-a-new-dispatcher-1600.webp",
       "sha256": "2bc72bdd08908681c992fa1ab82cd026b4771464daf7817db0dd2be98bc6f78d",
@@ -299,12 +308,12 @@
       "role": "hero"
     },
     {
-      "slug": "check-broker-credit-before-you-book",
-      "file": "src/assets/images/guide-check-broker-credit-before-you-book-1600.webp",
-      "sha256": "7cb7bfd5e970d3f5b57ee49eddb6b054cd13e0e30d9223b6e43cbdb15a02ff3b",
-      "dhash": "f3499a9a2bb88dc5",
-      "sourceUrl": "https://pixabay.com/photos/jobsite-security-camera-2427499/",
-      "sourceId": "2427499",
+      "slug": "dat-vs-truckstop-vs-123loadboard-how-to-compare-plans",
+      "file": "src/assets/images/guide-dat-vs-truckstop-vs-123loadboard-how-to-compare-plans-1600.webp",
+      "sha256": "2cfc85b0f7042fc7aa062db4d5a99fab613265b646510902d8c93286f99d1825",
+      "dhash": "90919fb39e6ce3e2",
+      "sourceUrl": "https://pixabay.com/photos/laptop-technology-electronic-6856557/",
+      "sourceId": "6856557",
       "role": "hero"
     }
   ]

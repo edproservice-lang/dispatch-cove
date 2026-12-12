@@ -116,7 +116,7 @@ A load board is a marketplace. Carriers and dispatchers search for freight; brok
 
 The right first question is: what will you actually do in the first 90 days? If you are [becoming a dispatcher with no experience](/getting-started/how-to-become-a-truck-dispatcher-with-no-experience/), your first board should help you find legal, fitting freight, look up the broker, and decide whether the rate is in the neighborhood of the lane. Features you will not open do not earn their subscription.
 
-Both companies sell several paid tiers. Entry plans emphasize search and posting. Higher plans add tighter rate windows, more saved searches or users, and richer analytics. Published prices and feature lists change, sometimes by equipment type or user count, so treat any number you saw last year as expired until you check the official plan page.
+[Both companies sell several paid tiers](/load-boards/dat-vs-truckstop-vs-123loadboard-how-to-compare-plans/). Entry plans emphasize search and posting. Higher plans add tighter rate windows, more saved searches or users, and richer analytics. Published prices and feature lists change, sometimes by equipment type or user count, so treat any number you saw last year as expired until you check the official plan page.
 
 ## Rate tools: DAT RateView and Truckstop Rate Insights
 
