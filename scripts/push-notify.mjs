@@ -21,12 +21,12 @@ function parseFrontMatter(file) {
     if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
       value = value.slice(1, -1);
     }
-    fields[key] = value;
+    if (!(key in fields)) fields[key] = value;
   }
   return fields;
 }
 
-function changedAddedMarkdown() {
+function changedAddedMarkdown(articlePath) {
   const before = process.env.GITHUB_EVENT_BEFORE || process.env.BEFORE_SHA || "";
   const after = process.env.GITHUB_SHA || "HEAD";
   if (!before || /^0+$/.test(before)) {
@@ -36,14 +36,45 @@ function changedAddedMarkdown() {
       return [];
     }
     const out = execSync("git diff --name-only --diff-filter=A HEAD~1 HEAD", { cwd: ROOT, encoding: "utf8" });
-    return out.split("\n").map((s) => s.trim()).filter((s) => s.startsWith("src/") && s.endsWith(".md"));
+    let result = out.split("\n").map((s) => s.trim()).filter((s) => s.startsWith("src/") && s.endsWith(".md"));
+    if (articlePath) {
+      const artDir = join(dirname(fileURLToPath(import.meta.url)), "..", "src");
+      try {
+        const entries = execSync(`find "${artDir}" -type f -name "*.md" 2>/dev/null`, {
+          encoding: "utf8",
+        });
+        for (const file of entries.split("\n").map((s) => s.trim()).filter((s) => s)) {
+          const basename = file.split("/").pop().replace(/\.md$/, "");
+          if (basename === articlePath) {
+            result.push(file);
+            break;
+          }
+        }
+      } catch {}
+    }
+    return result;
   }
   try {
-    const out = execSync(`git diff --name-only --diff-filter=A ${JSON.stringify(before)} ${JSON.stringify(after)}`, {
-      cwd: ROOT,
+    const out = execSync(`git diff --name-only --diff-filter-A ${JSON.stringify(before)} ${JSON.stringify(after)}`, {
       encoding: "utf8",
     });
-    return out.split("\n").map((s) => s.trim()).filter((s) => s.startsWith("src/") && s.endsWith(".md"));
+    let result = out.split("\n").map((s) => s.trim()).filter((s) => s.startsWith("src/") && s.endsWith(".md"));
+    if (articlePath) {
+      const artDir = join(dirname(fileURLToPath(import.meta.url)), "..", "src");
+      try {
+        const entries = execSync(`find "${artDir}" -type f -name "*.md" 2>/dev/null`, {
+          encoding: "utf8",
+        });
+        for (const file of entries.split("\n").map((s) => s.trim()).filter((s) => s)) {
+          const basename = file.split("/").pop().replace(/\.md$/, "");
+          if (basename === articlePath) {
+            result.push(file);
+            break;
+          }
+        }
+      } catch {}
+    }
+    return result;
   } catch (err) {
     return [];
   }
@@ -58,7 +89,7 @@ function isPublishedArticle(data) {
   return true;
 }
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../../");
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const LOG_PATH = join(ROOT, "scripts/push-posted-log.json");
 const SITE_HOST = new URL(site.url).hostname;
 
@@ -84,7 +115,7 @@ async function main() {
   const PUSH_WORKER_URL = process.env.PUSH_WORKER_URL;
   const PUSH_NOTIFY_SECRET = process.env.PUSH_NOTIFY_SECRET;
 
-  const added = changedAddedMarkdown();
+  const added = changedAddedMarkdown(ARTICLE_PATH);
   const log = loadLog();
   const sentUrls = new Set(log.urls || []);
 
@@ -97,6 +128,26 @@ async function main() {
     const url = `https://${SITE_HOST}${permalink}`;
     if (ARTICLE_PATH && slug !== ARTICLE_PATH && !permalink.includes(ARTICLE_PATH)) continue;
     guides.push({ file, data, slug, url });
+  }
+
+  if (guides.length === 0 && ARTICLE_PATH) {
+    const artDir = join(dirname(fileURLToPath(import.meta.url)), "..", "src");
+    try {
+      const entries = execSync(`find "${artDir}" -type f -name "*.md" 2>/dev/null`, {
+        encoding: "utf8",
+      });
+      for (const file of entries.split("\n").map((s) => s.trim()).filter((s) => s)) {
+        const basename = file.split("/").pop().replace(/\.md$/, "");
+        if (basename !== ARTICLE_PATH) continue;
+        const data = parseFrontMatter(file);
+        if (!data || !isPublishedArticle(data)) continue;
+        const slug = data.slug || ARTICLE_PATH;
+        const permalink = data.permalink || `/${data.silo}/${slug}/`;
+        const url = `https://${SITE_HOST}${permalink}`;
+        guides.push({ file, data, slug, url });
+        break;
+      }
+    } catch {}
   }
 
   const unpublished = guides.filter((g) => !sentUrls.has(g.url));

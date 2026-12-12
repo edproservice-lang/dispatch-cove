@@ -52,3 +52,14 @@ jobs:
           set +e
           node scripts/push-notify.mjs || true
           set -e
+
+      - name: Commit push posted log
+        if: always()
+        run: |
+          if [ -f scripts/push-posted-log.json ]; then
+            git config user.name "edproservice-lang"
+            git config user.email "edproservice@gmail.com"
+            git add scripts/push-posted-log.json
+            git commit -m "chore: update push posted log"
+            git push origin main
+          fi
