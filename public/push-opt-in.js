@@ -197,23 +197,6 @@
 
     const banner = document.querySelector('.cookie-banner');
 
-    if (hasConsentGiven()) {
-      setTimeout(showPrompt, 3000);
-      return;
-    }
-
-    if (banner && banner.getAttribute('hidden') !== '') {
-      setTimeout(showPrompt, 3000);
-      return;
-    }
-
-    if (banner && !banner.getAttribute('hidden')) {
-      waitForCookieConsent(() => {
-        setTimeout(showPrompt, 300);
-      });
-      return;
-    }
-
     setTimeout(showPrompt, 3000);
   }
 
@@ -226,7 +209,7 @@
   }, 1000);
 
   setTimeout(() => {
-    if (hasConsentGiven() && !isSubscribed() && !isDismissed()) {
+    if (!isSubscribed() && !isDismissed()) {
       showPrompt();
     }
   }, 8000);
