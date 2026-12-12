@@ -133,7 +133,7 @@ Entering the freight industry without a commercial driver license (CDL) or forma
 
 A theoretical course that only explains industry jargon fails to prepare a student for real-world desk work. When an owner-operator relies on you to book loads, you must evaluate freight options, negotiate rates, confirm lane history, check weather conditions, and manage strict timeline constraints. If a course does not provide actual forms, live load board simulations, or clear workflow exercises, you will struggle during your first real carrier phone call.
 
-Practical training should expose you to common everyday challenges. These include handling freight delays, managing detention claims, verifying broker credit reports, and avoiding double-brokering scams. Before investing your money, demand to see a syllabus that focuses on execution rather than motivation.
+Practical training should expose you to common everyday challenges. These include handling freight delays, managing detention claims, verifying broker credit reports, and [avoiding double-brokering scams](/load-boards/load-board-scams-how-to-spot-fake-brokers/). Before investing your money, demand to see a syllabus that focuses on execution rather than motivation.
 
 ## How to Choose a Truck Dispatcher Training Course
 

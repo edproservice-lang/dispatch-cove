@@ -209,6 +209,15 @@
       "role": "hero"
     },
     {
+      "slug": "dat-vs-truckstop-vs-123loadboard-how-to-compare-plans",
+      "file": "src/assets/images/guide-dat-vs-truckstop-vs-123loadboard-how-to-compare-plans-1600.webp",
+      "sha256": "2cfc85b0f7042fc7aa062db4d5a99fab613265b646510902d8c93286f99d1825",
+      "dhash": "90919fb39e6ce3e2",
+      "sourceUrl": "https://pixabay.com/photos/laptop-technology-electronic-6856557/",
+      "sourceId": "6856557",
+      "role": "hero"
+    },
+    {
       "slug": "free-load-boards-for-cargo-vans",
       "file": "src/assets/images/guide-free-load-boards-for-cargo-vans-1600.webp",
       "sha256": "2b167788b0b868e005ed911527d72f26ce0b07cb297d21a7d5231aff883e4c87",
@@ -308,12 +317,12 @@
       "role": "hero"
     },
     {
-      "slug": "dat-vs-truckstop-vs-123loadboard-how-to-compare-plans",
-      "file": "src/assets/images/guide-dat-vs-truckstop-vs-123loadboard-how-to-compare-plans-1600.webp",
-      "sha256": "2cfc85b0f7042fc7aa062db4d5a99fab613265b646510902d8c93286f99d1825",
-      "dhash": "90919fb39e6ce3e2",
-      "sourceUrl": "https://pixabay.com/photos/laptop-technology-electronic-6856557/",
-      "sourceId": "6856557",
+      "slug": "load-board-scams-how-to-spot-fake-brokers",
+      "file": "src/assets/images/guide-load-board-scams-how-to-spot-fake-brokers-1600.webp",
+      "sha256": "0ded064c7b25e8feef14e93fa996ac8acf28756c7a6609ac41e7d6449e77deea",
+      "dhash": "94b1333b97cdcde5",
+      "sourceUrl": "https://pixabay.com/photos/laptop-work-coffee-chart-man-6062423/",
+      "sourceId": "6062423",
       "role": "hero"
     }
   ]
