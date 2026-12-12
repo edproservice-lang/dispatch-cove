@@ -3,13 +3,10 @@
 
   const SUB_KEY = 'push_subscribed';
   const DISMISSED_KEY = 'push_dismissed_at';
-  const VIEW_COUNT_KEY = 'push_view_count';
   const SITE = 'dispatch';
   const WORKER_URL = 'https://push-worker.contatoeterndigital.workers.dev';
   const VAPID_URL = `${WORKER_URL}/vapid-public-key`;
   const SUBMIT_URL = `${WORKER_URL}/subscribe`;
-
-  let consentGiven = false;
 
   function hasConsentGiven() {
     try { return localStorage.getItem('cookie_consent') !== null; } catch { return false; }
@@ -31,27 +28,23 @@
     try { return localStorage.getItem(SUB_KEY) === '1'; } catch { return false; }
   }
 
-  function incrementViews() {
-    try {
-      let count = Number(localStorage.getItem(VIEW_COUNT_KEY) || 0);
-      count++;
-      localStorage.setItem(VIEW_COUNT_KEY, count);
-    } catch {}
-  }
-
-  function hasSeenEnoughViews() {
-    return (localStorage.getItem(VIEW_COUNT_KEY) || 0) >= 2;
-  }
-
-  function rememberDismissed14d() {
-    markDismissed();
+  function urlBase64ToUint8Array(base64String) {
+    const padding = '='.repeat((4 - base64String.length % 4) % 4);
+    const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+    const rawData = window.atob(base64);
+    const output = new Uint8Array(rawData.length);
+    for (let i = 0; i < rawData.length; ++i) {
+      output[i] = rawData.charCodeAt(i);
+    }
+    return output;
   }
 
   async function loadVapidKey() {
     try {
       const r = await fetch(VAPID_URL);
       if (!r.ok) throw new Error('vapid key fetch failed');
-      return await r.text();
+      const data = await r.json();
+      return data.publicKey;
     } catch { return null; }
   }
 
@@ -69,7 +62,7 @@
     modal.setAttribute('aria-modal', 'true');
     modal.setAttribute('aria-label', 'Push notifications');
     modal.style.cssText = `
-      position: fixed; right: 1rem; top: 1rem; z-index: 9999;
+      position: fixed; right: 1rem; bottom: 1rem; z-index: 9999;
       background: #fff; border-radius: 0.5rem;
       box-shadow: 0 4px 12px rgba(0,0,0,.15); padding: 1rem 1.25rem;
       max-width: 280px; font-family: system-ui, sans-serif;
@@ -80,8 +73,8 @@
         Stay updated with new guides. Subscribe to push notifications?
       </p>
       <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
-        <button class="btn" id="push-decline" style="flex: 1;">Dismiss</button>
-        <button class="btn" id="push-subscribe" style="flex: 1;">Subscribe</button>
+        <button class="btn" id="push-decline">Dismiss</button>
+        <button class="btn" id="push-subscribe">Enable</button>
       </div>
     `;
 
@@ -90,7 +83,7 @@
     modal.addEventListener('click', (e) => {
       if (e.target.id === 'push-decline') {
         document.body.removeChild(modal);
-        rememberDismissed14d();
+        markDismissed();
       } else if (e.target.id === 'push-subscribe') {
         subscribeUser();
         document.body.removeChild(modal);
@@ -101,7 +94,7 @@
     window.addEventListener('click', (e) => {
       if (e.target === modal) {
         document.body.removeChild(modal);
-        rememberDismissed14d();
+        markDismissed();
       }
     });
   }
@@ -110,62 +103,88 @@
     const key = await loadVapidKey();
     if (!key) return;
 
-    navigator.serviceWorker.ready.then(async (reg) => {
-      try {
-        const subscription = await reg.pushManager.subscribe({
-          userVisibleOnly: true,
-          applicationServerKey: key
-        });
-        const resp = await fetch(SUBMIT_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ site: SITE, subscription })
-        });
-        if (!resp.ok) {
-          const txt = await resp.text();
-          console.error('Subscribe failed:', resp.status, txt);
-        }
-      } catch (err) {
-        if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
-          markDismissed();
-        } else {
-          console.error('Subscribe error:', err);
-        }
+    Notification.requestPermission().then(permission => {
+      if (permission !== 'granted') {
+        markDismissed();
+        return;
       }
+
+      navigator.serviceWorker.ready.then(async (reg) => {
+        try {
+          const subscription = await reg.pushManager.subscribe({
+            userVisibleOnly: true,
+            applicationServerKey: urlBase64ToUint8Array(key)
+          });
+          const resp = await fetch(SUBMIT_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ site: SITE, subscription: subscription.toJSON() })
+          });
+          if (!resp.ok) {
+            const txt = await resp.text();
+            console.error('Subscribe failed:', resp.status, txt);
+          }
+          markSubscribed();
+        } catch (err) {
+          if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
+            markDismissed();
+          } else {
+            console.error('Subscribe error:', err);
+          }
+        }
+      });
     });
+  }
+
+  function waitForCookieConsent(callback, maxWait = 15000) {
+    const start = Date.now();
+
+    function check() {
+      const banner = document.querySelector('.cookie-banner');
+      if (!banner || banner.getAttribute('hidden') !== '') {
+        callback();
+        return;
+      }
+      if (Date.now() - start > maxWait) {
+        callback();
+        return;
+      }
+      setTimeout(check, 500);
+    }
+    check();
   }
 
   function init() {
-    incrementViews();
+    if (isSubscribed() || isDismissed()) return;
 
-    if (isDismissed() || isSubscribed()) return;
-    if (!hasConsentGiven()) return;
-    if (!hasSeenEnoughViews()) return;
+    if (!('serviceWorker' in navigator) || !('PushManager' in navigator) || !('Notification' in window)) return;
 
-    fetch(VAPID_URL).then(r => r.text()).then((key) => {
-      window.__vapidKey = key;
-      showPrompt();
+    if (Notification.permission === 'denied') {
+      markDismissed();
+      return;
+    }
+
+    if (hasConsentGiven()) {
+      setTimeout(showPrompt, 3000);
+      return;
+    }
+
+    waitForCookieConsent(() => {
+      setTimeout(showPrompt, 300);
     });
-  }
+ }
 
   init();
 
-  window.addEventListener('scroll', (e) => {
-    const doc = document.documentElement;
-    const st = doc.scrollTop || document.body.scrollTop;
-    const ch = doc.clientHeight || document.body.clientHeight;
-    const sh = doc.scrollHeight || document.body.scrollHeight;
-    if (sh > ch) {
-      const pct = Math.round((st / (sh - ch)) * 100);
-      if (pct >= 50) {
-        showPrompt();
-      }
+  setInterval(() => {
+    if (hasConsentGiven() && !isSubscribed() && !isDismissed()) {
+      setTimeout(showPrompt, 300);
     }
-  }, { passive: true });
+  }, 1000);
 
-  window.addEventListener('focus', () => {
-    if (!isDismissed() && !isSubscribed() && hasConsentGiven() && !hasSeenEnoughViews()) {
+  setTimeout(() => {
+    if (hasConsentGiven() && !isSubscribed() && !isDismissed()) {
       showPrompt();
     }
-  });
+  }, 5000);
 })();
