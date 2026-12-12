@@ -1,5 +1,5 @@
 (function() {
-  if (!('serviceWorker' in navigator) || !('PushManager' in navigator) || !('Notification' in window)) return;
+  if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
 
   const SUB_KEY = 'push_subscribed';
   const DISMISSED_KEY = 'push_dismissed_at';
@@ -8,12 +8,12 @@
   const VAPID_URL = `${WORKER_URL}/vapid-public-key`;
   const SUBMIT_URL = `${WORKER_URL}/subscribe`;
 
+  function hasConsentGiven() {
+    try { return localStorage.getItem('cookie_consent') !== null; } catch { return false; }
+  }
+
   function isDismissed() {
-    try {
-      const dismissedAt = Number(localStorage.getItem(DISMISSED_KEY) || 0);
-      if (!dismissedAt) return false;
-      return Date.now() - dismissedAt < 14 * 24 * 60 * 60 * 1000;
-    } catch { return false; }
+    try { return localStorage.getItem(DISMISSED_KEY) !== null; } catch { return false; }
   }
 
   function isSubscribed() {
@@ -21,7 +21,7 @@
   }
 
   function markDismissed() {
-    try { localStorage.setItem(DISMISSED_KEY, String(Date.now())); } catch {}
+    try { localStorage.setItem(DISMISSED_KEY, Date.now()); } catch {}
   }
 
   function markSubscribed() {
@@ -29,7 +29,7 @@
   }
 
   function urlBase64ToUint8Array(base64String) {
-    const padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+    const padding = '='.repeat((4 - base64String.length % 4) % 4);
     const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
     const rawData = window.atob(base64);
     const output = new Uint8Array(rawData.length);
@@ -48,128 +48,169 @@
     } catch { return null; }
   }
 
-  function updateCardPosition(card) {
+  function positionOptInAwayFromBanner(modal) {
     const banner = document.querySelector('.cookie-banner');
-    if (!banner || banner.hasAttribute('hidden')) {
-      card.style.bottom = '20px';
-      card.style.right = '20px';
-      return;
-    }
+    if (!banner || banner.getAttribute('hidden') === '') return;
+
     const bannerRect = banner.getBoundingClientRect();
+    const modalRect = modal.getBoundingClientRect();
+    const viewportWidth = window.innerWidth || document.documentElement.clientWidth;
     const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
-    if (bannerRect.bottom + 20 + card.offsetHeight <= viewportHeight) {
-      card.style.bottom = `${viewportHeight - bannerRect.bottom + 20}px`;
+
+    let top, left;
+
+    if (bannerRect.bottom + modalRect.height + 20 <= viewportHeight) {
+      top = bannerRect.bottom + 20;
+    } else if (bannerRect.top - modalRect.height - 20 >= 0) {
+      top = bannerRect.top - modalRect.height - 20;
     } else {
-      card.style.bottom = '110px';
+      top = bannerRect.top + bannerRect.height / 2 - modalRect.height / 2;
     }
-    card.style.right = '20px';
+
+    if (bannerRect.right + modalRect.width + 20 <= viewportWidth) {
+      left = bannerRect.right + 20;
+    } else if (bannerRect.left - modalRect.width - 20 >= 0) {
+      left = bannerRect.left - modalRect.width - 20;
+    } else {
+      left = viewportWidth - modalRect.width - 20;
+    }
+
+    modal.style.left = `${left}px`;
+    modal.style.top = `${top}px`;
   }
 
-  function createCard() {
-    if (document.getElementById('push-optin-card')) return null;
+  async function showPrompt() {
+    if (isSubscribed() || isDismissed()) return;
 
-    const card = document.createElement('div');
-    card.id = 'push-optin-card';
-    card.setAttribute('role', 'dialog');
-    card.setAttribute('aria-modal', 'true');
-    card.setAttribute('aria-label', 'Push notifications');
-    card.style.cssText = `
-      position: fixed; bottom: 20px; right: 20px; z-index: 99999;
-      background: #111827; color: #ffffff;
-      border-radius: 8px; padding: 16px 20px; max-width: 320px;
-      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
-      font-family: system-ui, -apple-system, sans-serif;
-      font-size: 14px; line-height: 1.5;
+    const now = Date.now();
+    const dismissedAt = Number(localStorage.getItem(DISMISSED_KEY) || 0);
+    if (dismissedAt && now - dismissedAt < 14 * 24 * 60 * 60 * 1000) return;
+
+    const modal = document.createElement('div');
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-label', 'Push notifications');
+    modal.style.cssText = `
+      position: fixed; right: 1rem; bottom: 1rem; z-index: 9999;
+      background: #fff; border-radius: 0.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,.15); padding: 1rem 1.25rem;
+      max-width: 280px; font-family: system-ui, sans-serif;
+      animation: slideIn 0.3s ease;
     `;
-    card.innerHTML = `
-      <p style="margin: 0 0 12px;">Stay updated with new guides. Subscribe to push notifications?</p>
-      <div style="display: flex; gap: 8px; justify-content: flex-end;">
-        <button id="push-optin-decline" style="
-          background: transparent; color: #ffffff; border: 1px solid #4b5563;
-          border-radius: 6px; padding: 8px 16px; font-size: 14px; cursor: pointer;
-        ">Not now</button>
-        <button id="push-optin-enable" style="
-          background: #22c55e; color: #ffffff; border: none;
-          border-radius: 6px; padding: 8px 16px; font-size: 14px; font-weight: 600; cursor: pointer;
-        ">Enable Notifications</button>
+    modal.innerHTML = `
+      <p style="margin: 0 0 0.75rem; font-size: 0.875rem; line-height: 1.4;">
+        Stay updated with new guides. Subscribe to push notifications?
+      </p>
+      <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
+        <button class="btn" id="push-decline">Dismiss</button>
+        <button class="btn" id="push-subscribe">Enable</button>
       </div>
     `;
 
-    const enableBtn = card.querySelector('#push-optin-enable');
-    const declineBtn = card.querySelector('#push-optin-decline');
+    document.body.appendChild(modal);
 
-    enableBtn.addEventListener('click', async () => {
-      enableBtn.disabled = true;
-      enableBtn.textContent = 'Enabling...';
-      try {
-        const permission = await Notification.requestPermission();
-        if (permission !== 'granted') {
-          markDismissed();
-          card.remove();
-          return;
-        }
-        const reg = await navigator.serviceWorker.ready;
-        const key = await loadVapidKey();
-        if (!key) throw new Error('VAPID key not available');
-        const subscription = await reg.pushManager.subscribe({
-          userVisibleOnly: true,
-          applicationServerKey: urlBase64ToUint8Array(key)
-        });
-        const resp = await fetch(SUBMIT_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ site: SITE, subscription: subscription.toJSON() })
-        });
-        if (!resp.ok) {
-          const txt = await resp.text();
-          console.error('Subscribe failed:', resp.status, txt);
-        }
+    positionOptInAwayFromBanner(modal);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target.id === 'push-decline') {
+        document.body.removeChild(modal);
+        markDismissed();
+      } else if (e.target.id === 'push-subscribe') {
+        subscribeUser();
+        document.body.removeChild(modal);
         markSubscribed();
-        card.remove();
-      } catch (err) {
-        console.error('Subscribe error:', err);
-        if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
-          markDismissed();
-        }
-        card.remove();
       }
     });
 
-    declineBtn.addEventListener('click', () => {
-      markDismissed();
-      card.remove();
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        document.body.removeChild(modal);
+        markDismissed();
+      }
     });
+  }
 
-    document.body.appendChild(card);
-    updateCardPosition(card);
+  async function subscribeUser() {
+    const key = await loadVapidKey();
+    if (!key) return;
 
-    const banner = document.querySelector('.cookie-banner');
-    if (banner && !banner.hasAttribute('hidden')) {
-      const observer = new MutationObserver(() => updateCardPosition(card));
-      observer.observe(banner, { attributes: true, attributeFilter: ['hidden'] });
+    Notification.requestPermission().then(permission => {
+      if (permission !== 'granted') {
+        markDismissed();
+        return;
+      }
+
+      navigator.serviceWorker.ready.then(async (reg) => {
+        try {
+          const subscription = await reg.pushManager.subscribe({
+            userVisibleOnly: true,
+            applicationServerKey: urlBase64ToUint8Array(key)
+          });
+          const resp = await fetch(SUBMIT_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ site: SITE, subscription: subscription.toJSON() })
+          });
+          if (!resp.ok) {
+            const txt = await resp.text();
+            console.error('Subscribe failed:', resp.status, txt);
+          }
+          markSubscribed();
+        } catch (err) {
+          if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
+            markDismissed();
+          } else {
+            console.error('Subscribe error:', err);
+          }
+        }
+      });
+    });
+  }
+
+  function waitForCookieConsent(callback, maxWait = 15000) {
+    const start = Date.now;
+
+    function check() {
+      const banner = document.querySelector('.cookie-banner');
+      if (!banner || banner.getAttribute('hidden') !== '') {
+        callback();
+        return;
+      }
+      if (Date.now() - start > maxWait) {
+        callback();
+        return;
+      }
+      setTimeout(check, 500);
+    }
+    check();
+  }
+
+  function init() {
+    if (isSubscribed() || isDismissed()) return;
+
+    if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
+
+    if (Notification.permission === 'denied') {
+      markDismissed();
+      return;
     }
 
-    return card;
+    const banner = document.querySelector('.cookie-banner');
+
+    setTimeout(showPrompt, 3000);
   }
 
-  function shouldShow() {
-    if (isSubscribed()) return false;
-    if (isDismissed()) return false;
-    if (Notification.permission !== 'default') return false;
-    return true;
-  }
+  init();
 
-  async function init() {
-    if (!shouldShow()) return;
+  setInterval(() => {
+    if (hasConsentGiven() && !isSubscribed() && !isDismissed()) {
+      setTimeout(showPrompt, 300);
+    }
+  }, 1000);
 
-    await new Promise(r => setTimeout(r, 2500));
-    if (!shouldShow()) return;
-    createCard();
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
+  setTimeout(() => {
+    if (!isSubscribed() && !isDismissed()) {
+      showPrompt();
+    }
+  }, 8000);
 })();
