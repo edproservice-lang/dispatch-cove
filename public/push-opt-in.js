@@ -91,15 +91,14 @@
         <button id="push-optin-enable" style="
           background: #22c55e; color: #ffffff; border: none;
           border-radius: 6px; padding: 8px 16px; font-size: 14px; font-weight: 600; cursor: pointer;
-      ">Enable Notifications</button>
+        >Enable Notifications</button>
       </div>
     `;
 
     const enableBtn = card.querySelector('#push-optin-enable');
     const declineBtn = card.querySelector('#push-optin-decline');
 
-    if (enableBtn) {
-      enableBtn.addEventListener('click', async () => {
+    enableBtn.addEventListener('click', async () => {
       enableBtn.disabled = true;
       enableBtn.textContent = 'Enabling...';
       try {
@@ -110,7 +109,7 @@
           return;
         }
         const reg = await navigator.serviceWorker.ready;
-        const key = await loadVapidKey();
+        const key = await loadVAPIDKey();
         if (!key) throw new Error('VAPID key not available');
         const subscription = await reg.pushManager.subscribe({
           userVisibleOnly: true,
@@ -136,12 +135,10 @@
       }
     });
 
-    if (declineBtn) {
-      declineBtn.addEventListener('click', () => {
-        markDismissed();
-        card.remove();
-      });
-    }
+    declineBtn.addEventListener('click', () => {
+      markDismissed();
+      card.remove();
+    });
 
     document.body.appendChild(card);
     updateCardPosition(card);
@@ -153,26 +150,5 @@
     }
 
     return card;
-  }
-
-  function shouldShow() {
-    if (isSubscribed()) return false;
-    if (isDismissed()) return false;
-    if (Notification.permission !== 'default') return false;
-    return true;
-  }
-
-  async function init() {
-    if (!shouldShow()) return;
-
-    await new Promise(r => setTimeout(r, 2500));
-    if (!shouldShow()) return;
-    createCard();
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
   }
 })();
