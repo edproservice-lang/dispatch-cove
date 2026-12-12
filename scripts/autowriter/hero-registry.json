@@ -324,6 +324,15 @@
       "sourceUrl": "https://pixabay.com/photos/laptop-work-coffee-chart-man-6062423/",
       "sourceId": "6062423",
       "role": "hero"
+    },
+    {
+      "slug": "double-brokering-what-it-is-and-how-dispatchers-avoid-it",
+      "file": "src/assets/images/guide-double-brokering-what-it-is-and-how-dispatchers-avoid-it-1600.webp",
+      "sha256": "87571917c14728285a5c02982b5338775eec680d19e4bcc42f509aefd9cb3630",
+      "dhash": "3860585272707270",
+      "sourceUrl": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
+      "sourceId": "2284501",
+      "role": "hero"
     }
   ]
 }
