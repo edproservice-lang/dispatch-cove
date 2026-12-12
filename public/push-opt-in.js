@@ -91,14 +91,15 @@
         <button id="push-optin-enable" style="
           background: #22c55e; color: #ffffff; border: none;
           border-radius: 6px; padding: 8px 16px; font-size: 14px; font-weight: 600; cursor: pointer;
-        >Enable Notifications</button>
+      ">Enable Notifications</button>
       </div>
     `;
 
     const enableBtn = card.querySelector('#push-optin-enable');
     const declineBtn = card.querySelector('#push-optin-decline');
 
-    enableBtn.addEventListener('click', async () => {
+    if (enableBtn) {
+      enableBtn.addEventListener('click', async () => {
       enableBtn.disabled = true;
       enableBtn.textContent = 'Enabling...';
       try {
@@ -135,10 +136,12 @@
       }
     });
 
-    declineBtn.addEventListener('click', () => {
-      markDismissed();
-      card.remove();
-    });
+    if (declineBtn) {
+      declineBtn.addEventListener('click', () => {
+        markDismissed();
+        card.remove();
+      });
+    }
 
     document.body.appendChild(card);
     updateCardPosition(card);
