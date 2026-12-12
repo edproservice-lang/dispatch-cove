@@ -16,16 +16,16 @@
     try { return localStorage.getItem(DISMISSED_KEY) !== null; } catch { return false; }
   }
 
+  function isSubscribed() {
+    try { return localStorage.getItem(SUB_KEY) === '1'; } catch { return false; }
+  }
+
   function markDismissed() {
     try { localStorage.setItem(DISMISSED_KEY, Date.now()); } catch {}
   }
 
   function markSubscribed() {
     try { localStorage.setItem(SUB_KEY, '1'); } catch {}
-  }
-
-  function isSubscribed() {
-    try { return localStorage.getItem(SUB_KEY) === '1'; } catch { return false; }
   }
 
   function urlBase64ToUint8Array(base64String) {
@@ -48,14 +48,43 @@
     } catch { return null; }
   }
 
-  function showPrompt() {
+  function positionOptInAwayFromBanner(modal) {
+    const banner = document.querySelector('.cookie-banner');
+    if (!banner || banner.getAttribute('hidden') === '') return;
+
+    const bannerRect = banner.getBoundingClientRect();
+    const modalRect = modal.getBoundingClientRect();
+    const viewportWidth = window.innerWidth || document.documentElement.clientWidth;
+    const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+
+    let top, left;
+
+    if (bannerRect.bottom + modalRect.height + 20 <= viewportHeight) {
+      top = bannerRect.bottom + 20;
+    } else if (bannerRect.top - modalRect.height - 20 >= 0) {
+      top = bannerRect.top - modalRect.height - 20;
+    } else {
+      top = bannerRect.top + bannerRect.height / 2 - modalRect.height / 2;
+    }
+
+    if (bannerRect.right + modalRect.width + 20 <= viewportWidth) {
+      left = bannerRect.right + 20;
+    } else if (bannerRect.left - modalRect.width - 20 >= 0) {
+      left = bannerRect.left - modalRect.width - 20;
+    } else {
+      left = viewportWidth - modalRect.width - 20;
+    }
+
+    modal.style.left = `${left}px`;
+    modal.style.top = `${top}px`;
+  }
+
+  async function showPrompt() {
     if (isSubscribed() || isDismissed()) return;
 
     const now = Date.now();
     const dismissedAt = Number(localStorage.getItem(DISMISSED_KEY) || 0);
     if (dismissedAt && now - dismissedAt < 14 * 24 * 60 * 60 * 1000) return;
-
-    if (!hasConsentGiven()) return;
 
     const modal = document.createElement('div');
     modal.setAttribute('role', 'dialog');
@@ -79,6 +108,8 @@
     `;
 
     document.body.appendChild(modal);
+
+    positionOptInAwayFromBanner(modal);
 
     modal.addEventListener('click', (e) => {
       if (e.target.id === 'push-decline') {
@@ -137,7 +168,7 @@
   }
 
   function waitForCookieConsent(callback, maxWait = 15000) {
-    const start = Date.now();
+    const start = Date.now;
 
     function check() {
       const banner = document.querySelector('.cookie-banner');
@@ -164,15 +195,27 @@
       return;
     }
 
+    const banner = document.querySelector('.cookie-banner');
+
     if (hasConsentGiven()) {
       setTimeout(showPrompt, 3000);
       return;
     }
 
-    waitForCookieConsent(() => {
-      setTimeout(showPrompt, 300);
-    });
- }
+    if (banner && banner.getAttribute('hidden') !== '') {
+      setTimeout(showPrompt, 3000);
+      return;
+    }
+
+    if (banner && !banner.getAttribute('hidden')) {
+      waitForCookieConsent(() => {
+        setTimeout(showPrompt, 300);
+      });
+      return;
+    }
+
+    setTimeout(showPrompt, 3000);
+  }
 
   init();
 
@@ -186,5 +229,5 @@
     if (hasConsentGiven() && !isSubscribed() && !isDismissed()) {
       showPrompt();
     }
-  }, 5000);
+  }, 8000);
 })();
