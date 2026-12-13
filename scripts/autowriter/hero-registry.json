@@ -218,6 +218,15 @@
       "role": "hero"
     },
     {
+      "slug": "double-brokering-what-it-is-and-how-dispatchers-avoid-it",
+      "file": "src/assets/images/guide-double-brokering-what-it-is-and-how-dispatchers-avoid-it-1600.webp",
+      "sha256": "87571917c14728285a5c02982b5338775eec680d19e4bcc42f509aefd9cb3630",
+      "dhash": "3860585272707270",
+      "sourceUrl": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
+      "sourceId": "2284501",
+      "role": "hero"
+    },
+    {
       "slug": "free-load-boards-for-cargo-vans",
       "file": "src/assets/images/guide-free-load-boards-for-cargo-vans-1600.webp",
       "sha256": "2b167788b0b868e005ed911527d72f26ce0b07cb297d21a7d5231aff883e4c87",
@@ -233,6 +242,15 @@
       "dhash": "ececf8e8ececccec",
       "sourceUrl": "https://pixabay.com/photos/truckload-freight-services-9483157/",
       "sourceId": "9483157",
+      "role": "hero"
+    },
+    {
+      "slug": "load-board-scams-how-to-spot-fake-brokers",
+      "file": "src/assets/images/guide-load-board-scams-how-to-spot-fake-brokers-1600.webp",
+      "sha256": "0ded064c7b25e8feef14e93fa996ac8acf28756c7a6609ac41e7d6449e77deea",
+      "dhash": "94b1333b97cdcde5",
+      "sourceUrl": "https://pixabay.com/photos/laptop-work-coffee-chart-man-6062423/",
+      "sourceId": "6062423",
       "role": "hero"
     },
     {
@@ -317,21 +335,12 @@
       "role": "hero"
     },
     {
-      "slug": "load-board-scams-how-to-spot-fake-brokers",
-      "file": "src/assets/images/guide-load-board-scams-how-to-spot-fake-brokers-1600.webp",
-      "sha256": "0ded064c7b25e8feef14e93fa996ac8acf28756c7a6609ac41e7d6449e77deea",
-      "dhash": "94b1333b97cdcde5",
-      "sourceUrl": "https://pixabay.com/photos/laptop-work-coffee-chart-man-6062423/",
-      "sourceId": "6062423",
-      "role": "hero"
-    },
-    {
-      "slug": "double-brokering-what-it-is-and-how-dispatchers-avoid-it",
-      "file": "src/assets/images/guide-double-brokering-what-it-is-and-how-dispatchers-avoid-it-1600.webp",
-      "sha256": "87571917c14728285a5c02982b5338775eec680d19e4bcc42f509aefd9cb3630",
-      "dhash": "3860585272707270",
-      "sourceUrl": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
-      "sourceId": "2284501",
+      "slug": "hotshot-trucking-cost-per-mile",
+      "file": "src/assets/images/guide-hotshot-trucking-cost-per-mile-1600.webp",
+      "sha256": "8c19f10fa1b7c4316ef6541fe3e649c7d258ce67287914ed87a6546d49b1178c",
+      "dhash": "80c83034242c26e0",
+      "sourceUrl": "https://pixabay.com/photos/trucks-traffic-break-transport-3771870/",
+      "sourceId": "3771870",
       "role": "hero"
     }
   ]
