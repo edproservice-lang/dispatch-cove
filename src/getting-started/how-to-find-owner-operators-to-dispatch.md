@@ -137,7 +137,7 @@ Transparency builds trust immediately. Outline your service fees clearly. Many o
 
 ### Crafting a compelling value proposition
 
-Your value proposition must address the specific pain points of independent trucking. Most owner-operators hate paperwork, dread calling brokers, and lose money on poorly planned round trips. Your pitch should explicitly state how your service eliminates these headaches. For example, explain how you handle detention pay requests, secure quick-pay arrangements, and maintain organized digital records for tax season. When an operator realizes that outsourcing dispatching actually increases their weekly net earnings rather than just adding another bill, closing the agreement becomes much easier.
+Your value proposition must address the specific pain points of independent trucking. Most owner-operators hate paperwork, dread calling brokers, and lose money on poorly planned round trips. Your pitch should explicitly state how your service eliminates these headaches. For example, explain [how you handle detention pay requests](/owner-operators/detention-pay-trucking-how-to-document-and-bill-it/), secure quick-pay arrangements, and maintain organized digital records for tax season. When an operator realizes that outsourcing dispatching actually increases their weekly net earnings rather than just adding another bill, closing the agreement becomes much easier.
 
 ## How to choose carrier clients
 

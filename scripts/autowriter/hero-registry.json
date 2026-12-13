@@ -281,12 +281,30 @@
       "role": "hero"
     },
     {
+      "slug": "break-even-freight-rate",
+      "file": "src/assets/images/guide-break-even-freight-rate-1600.webp",
+      "sha256": "1a4a5df02f7421d07eb71d1a0ef01b58ca7339148bcb2d86f8588b3b5242ee29",
+      "dhash": "889c99599a363b3b",
+      "sourceUrl": "https://pixabay.com/photos/dump-truck-kaelble-k33-truck-6602140/",
+      "sourceId": "6602140",
+      "role": "hero"
+    },
+    {
       "slug": "eld-for-box-truck",
       "file": "src/assets/images/guide-eld-for-box-truck-1600.webp",
       "sha256": "3f6e046a98a6c261a0cb6031af750345a2b01e3aaaff2cb5e1a6ace9dccc218e",
       "dhash": "010071783c6636f8",
       "sourceUrl": "https://pixabay.com/photos/on-the-move-slow-shutter-truck-road-2284405/",
       "sourceId": "2284405",
+      "role": "hero"
+    },
+    {
+      "slug": "hotshot-trucking-cost-per-mile",
+      "file": "src/assets/images/guide-hotshot-trucking-cost-per-mile-1600.webp",
+      "sha256": "8c19f10fa1b7c4316ef6541fe3e649c7d258ce67287914ed87a6546d49b1178c",
+      "dhash": "80c83034242c26e0",
+      "sourceUrl": "https://pixabay.com/photos/trucks-traffic-break-transport-3771870/",
+      "sourceId": "3771870",
       "role": "hero"
     },
     {
@@ -335,21 +353,12 @@
       "role": "hero"
     },
     {
-      "slug": "hotshot-trucking-cost-per-mile",
-      "file": "src/assets/images/guide-hotshot-trucking-cost-per-mile-1600.webp",
-      "sha256": "8c19f10fa1b7c4316ef6541fe3e649c7d258ce67287914ed87a6546d49b1178c",
-      "dhash": "80c83034242c26e0",
-      "sourceUrl": "https://pixabay.com/photos/trucks-traffic-break-transport-3771870/",
-      "sourceId": "3771870",
-      "role": "hero"
-    },
-    {
-      "slug": "break-even-freight-rate",
-      "file": "src/assets/images/guide-break-even-freight-rate-1600.webp",
-      "sha256": "1a4a5df02f7421d07eb71d1a0ef01b58ca7339148bcb2d86f8588b3b5242ee29",
-      "dhash": "889c99599a363b3b",
-      "sourceUrl": "https://pixabay.com/photos/dump-truck-kaelble-k33-truck-6602140/",
-      "sourceId": "6602140",
+      "slug": "detention-pay-trucking-how-to-document-and-bill-it",
+      "file": "src/assets/images/guide-detention-pay-trucking-how-to-document-and-bill-it-1600.webp",
+      "sha256": "e12d65e53ea447cbeb4a14a5d439c875951f434afaa771a54dafd540223299ca",
+      "dhash": "f2e0c5c2d19d71b2",
+      "sourceUrl": "https://pixabay.com/photos/digger-excavator-engine-heavy-1867268/",
+      "sourceId": "1867268",
       "role": "hero"
     }
   ]
