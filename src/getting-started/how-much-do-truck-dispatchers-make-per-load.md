@@ -154,7 +154,7 @@ Choosing a percentage versus a flat fee affects risk. Percentages rise with high
 Dispatchers who provide route optimization, fuel‑card integration, or factoring assistance can command higher fees because they reduce carrier costs.
 
 ## How to set your fee structure
-Start by evaluating your operating costs—software, phone, office space, and any subscription fees for load boards or TMS platforms. A typical small‑office setup runs $150‑$300 per month. Divide that by your expected number of loads per month to find a break‑even fee.
+Start by evaluating your operating costs—software, phone, office space, and any subscription fees for load boards or TMS platforms. A typical small‑office setup runs $150‑$300 per month. Divide that by your expected number of loads per month to find a [break‑even fee](/owner-operators/break-even-freight-rate/).
 
 If you expect to book 30 loads a month, a $200 monthly cost translates to about $6.70 per load just to cover overhead. Add a profit margin of 20‑30 % and you arrive at a flat fee of roughly $10‑$12 per load, which is unrealistic for carriers. Most dispatchers therefore adopt a percentage model of 5‑8 % plus a modest $20‑$30 flat fee to ensure coverage of fixed costs while allowing earnings to scale with load value.
 

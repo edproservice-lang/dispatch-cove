@@ -131,7 +131,7 @@ When scaling beyond your immediate geographical area, digital databases become y
 
 Your pitch must focus entirely on what the owner-operator gains. Independent drivers are busy managing maintenance, driving legal hours, and keeping their equipment rolling. They do not want to hear about your daily routine; they want to know how you improve their bottom line.
 
-Start by highlighting your ability to source high-paying loads, handle tedious broker setup packets, and manage check-ins without interrupting their sleep. Show them how a [true rate per mile calculator](/tools/true-rate-per-mile/) uncovers hidden deadhead miles and helps lock in better freight. Keep your introductory conversation focused on their specific equipment type, preferred lanes, and revenue goals.
+Start by highlighting your ability to source high-paying loads, handle tedious broker setup packets, and manage check-ins without interrupting their sleep. Show them how a [true rate per mile calculator](/tools/true-rate-per-mile/) uncovers hidden deadhead miles and helps [lock in better freight](/owner-operators/break-even-freight-rate/). Keep your introductory conversation focused on their specific equipment type, preferred lanes, and revenue goals.
 
 Transparency builds trust immediately. Outline your service fees clearly. Many operators appreciate knowing how the numbers work, which you can illustrate using a [dispatch fee calculator](/tools/dispatch-fee/) during your initial consultation. Make sure they understand that you handle back-office tasks while they keep 100% of their gross revenue minus your agreed fee.
 

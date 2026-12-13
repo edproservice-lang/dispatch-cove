@@ -125,7 +125,7 @@ story:
 
 ## The short answer
 
-Cost per mile is every dollar it takes to run the truck in a month, divided by every mile that truck ran in the same month, loaded and empty. Enter your own costs in the free calculator, then compare that break-even figure with what a load actually pays once empty miles are counted.
+Cost per mile is every dollar it takes to run the truck in a month, divided by every mile that truck ran in the same month, loaded and empty. Enter your own costs in the free calculator, then compare that [break-even figure](/owner-operators/break-even-freight-rate/) with what a load actually pays once empty miles are counted.
 
 A posted rate per loaded mile can look fine until you put it next to that break-even number. If the load also needs empty miles, a dispatch percentage, or a factoring fee, the gap can close quickly. The point of the math is not to produce a market average. It is to give you a figure built from your own books, so you can decide whether a specific trip belongs on the truck.
 

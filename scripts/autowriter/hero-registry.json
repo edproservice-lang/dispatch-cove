@@ -342,6 +342,15 @@
       "sourceUrl": "https://pixabay.com/photos/trucks-traffic-break-transport-3771870/",
       "sourceId": "3771870",
       "role": "hero"
+    },
+    {
+      "slug": "break-even-freight-rate",
+      "file": "src/assets/images/guide-break-even-freight-rate-1600.webp",
+      "sha256": "1a4a5df02f7421d07eb71d1a0ef01b58ca7339148bcb2d86f8588b3b5242ee29",
+      "dhash": "889c99599a363b3b",
+      "sourceUrl": "https://pixabay.com/photos/dump-truck-kaelble-k33-truck-6602140/",
+      "sourceId": "6602140",
+      "role": "hero"
     }
   ]
 }
