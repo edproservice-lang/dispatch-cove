@@ -187,7 +187,7 @@ Break‑Even Rate = Fixed Cost per Mile + Variable Cost per Mile
 ```
 
 ### Step 5: Adjust for profit margin and accessorials
-If you aim for a modest profit, add a target amount (e.g., $0.15‑$0.25 per mile). Also, factor in any guaranteed accessorial fees such as layover, detention, or loading assistance that will offset the net rate.
+If you aim for a modest profit, add a target amount (e.g., $0.15‑$0.25 per mile). Also, factor in any guaranteed accessorial fees such as layover, detention, or [loading assistance](/owner-operators/lumper-fees-who-pays-how-to-get-reimbursed/) that will offset the net rate.
 
 ### Worked example
 | Item | Monthly Cost | Expected Miles | Cost per Mile |

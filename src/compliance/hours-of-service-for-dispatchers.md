@@ -123,7 +123,7 @@ The number on a load board is a rate and a distance, not a clock. You still have
 
 Deadhead is driving. Empty miles to the pickup, between stops, or to a legal parking place consume the 11-hour driving limit and run down the 14-hour window. If you want the pay viewed against those miles, use the [true rate per mile calculator](/tools/true-rate-per-mile/). For hours of service, the same empty miles are time.
 
-On-duty time at a shipper or receiver counts against the 14-hour window even when the wheels are not turning. A late loading appointment, a long queue at the dock, or a lumper wait can erase the time you thought you had for the next leg. [Detention is an invoice problem](/owner-operators/detention-pay-trucking-how-to-document-and-bill-it/) later. It is a hours problem while it is happening.
+On-duty time at a shipper or receiver counts against the 14-hour window even when the wheels are not turning. A late loading appointment, a long queue at the dock, or a [lumper wait](/owner-operators/lumper-fees-who-pays-how-to-get-reimbursed/) can erase the time you thought you had for the next leg. [Detention is an invoice problem](/owner-operators/detention-pay-trucking-how-to-document-and-bill-it/) later. It is a hours problem while it is happening.
 
 Appointments are only useful if they sit inside the window the driver actually has. A 6:00 a.m. pickup after a long previous day, or a tight delivery that assumes no traffic and no dock delay, is how loads get booked and then fail. Ask for the driver’s remaining drive time, remaining 14-hour time, and next required break before you promise a broker a window.
 

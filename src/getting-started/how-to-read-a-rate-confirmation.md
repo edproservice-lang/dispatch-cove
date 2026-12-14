@@ -107,7 +107,7 @@ autowriter:
 
 ## The short answer
 
-To read a rate confirmation, audit the broker and carrier details, pickup and delivery appointments, equipment specs, rate breakdown, and accessorial policies before signing. A clear **rate confirmation example** lays out linehaul pay, fuel surcharges, detention terms, and special load instructions to create a legally binding agreement between a licensed freight broker and a motor carrier.
+To read a rate confirmation, audit the broker and carrier details, pickup and delivery appointments, equipment specs, rate breakdown, and [accessorial policies](/owner-operators/lumper-fees-who-pays-how-to-get-reimbursed/) before signing. A clear **rate confirmation example** lays out linehaul pay, fuel surcharges, detention terms, and special load instructions to create a legally binding agreement between a licensed freight broker and a motor carrier.
 
 **Who this is for:** Independent dispatchers, fleet managers, and owner-operators who need to review, audit, and sign freight rate confirmations accurately.
 
