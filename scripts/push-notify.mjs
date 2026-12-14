@@ -55,7 +55,7 @@ function changedAddedMarkdown(articlePath) {
     return result;
   }
   try {
-    const out = execSync(`git diff --name-only --diff-filter-A ${JSON.stringify(before)} ${JSON.stringify(after)}`, {
+    const out = execSync(`git diff --name-only --diff-filter=A ${JSON.stringify(before)} ${JSON.stringify(after)}`, {
       encoding: "utf8",
     });
     let result = out.split("\n").map((s) => s.trim()).filter((s) => s.startsWith("src/") && s.endsWith(".md"));
@@ -150,7 +150,9 @@ async function main() {
     } catch {}
   }
 
-  const unpublished = guides.filter((g) => !sentUrls.has(g.url));
+  const seen = new Set();
+  const uniqueGuides = guides.filter((g) => (seen.has(g.url) ? false : (seen.add(g.url), true)));
+  const unpublished = uniqueGuides.filter((g) => !sentUrls.has(g.url));
   const toProcess = unpublished.slice(0, 3);
 
   if (toProcess.length === 0) {
@@ -163,7 +165,7 @@ async function main() {
     const title = data.title;
     const body = data.description || data.dek || (title + " Read more");
     const hero = data.hero ? `${site.url}${data.hero}-800.webp` : "";
-    const image = hero ? `${site.url}${data.hero}.webp` : "";
+    const image = hero;
 
     if (DRY_RUN) {
       console.log(`DRY RUN: would push "${title}" -> ${url}`);
@@ -172,6 +174,7 @@ async function main() {
 
     if (!PUSH_WORKER_URL || !PUSH_NOTIFY_SECRET) {
       console.error('Missing PUSH_WORKER_URL or PUSH_NOTIFY_SECRET');
+      process.exitCode = 1;
       continue;
     }
 
@@ -199,16 +202,17 @@ async function main() {
         if (!resp.ok) {
           const txt = await resp.text();
           console.error(`Notify failed: ${resp.status} ${txt}`);
+          process.exitCode = 1;
           break;
         }
 
         const ndata = await resp.json();
-        sentUrls.add(url);
         cursor = ndata.cursor;
-
-        console.log(`Sent: ${title} ${cursor ? "(next cursor)" : "(done)"}`);
+        console.log(`Notify response: sent=${ndata.sent ?? "?"} failed=${ndata.failed ?? "?"} removed=${ndata.removed ?? "?"} ${cursor ? "(next cursor)" : "(done)"}`);
+        if (!cursor) sentUrls.add(url);
       } catch (err) {
         console.error('Notify error:', err.message);
+        process.exitCode = 1;
         break;
       }
 

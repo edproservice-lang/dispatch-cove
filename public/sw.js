@@ -1,61 +1,47 @@
-const CACHE_NAME = 'dispatch-cove-v1';
-const ICON_PATH = '/android-chrome-192x192.png';
-const BADGE_PATH = '/android-chrome-192x192.png';
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 
-self.addEventListener('install', (event) => {
-  self.skipWaiting();
-});
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
-});
-
-self.addEventListener('push', (event) => {
+self.addEventListener('push', function (event) {
   if (!event.data) return;
-
   let payload;
   try {
     payload = event.data.json();
   } catch {
     return;
   }
-
-  const { title, body, url, image } = payload;
-  if (!title || !body) return;
+  const title = payload.title || 'Dispatch Cove';
+  const body = payload.body || '';
+  const icon = payload.icon || '/android-chrome-192x192.png';
+  const badge = payload.badge || '/android-chrome-192x192.png';
+  const url = payload.url || '/';
 
   const options = {
-    body,
-    icon: ICON_PATH,
-    badge: BADGE_PATH,
-    data: { url: url || '/' },
-    image: image || undefined,
-    requireInteraction: true,
-    silent: false,
+    body: body,
+    icon: icon,
+    badge: badge,
+    image: payload.image || undefined,
     vibrate: [200, 100, 200],
-    timestamp: Date.now(),
+    tag: 'dispatch-cove',
+    data: { url: url },
   };
 
-  event.waitUntil(
-    self.registration.showNotification(title, options)
-  );
+  event.waitUntil(self.registration.showNotification(title, options));
 });
 
-self.addEventListener('notificationclick', (event) => {
+self.addEventListener('notificationclick', function (event) {
   event.notification.close();
-
-  const targetUrl = event.notification.data?.url || '/';
-  const origin = self.location.origin;
-
-  const absoluteUrl = targetUrl.startsWith('http') ? targetUrl : new URL(targetUrl, origin).href;
-
+  const url = new URL((event.notification.data && event.notification.data.url) || '/', self.location.origin).href;
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
       for (const client of clients) {
-        if (client.url === absoluteUrl && 'focus' in client) {
-          return client.focus();
+        if (client.url === url && 'focus' in client) return client.focus();
+      }
+      for (const client of clients) {
+        if (new URL(client.url).origin === self.location.origin && 'navigate' in client) {
+          return client.navigate(url).then((c) => (c && 'focus' in c ? c.focus() : undefined));
         }
       }
-      return self.clients.openWindow(absoluteUrl);
+      return self.clients.openWindow(url);
     })
   );
 });
