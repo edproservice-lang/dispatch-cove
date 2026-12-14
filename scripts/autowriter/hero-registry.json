@@ -290,6 +290,15 @@
       "role": "hero"
     },
     {
+      "slug": "detention-pay-trucking-how-to-document-and-bill-it",
+      "file": "src/assets/images/guide-detention-pay-trucking-how-to-document-and-bill-it-1600.webp",
+      "sha256": "e12d65e53ea447cbeb4a14a5d439c875951f434afaa771a54dafd540223299ca",
+      "dhash": "f2e0c5c2d19d71b2",
+      "sourceUrl": "https://pixabay.com/photos/digger-excavator-engine-heavy-1867268/",
+      "sourceId": "1867268",
+      "role": "hero"
+    },
+    {
       "slug": "eld-for-box-truck",
       "file": "src/assets/images/guide-eld-for-box-truck-1600.webp",
       "sha256": "3f6e046a98a6c261a0cb6031af750345a2b01e3aaaff2cb5e1a6ace9dccc218e",
@@ -353,12 +362,12 @@
       "role": "hero"
     },
     {
-      "slug": "detention-pay-trucking-how-to-document-and-bill-it",
-      "file": "src/assets/images/guide-detention-pay-trucking-how-to-document-and-bill-it-1600.webp",
-      "sha256": "e12d65e53ea447cbeb4a14a5d439c875951f434afaa771a54dafd540223299ca",
-      "dhash": "f2e0c5c2d19d71b2",
-      "sourceUrl": "https://pixabay.com/photos/digger-excavator-engine-heavy-1867268/",
-      "sourceId": "1867268",
+      "slug": "box-truck-cost-per-mile-what-to-count",
+      "file": "src/assets/images/guide-box-truck-cost-per-mile-what-to-count-1600.webp",
+      "sha256": "7f8ccf52576be36fdfe80dd9fc743f82c68faf52551796c7f5529de9f0db5f38",
+      "dhash": "e0c0e8829c0e0140",
+      "sourceUrl": "https://pixabay.com/photos/road-train-truck-australia-1185254/",
+      "sourceId": "1185254",
       "role": "hero"
     }
   ]
