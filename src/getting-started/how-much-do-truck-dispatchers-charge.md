@@ -125,7 +125,7 @@ Dispatchers generally structure their pricing in a few standard ways. Choosing t
 </figure>
 ### Percentage of Gross Revenue
 
-The most common pricing method is a percentage split based on the gross revenue of the loads booked. Independent dispatchers usually charge between 5% and 10% of the linehaul or gross load pay. If a dispatcher books $10,000 in freight for your flatbed or dry van in a given week at an 8% rate, your fee is $800. This model aligns the dispatcher's incentives with your own: higher-paying loads mean higher earnings for both parties. If your truck sits for maintenance or encounters slow market conditions, the dispatcher makes nothing for that period, which shares some of the operational risk.
+The most common pricing method is a [percentage split](/owner-operators/dispatcher-fee-break-even-one-truck/) based on the gross revenue of the loads booked. Independent dispatchers usually charge between 5% and 10% of the linehaul or gross load pay. If a dispatcher books $10,000 in freight for your flatbed or dry van in a given week at an 8% rate, your fee is $800. This model aligns the dispatcher's incentives with your own: higher-paying loads mean higher earnings for both parties. If your truck sits for maintenance or encounters slow market conditions, the dispatcher makes nothing for that period, which shares some of the operational risk.
 
 ### Flat Weekly Fees
 

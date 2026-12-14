@@ -369,6 +369,15 @@
       "sourceUrl": "https://pixabay.com/photos/road-train-truck-australia-1185254/",
       "sourceId": "1185254",
       "role": "hero"
+    },
+    {
+      "slug": "dispatcher-fee-break-even-one-truck",
+      "file": "src/assets/images/guide-dispatcher-fee-break-even-one-truck-1600.webp",
+      "sha256": "0a3e0df3a355a58a5e81913cabb3ff84dca0176ab9bc186f19f3a252c0c00bcb",
+      "dhash": "f8f89f2b75f39fb3",
+      "sourceUrl": "https://pixabay.com/photos/truck-pickup-chevrolet-cheve-s10-8497705/",
+      "sourceId": "8497705",
+      "role": "hero"
     }
   ]
 }
