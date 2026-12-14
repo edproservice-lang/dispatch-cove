@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-lumper-fees-who-pays-how-to-get-reimbursed
 heroHeight: 900
 heroAlt: Truck driver at a dock with a lumper assisting the load
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-lumper-fees-who-pays-how-to-get-reimbursed-1600.webp
 ogAlt: Truck driver at a dock with a lumper assisting the load
 permalink: /owner-operators/lumper-fees-who-pays-how-to-get-reimbursed/

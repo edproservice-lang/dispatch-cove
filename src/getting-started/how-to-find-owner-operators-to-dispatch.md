@@ -14,7 +14,7 @@ readTime: 6 min read
 hero: /assets/images/guide-how-to-find-owner-operators-to-dispatch
 heroHeight: 900
 heroAlt: An independent truck dispatcher reviewing load boards and carrier documents in a home office.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp
 ogAlt: An independent truck dispatcher reviewing load boards and carrier documents in a home office.
 permalink: /getting-started/how-to-find-owner-operators-to-dispatch/

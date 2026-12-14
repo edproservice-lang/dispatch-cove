@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-box-truck-cost-per-mile-what-to-count
 heroHeight: 900
 heroAlt: Box truck cruising on an interstate highway
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-box-truck-cost-per-mile-what-to-count-1600.webp
 ogAlt: Box truck cruising on an interstate highway
 permalink: /owner-operators/box-truck-cost-per-mile-what-to-count/

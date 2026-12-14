@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-detention-pay-trucking-how-to-document-and-bill-it
 heroHeight: 900
 heroAlt: A semi truck parked at a modern warehouse loading dock waiting for freight.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-detention-pay-trucking-how-to-document-and-bill-it-1600.webp
 ogAlt: A semi truck parked at a modern warehouse loading dock waiting for freight.
 permalink: /owner-operators/detention-pay-trucking-how-to-document-and-bill-it/

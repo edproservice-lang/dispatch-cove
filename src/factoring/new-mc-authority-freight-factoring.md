@@ -14,7 +14,7 @@ authorId: emma-collins
 hero: /assets/images/guide-new-mc-authority-freight-factoring
 heroHeight: 900
 heroAlt: Dispatch office with trucks on screens and paperwork
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-new-mc-authority-freight-factoring-1600.webp
 ogAlt: Dispatch office with trucks on screens and paperwork
 permalink: /factoring/new-mc-authority-freight-factoring/

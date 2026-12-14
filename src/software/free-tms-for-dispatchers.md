@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-free-tms-for-dispatchers
 heroHeight: 900
 heroAlt: A truck dispatcher at a clean office desk reviewing freight load schedules on computer monitors.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-free-tms-for-dispatchers-1600.webp
 ogAlt: A truck dispatcher at a clean office desk reviewing freight load schedules on computer monitors.
 permalink: /software/free-tms-for-dispatchers/

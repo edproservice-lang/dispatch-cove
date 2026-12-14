@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-free-load-boards-for-cargo-vans
 heroHeight: 900
 heroAlt: A white Sprinter cargo van traveling along a highway delivering freight.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-free-load-boards-for-cargo-vans-1600.webp
 ogAlt: A white Sprinter cargo van traveling along a highway delivering freight.
 permalink: /load-boards/free-load-boards-for-cargo-vans/

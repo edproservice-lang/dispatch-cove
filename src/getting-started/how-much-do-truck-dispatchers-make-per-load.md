@@ -14,7 +14,7 @@ authorId: emma-collins
 hero: /assets/images/guide-how-much-do-truck-dispatchers-make-per-load
 heroHeight: 900
 heroAlt: Dispatch office with monitors showing freight loads and rates
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-how-much-do-truck-dispatchers-make-per-load-1600.webp
 ogAlt: Dispatch office with monitors showing freight loads and rates
 permalink: /getting-started/how-much-do-truck-dispatchers-make-per-load/

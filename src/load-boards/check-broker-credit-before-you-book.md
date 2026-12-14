@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-check-broker-credit-before-you-book
 heroHeight: 900
 heroAlt: Dispatch office with multiple computer monitors displaying load and broker data
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-check-broker-credit-before-you-book-1600.webp
 ogAlt: Dispatch office with multiple computer monitors displaying load and broker data
 permalink: /load-boards/check-broker-credit-before-you-book/

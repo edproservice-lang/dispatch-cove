@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-double-brokering-what-it-is-and-how-dispatchers-avoid-it
 heroHeight: 900
 heroAlt: A truck dispatcher working at a desk reviewing freight paperwork and load listings
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-double-brokering-what-it-is-and-how-dispatchers-avoid-it-1600.webp
 ogAlt: A truck dispatcher working at a desk reviewing freight paperwork and load listings
 permalink: /load-boards/double-brokering-what-it-is-and-how-dispatchers-avoid-it/
