@@ -1,0 +1,31 @@
+name: Muse images
+on:
+  push:
+    branches: ["muse/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  images:
+    if: ${{ !contains(github.event.head_commit.message, '[muse-images]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm i --no-save sharp@0.34
+      - run: node scripts/muse-hero-fix.mjs
+      - run: npm run build
+      - name: Commit images
+        run: |
+          git config user.name "edproservice-lang"
+          git config user.email "edproservice@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then echo unchanged; exit 0; fi
+          git commit -m "Muse hero images [muse-images]"
+          git push origin HEAD:${{ github.ref_name }}
