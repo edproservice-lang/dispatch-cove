@@ -31,17 +31,5 @@ self.addEventListener('push', function (event) {
 self.addEventListener('notificationclick', function (event) {
   event.notification.close();
   const url = new URL((event.notification.data && event.notification.data.url) || '/', self.location.origin).href;
-  event.waitUntil(
-    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
-      for (const client of clients) {
-        if (client.url === url && 'focus' in client) return client.focus();
-      }
-      for (const client of clients) {
-        if (new URL(client.url).origin === self.location.origin && 'navigate' in client) {
-          return client.navigate(url).then((c) => (c && 'focus' in c ? c.focus() : undefined));
-        }
-      }
-      return self.clients.openWindow(url);
-    })
-  );
+  event.waitUntil(clients.openWindow(url));
 });
