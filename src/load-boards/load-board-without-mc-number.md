@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-load-board-without-mc-number
 heroHeight: 900
 heroAlt: A truck dispatcher working at a computer station managing freight workflows.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-load-board-without-mc-number-1600.webp
 ogAlt: A truck dispatcher working at a computer station managing freight workflows.
 permalink: /load-boards/load-board-without-mc-number/

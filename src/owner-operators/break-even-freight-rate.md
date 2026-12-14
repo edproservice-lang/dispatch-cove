@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-break-even-freight-rate
 heroHeight: 900
 heroAlt: Driver reviewing a spreadsheet of expenses and mileage on a laptop in a truck cabin
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-break-even-freight-rate-1600.webp
 ogAlt: Driver reviewing a spreadsheet of expenses and mileage on a laptop in a truck cabin
 permalink: /owner-operators/break-even-freight-rate/

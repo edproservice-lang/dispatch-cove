@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-dispatcher-fee-break-even-one-truck
 heroHeight: 900
 heroAlt: Dispatcher reviewing load board on computer in a truck office
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-dispatcher-fee-break-even-one-truck-1600.webp
 ogAlt: Dispatcher reviewing load board on computer in a truck office
 permalink: /owner-operators/dispatcher-fee-break-even-one-truck/

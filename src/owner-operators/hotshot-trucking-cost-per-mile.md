@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-hotshot-trucking-cost-per-mile
 heroHeight: 900
 heroAlt: A modern heavy-duty pickup truck with a flatbed trailer parked at a highway rest stop.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-hotshot-trucking-cost-per-mile-1600.webp
 ogAlt: A modern heavy-duty pickup truck with a flatbed trailer parked at a highway rest stop.
 permalink: /owner-operators/hotshot-trucking-cost-per-mile/

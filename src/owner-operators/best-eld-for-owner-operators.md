@@ -14,7 +14,7 @@ authorId: nate-brooks
 hero: /assets/images/guide-best-eld-for-owner-operators
 heroHeight: 900
 heroAlt: A truck driver glances at an electronic logging device mounted on the dashboard.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-best-eld-for-owner-operators-1600.webp
 ogAlt: A truck driver glances at an electronic logging device mounted on the dashboard.
 permalink: /owner-operators/best-eld-for-owner-operators/

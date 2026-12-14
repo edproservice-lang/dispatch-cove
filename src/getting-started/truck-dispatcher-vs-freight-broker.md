@@ -14,7 +14,7 @@ readTime: 6 min read
 hero: /assets/images/guide-truck-dispatcher-vs-freight-broker
 heroHeight: 900
 heroAlt: A truck dispatcher reviewing load boards and carrier documents in a US office.
-heroCaption: "Stock photo: Pixabay"
+heroCaption: "Photo: Dispatch Cove"
 ogImage: /assets/images/guide-truck-dispatcher-vs-freight-broker-1600.webp
 ogAlt: A truck dispatcher reviewing load boards and carrier documents in a US office.
 permalink: /getting-started/truck-dispatcher-vs-freight-broker/

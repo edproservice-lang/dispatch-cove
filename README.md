@@ -13,3 +13,8 @@ npm run dev
 The `{% product "id" %}` shortcode renders the offer box. When a live affiliate URL is present, the photo and button use `rel="sponsored nofollow noopener"` and `target="_blank"`. A short commission note is inserted before the first offer link. Do not invent tests, statistics, or testimonials, and do not write that a product was or was not tested.
 
 The autowriter at `scripts/autowriter/` publishes two guides a day via `.github/workflows/daily-articles.yml` (09:17 America/Fortaleza). Gemini is the primary writer; Groq is the fallback.
+
+
+## Hero images
+
+Every guide's hero image must be directly related to the article title/topic (a reader should recognize the subject from the image alone) and photorealistic — no generic stock scenes, sunsets, or unrelated vehicles/objects. The Web Story cover (p1/poster) uses the same on-topic image. Muse reviews published heroes against this rule and replaces off-topic ones; the autowriter itself is not changed by Muse.
