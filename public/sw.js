@@ -23,6 +23,8 @@ self.addEventListener('push', function (event) {
     vibrate: [200, 100, 200],
     tag: 'dispatch-cove',
     data: { url: url },
+    actions: [{ action: 'open', title: 'Read the guide' }],
+    renotify: true,
   };
 
   event.waitUntil(self.registration.showNotification(title, options));
