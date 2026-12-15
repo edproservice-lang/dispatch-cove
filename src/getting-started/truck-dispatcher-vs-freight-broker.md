@@ -174,6 +174,8 @@ When calculating true profitability for a carrier or a dispatch business, unders
 - Brokers keep up-to-date surety bonds and maintain transparent communication with carriers regarding load status and quick-pay options.
 - Carriers verify that anyone booking loads on their behalf is properly authorized as an agent or legitimate broker.
 
+If the dispatcher side of this comparison is what your truck needs, <a class="affiliate-link" data-product="Grow Trucking" href="https://www.growtrucking.com/r/jjadfts9" rel="sponsored nofollow noopener" target="_blank">Grow Trucking works as a dispatch service for owner-operators</a> — booking loads and handling paperwork under your authority, not as a broker.
+
 ## Who it's ideal for
 
 Operating as a truck dispatcher is ideal for detail-oriented organizers, former truck drivers, and administrative professionals who want to support small fleets without the heavy financial requirements of a surety bond. Acting as a freight broker suits sales-driven professionals who enjoy building enterprise relationships with shippers, managing large financial transactions, and scaling a brokerage business with multiple agent terminals.

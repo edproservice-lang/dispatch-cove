@@ -1,4 +1,21 @@
 const products = {
+  "grow-trucking": {
+    name: "Grow Trucking dispatch service",
+    summary:
+      "Grow Trucking pairs owner-operators and small fleets with a dedicated dispatcher who books loads, negotiates rates, and handles broker setup and paperwork, with 24/7 support and no long-term contract.",
+    points: [
+      "A dedicated dispatcher searches load boards, negotiates rates, and plans routes around your equipment and preferred lanes.",
+      "Broker setup packets, rate confirmations, invoicing, and payment follow-up are handled for you while you drive.",
+      "Pricing is typically 5%–8% of gross for dry van, reefer, flatbed, and power only, or a flat US$300 per week per truck, with no setup or cancellation fee.",
+    ],
+    href: "https://www.growtrucking.com/r/jjadfts9",
+    cta: "See Grow Trucking dispatch plans",
+    image: "",
+    alt: "",
+    width: 0,
+    height: 0,
+    caption: "Affiliate link: Dispatch Cove may earn a commission if you sign up through this link, at no extra cost to you.",
+  },
   "qp-trucking": {
     name: "QP Trucking factoring",
     summary:

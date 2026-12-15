@@ -173,6 +173,8 @@ Independent dispatchers operate under specific regulatory frameworks established
 - You maintain open communication about your scheduling preferences and maintenance downtime.
 - You regularly review your financial returns to ensure the dispatch fee matches the value generated.
 
+For a published benchmark to compare against, <a class="affiliate-link" data-product="Grow Trucking" href="https://www.growtrucking.com/r/jjadfts9" rel="sponsored nofollow noopener" target="_blank">Grow Trucking’s dispatch service</a> lists typical pricing of 5%–8% of gross or US$300 per week flat, with 24/7 support and no long-term contract.
+
 ## Who It Is Ideal For
 
 This pricing structure and service model are ideal for independent owner-operators and small fleet owners who want professional load negotiation and back-office support without taking on the overhead of a full-time W-2 employee. It suits operators who prefer performance-based partnerships where the dispatcher is directly motivated to find profitable freight to keep revenue flowing every week.

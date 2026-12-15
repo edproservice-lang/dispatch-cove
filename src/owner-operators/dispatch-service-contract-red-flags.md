@@ -162,6 +162,8 @@ Selecting the right dispatch relationship requires reviewing terms against your 
 <figcaption>Photo: <a href="https://pixabay.com/photos/business-signature-contract-962355/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
+One way to sidestep most of these traps is choosing a service with plain terms up front: <a class="affiliate-link" data-product="Grow Trucking" href="https://www.growtrucking.com/r/jjadfts9" rel="sponsored nofollow noopener" target="_blank">Grow Trucking dispatch</a> publishes its pricing (typically 5%–8% of gross or US$300 a week flat) and does not lock carriers into a long-term contract.
+
 ## Check before you commit
 
 Before signing any dispatch agreement, run through a structured review process. Verify that every clause supports your operational independence and protects your financial assets.

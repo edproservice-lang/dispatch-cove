@@ -40,7 +40,7 @@ ogType: article
       <figcaption>{{ heroCaption }}</figcaption>
     </figure>
     <article class="prose">
-      {{ content | withAffiliateNote | safe }}
+      {{ content | withGrowBanners | withAffiliateNote | safe }}
       {% if faq %}
       <section class="faq" aria-labelledby="faq-title">
         <h2 id="faq-title">Questions people actually ask</h2>

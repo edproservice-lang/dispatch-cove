@@ -94,6 +94,77 @@ function findAffiliateNoteInsertionPoint(before) {
   return before.length;
 }
 
+// Grow Trucking affiliate banners (João's official partner link lives in
+// products.js). Three different designs rotate through every guide — intro
+// after the short answer, mid-article, and a closing box — so existing and
+// future autowriter articles carry them without editing each file. Every
+// banner labels itself as an affiliate link and discloses the commission.
+const GROW_DISCLOSURE =
+  "Affiliate link — Dispatch Cove may earn a commission if you sign up, at no extra cost to you.";
+
+function growBanner(variant) {
+  const product = products["grow-trucking"];
+  if (!product || !hasLiveHref(product)) return "";
+  const href = esc(product.href);
+  const link = (cls, label) =>
+    `<a class="${cls} affiliate-link" data-product="Grow Trucking" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+  const brand = `<span class="grow-brand"><span class="grow-brand-mark" aria-hidden="true">G</span> Grow Trucking</span>`;
+  if (variant === "mid") {
+    return `<aside class="product grow-banner grow-banner--mid" aria-label="Grow Trucking dispatch service offer">
+      <p class="product-kicker">Sponsored · Dispatch service</p>
+      <div class="grow-banner-body">
+        ${brand}
+        <h3>Let a dedicated dispatcher hunt loads while you drive</h3>
+        <ul class="grow-points">
+          <li>Dedicated dispatcher for your truck and lanes</li>
+          <li>Broker setup, rate confirmations, and invoicing handled</li>
+          <li>No long-term contract — stop whenever you want</li>
+        </ul>
+        ${link("btn grow-cta", "Check if Grow Trucking fits your truck")}
+        <p class="grow-disclosure">${GROW_DISCLOSURE}</p>
+      </div>
+    </aside>`;
+  }
+  if (variant === "end") {
+    return `<aside class="product grow-banner grow-banner--end" aria-label="Grow Trucking dispatch service offer">
+      <p class="product-kicker">Sponsored · Dispatch service</p>
+      <div class="grow-banner-body">
+        ${brand}
+        <h3>Ready to stop chasing loads after hours?</h3>
+        <p>Grow Trucking books freight, negotiates rates, and runs the paperwork for owner-operators and small fleets — dry van, reefer, flatbed, hotshot, box truck, and power only, with 24/7 support.</p>
+        ${link("btn grow-cta", "Talk to Grow Trucking")}
+        <p class="grow-disclosure">${GROW_DISCLOSURE}</p>
+      </div>
+    </aside>`;
+  }
+  // intro + home/silo wide banner
+  return `<aside class="product grow-banner grow-banner--intro" aria-label="Grow Trucking dispatch service offer">
+    <p class="product-kicker">Sponsored · Dispatch service</p>
+    <div class="grow-banner-body">
+      ${brand}
+      <h3>Need a dispatcher who works for your truck?</h3>
+      <p>Grow Trucking gives you a dedicated dispatcher who finds loads, negotiates rates, and handles the paperwork — so your hours go to driving, not load boards.</p>
+      <p class="grow-price"><strong>5%–8% of gross</strong> <span>or</span> <strong>US$300/week flat</strong> <span>· no long-term contract · 24/7 support</span></p>
+      ${link("btn grow-cta", "See Grow Trucking dispatch plans")}
+      <p class="grow-disclosure">${GROW_DISCLOSURE}</p>
+    </div>
+  </aside>`;
+}
+
+function withGrowBanners(content) {
+  const html = String(content ?? "");
+  if (!html || html.includes("grow-banner")) return html;
+  const headings = [...html.matchAll(/<h2\b[^>]*>/gi)].map((m) => m.index);
+  if (headings.length < 3) return html + growBanner("end");
+  const introAt = headings[1]; // right after the short-answer section
+  const midIdx = Math.min(headings.length - 2, Math.max(2, Math.floor(headings.length * 0.55)));
+  const midAt = headings[midIdx];
+  let out = html.slice(0, introAt) + growBanner("intro") + html.slice(introAt, midAt)
+    + growBanner("mid") + html.slice(midAt);
+  out += growBanner("end");
+  return out;
+}
+
 function withAffiliateNote(content) {
   const html = String(content ?? "");
   if (!html || html.includes('class="affiliate-note"') || html.includes("class='affiliate-note'")) return html;
@@ -198,6 +269,10 @@ export default function (eleventyConfig) {
     return [...same, ...other].slice(0, 3);
   });
   eleventyConfig.addFilter("withAffiliateNote", withAffiliateNote);
+  eleventyConfig.addFilter("withGrowBanners", withGrowBanners);
+  // Wide banner for home/shelf pages; emits the commission note first so it
+  // always precedes the first affiliate link on the page.
+  eleventyConfig.addShortcode("growBanner", () => AFFILIATE_NOTE_HTML + growBanner("intro"));
   eleventyConfig.addFilter("isoDate", toIsoDate);
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {
