@@ -1,4 +1,5 @@
-// Decode Muse hero images and regenerate hero + story cover sizes.
+// Decode Muse hero images, regenerate hero + story cover sizes, and convert
+// article mid images + author photos (JPGs already in the repo) to light WebP.
 import { readFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import sharp from 'sharp';
 for (const file of readdirSync('scripts/muse-heroes')) {
@@ -15,4 +16,16 @@ for (const file of readdirSync('scripts/muse-heroes')) {
     await sharp(buf).resize(720, 960, { fit: 'cover' }).webp({ quality: 82 }).toFile(`src/assets/images/stories/${slug}.webp`);
   }
   console.log('hero fixed', slug);
+}
+
+// Mid-article and author images: JPG -> WebP (alt/WebP audit fix, 2026-12-14).
+// Source JPGs stay in the repo; markup references the .webp versions.
+for (const [dir, maxWidth] of [["src/assets/images/articles", 1200], ["src/assets/images/authors", 512]]) {
+  if (!existsSync(dir)) continue;
+  for (const file of readdirSync(dir)) {
+    if (!file.endsWith(".jpg")) continue;
+    const out = `${dir}/${file.replace(/\.jpg$/, ".webp")}`;
+    await sharp(`${dir}/${file}`).resize({ width: maxWidth, withoutEnlargement: true }).webp({ quality: 80 }).toFile(out);
+    console.log("webp", out);
+  }
 }

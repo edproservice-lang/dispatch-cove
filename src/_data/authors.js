@@ -1,7 +1,7 @@
 const emma = {
   id: "emma-collins",
   name: "Emma Collins",
-  photo: "/assets/images/authors/emma-collins.jpg",
+  photo: "/assets/images/authors/emma-collins.webp",
   facebook: "https://www.facebook.com/640702682468839",
   instagram: "https://www.instagram.com/emmacollinswellness",
   instagramHandle: "emmacollinswellness",
@@ -11,7 +11,7 @@ const emma = {
 const nate = {
   id: "nate-brooks",
   name: "Nate Brooks",
-  photo: "/assets/images/authors/nate-brooks.jpg",
+  photo: "/assets/images/authors/nate-brooks.webp",
   facebook: "https://www.facebook.com/1380403155166888",
   instagram: "https://www.instagram.com/natebrookswrites",
   instagramHandle: "natebrookswrites",
