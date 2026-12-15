@@ -136,7 +136,7 @@ story:
 ---
 
 ## The short answer
-A new authority should pick a load board that offers reliable broker vetting, equipment filters, real‑time load updates, and easy integration with dispatch tools. Look for a platform with a solid reputation, transparent pricing, and features that match your fleet size and equipment type.
+A new authority should pick a load board that offers reliable [broker vetting](/owner-operators/questions-to-ask-before-hiring-a-truck-dispatcher/), equipment filters, real‑time load updates, and easy integration with dispatch tools. Look for a platform with a solid reputation, transparent pricing, and features that match your fleet size and equipment type.
 
 **Who this is for:** New MC authority owners, small fleets, and owner‑operators who need a dependable source of loads without overwhelming complexity.
 
