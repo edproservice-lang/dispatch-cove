@@ -157,7 +157,7 @@ When reviewing agreements, pay close attention to the specific terms outlined in
 Collecting detention pay depends entirely on verifiable records. If you cannot prove when your truck arrived and departed, the broker or shipper will likely deny your invoice adjustment. Follow a strict routine every time your truck arrives at a shipper or receiver.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/detention-pay-trucking-how-to-document-and-bill-it.jpg" alt="A truck driver reviewing paperwork during detention pay trucking operations at a facility." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/detention-pay-trucking-how-to-document-and-bill-it.webp" alt="A truck driver reviewing paperwork during detention pay trucking operations at a facility." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/driver-car-street-man-smoking-5678711/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

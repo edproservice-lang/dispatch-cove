@@ -196,7 +196,7 @@ Selecting the right freight platform requires looking beyond the monthly fee and
 | **Rate Analytics** | Minimal or absent | Historical averages and lane trends |
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/load-boards-for-hotshot-trucking-free-vs-paid.jpg" alt="A dispatcher evaluating a load board for hotshot freight on a computer monitor." width="1200" height="837" loading="lazy" decoding="async">
+<img src="/assets/images/articles/load-boards-for-hotshot-trucking-free-vs-paid.webp" alt="A dispatcher evaluating a load board for hotshot freight on a computer monitor." width="1200" height="837" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/student-woman-startup-business-849821/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

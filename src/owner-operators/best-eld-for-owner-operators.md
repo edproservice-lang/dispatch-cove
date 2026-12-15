@@ -207,7 +207,7 @@ Most modern ELDs install in under 30 minutes. Follow these steps to get up and
 A well‑installed ELD reduces the chance of missed HOS entries, which can trigger costly fines. For a visual guide, see the FMCSA’s installation video on their official site.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/best-eld-for-owner-operators.jpg" alt="Owner‑operator installing an ELD on the truck dashboard, showing the device and wiring for compliance." width="1200" height="799" loading="lazy" decoding="async">
+<img src="/assets/images/articles/best-eld-for-owner-operators.webp" alt="Owner‑operator installing an ELD on the truck dashboard, showing the device and wiring for compliance." width="1200" height="799" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/truck-antique-car-vehicle-4161415/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

@@ -151,7 +151,7 @@ When a box truck driver occasionally travels outside the 150 air-mile radius or 
 Selecting compliance hardware for a box truck requires balancing vehicle port compatibility, driver usability, and software features. Unlike Class 8 tractors with standard 9-pin diagnostic ports, medium-duty box trucks feature diverse cab wiring layouts.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/eld-for-box-truck.jpg" alt="A box truck driver mounted digital screen displaying hours of service data as part of an eld for box truck setup." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/eld-for-box-truck.webp" alt="A box truck driver mounted digital screen displaying hours of service data as part of an eld for box truck setup." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/tablet-ipad-read-screen-swipe-1075790/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

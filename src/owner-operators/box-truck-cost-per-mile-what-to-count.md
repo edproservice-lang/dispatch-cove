@@ -202,7 +202,7 @@ Free online tools simplify the math and reduce errors. The **[True rate per mile
 For a deeper dive on overall trucking cost calculations, see our pillar guide **[Trucking cost per mile: how to calculate it, with a free calculator](/owner-operators/trucking-cost-per-mile-how-to-calculate-it/)**. It walks through the same methodology for all equipment types.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/box-truck-cost-per-mile-what-to-count.jpg" alt="Driver using a tablet to calculate box truck cost per mile while parked beside the vehicle" width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/box-truck-cost-per-mile-what-to-count.webp" alt="Driver using a tablet to calculate box truck cost per mile while parked beside the vehicle" width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/truck-driver-transport-traffic-4933514/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
