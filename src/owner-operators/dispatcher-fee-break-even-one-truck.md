@@ -225,6 +225,8 @@ Some carriers prefer a flat weekly or per‑load fee because it provides cost ce
 
 Compare the two models with a simple spreadsheet: list weekly gross, apply the percentage, and subtract a flat fee to see which yields higher net profit.
 
+Run your own numbers against a real quote: <a class="affiliate-link" data-product="Grow Trucking" href="https://www.growtrucking.com/r/jjadfts9" rel="sponsored nofollow noopener" target="_blank">Grow Trucking</a> charges typically 5%–8% of gross for most equipment, or a flat US$300 per week per truck, so you can plug both models into the break-even math above.
+
 ## How to choose a dispatcher
 When comparing dispatch services, evaluate each on these criteria:
 1. **Proven load network** – Does the dispatcher have established relationships with reputable brokers? Look for documented success stories or a portfolio of carriers they serve.

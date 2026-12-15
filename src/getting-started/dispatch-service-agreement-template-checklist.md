@@ -181,6 +181,8 @@ When drafting or reviewing your setup paperwork, comparing standard contract cla
 | Termination Notice | Outlines process for ending the business relationship | Required written notice window (e.g., 14 days) and final billing |
 | Paperwork Transmission | Sets deadlines for submitting BOLs and rate confirmations | Turnaround time after delivery to facilitate prompt billing |
 
+If you prefer a service whose paperwork is already structured this way, <a class="affiliate-link" data-product="Grow Trucking" href="https://www.growtrucking.com/r/jjadfts9" rel="sponsored nofollow noopener" target="_blank">Grow Trucking</a> handles broker setup packets and rate confirmations for owner-operators under a dedicated dispatcher, without a long-term contract.
+
 ## How to customize your setup paperwork
 
 Creating a custom setup packet involves pairing your service agreement with supporting documents that streamline client onboarding. When launching your business, review the operational steps covered in [how to start a truck dispatch business](/getting-started/how-to-start-a-truck-dispatch-business/) to ensure your paperwork matches your daily workflow.

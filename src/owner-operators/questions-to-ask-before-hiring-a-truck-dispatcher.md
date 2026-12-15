@@ -172,6 +172,8 @@ While many dispatch agencies focus heavily on [how to find owner-operators to di
 * **Do you specialize in my equipment type?** Flatbed, dry van, reefer, hotshot, and box truck freight each require specialized dispatch knowledge regarding securement, temperature monitoring, and loading constraints.
 * **What are your contract termination terms?** Look for agreements with short cancellation notice periods rather than rigid long-term lock-in commitments.
 
+If you would rather interview a service that already runs this way, <a class="affiliate-link" data-product="Grow Trucking" href="https://www.growtrucking.com/r/jjadfts9" rel="sponsored nofollow noopener" target="_blank">Grow Trucking pairs owner-operators with a dedicated dispatcher</a> on percentage or flat weekly pricing, with no long-term contract — run it through the same questions above before you sign.
+
 ## Check before you commit
 
 Before signing any agency agreement, verify key administrative factors to ensure a professional and transparent partnership.
