@@ -164,7 +164,7 @@ Keeping track of available driving hours across multiple drivers on a static spr
 When selecting a software platform for your dispatch desk, evaluate options against concrete operational requirements rather than generic feature lists.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/truck-dispatch-software-vs-spreadsheet.jpg" alt="A dispatcher reviewing truck dispatch software on a computer screen in a small fleet office." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/truck-dispatch-software-vs-spreadsheet.webp" alt="A dispatcher reviewing truck dispatch software on a computer screen in a small fleet office." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/people-business-meeting-1979261/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

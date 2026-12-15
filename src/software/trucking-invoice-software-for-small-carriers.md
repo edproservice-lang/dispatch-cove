@@ -164,7 +164,7 @@ When reviewing software options, evaluate [TMS tools for a small dispatch office
 A complete billing platform does far more than create PDF documents. It serves as the financial bridge between load completion, driver pay, and fleet profitability tracking. Aligning your operational data with federal compliance rules, such as tracking active duty windows outlined in [FMCSA Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations), helps ensure your loads are completed legally before invoices are generated.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/trucking-invoice-software-for-small-carriers.jpg" alt="A dispatcher reviewing bills of lading and rate confirmations using trucking invoice software." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/trucking-invoice-software-for-small-carriers.webp" alt="A dispatcher reviewing bills of lading and rate confirmations using trucking invoice software." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/container-ship-container-transport-6631117/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

@@ -150,7 +150,7 @@ Choosing software for an owner-operator business or a growing dispatch service c
 | **Driver Communication** | Mobile app or live tracking links | Reduces check-in phone calls while keeping shippers updated | Drivers upload proof of delivery directly from their smartphones. |
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/best-tms-for-owner-operators.jpg" alt="A computer monitor displaying load boards and active routes while searching for the best tms for owner operators." width="1200" height="801" loading="lazy" decoding="async">
+<img src="/assets/images/articles/best-tms-for-owner-operators.webp" alt="A computer monitor displaying load boards and active routes while searching for the best tms for owner operators." width="1200" height="801" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/code-coding-computer-data-1839406/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Document ingestion and rate confirmation parsing
