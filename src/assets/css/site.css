@@ -1118,3 +1118,93 @@ h3.recommend-title {
   margin: 0.35rem 0 0;
   color: var(--muted);
 }
+
+/* Grow Trucking affiliate banners (2026-12-15) */
+.grow-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  font-family: var(--sans);
+}
+.grow-banner .product-kicker { margin: 0 0 0.6rem; }
+.grow-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+.grow-brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.55rem;
+  background: linear-gradient(135deg, #f59e0b, #c05612);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.grow-banner h3 { margin: 0.55rem 0 0.45rem; font-size: 1.5rem; line-height: 1.2; }
+.grow-banner p { margin: 0.35rem 0; }
+.grow-cta {
+  margin-top: 0.8rem;
+  background: linear-gradient(135deg, #f59e0b, #c05612);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(192, 86, 18, 0.35);
+}
+.grow-cta:hover { background: linear-gradient(135deg, #d97706, #9a3412); color: #fff; }
+.grow-disclosure { font-size: 0.78rem; opacity: 0.75; margin-top: 0.7rem; }
+.grow-price { font-size: 1.02rem; }
+.grow-price strong { color: #fbbf24; }
+.grow-points { margin: 0.5rem 0 0.2rem; padding-left: 1.15rem; }
+.grow-points li { margin: 0.3rem 0; }
+.grow-points li::marker { color: var(--clay); }
+
+/* Intro / home: dark navy panel */
+.grow-banner--intro {
+  border: 0;
+  padding: 1.4rem 1.5rem;
+  background:
+    radial-gradient(420px 200px at 100% 0%, rgba(245, 158, 11, 0.28), transparent 60%),
+    linear-gradient(135deg, #0e2238, #16324f 55%, #1f4a73);
+  color: #eef4fa;
+  box-shadow: var(--shadow);
+}
+.grow-banner--intro .product-kicker { color: #fbbf24; }
+.grow-banner--intro h3 { color: #fff; }
+.grow-banner--intro .grow-price span { opacity: 0.8; }
+
+/* Mid-article: light checklist card */
+.grow-banner--mid {
+  border: 1px solid var(--line-strong);
+  border-left: 6px solid var(--clay);
+  padding: 1.25rem 1.4rem;
+  background: linear-gradient(180deg, #fff, var(--moss-soft));
+}
+.grow-banner--mid .product-kicker { color: var(--clay); }
+
+/* Closing: bold warm band */
+.grow-banner--end {
+  border: 0;
+  padding: 1.4rem 1.5rem;
+  text-align: center;
+  background:
+    radial-gradient(380px 180px at 0% 100%, rgba(22, 50, 79, 0.35), transparent 60%),
+    linear-gradient(135deg, #9a3412, #c05612 55%, #b45309);
+  color: #fff7ed;
+  box-shadow: var(--shadow);
+}
+.grow-banner--end .product-kicker { color: #fde68a; }
+.grow-banner--end h3 { color: #fff; font-size: 1.65rem; }
+.grow-banner--end .grow-brand { justify-content: center; }
+.grow-banner--end .grow-cta { background: #fff; color: #9a3412; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); }
+.grow-banner--end .grow-cta:hover { background: #fff7ed; color: #7c2d12; }
+
+@media (max-width: 640px) {
+  .grow-banner h3 { font-size: 1.3rem; }
+  .grow-banner--end h3 { font-size: 1.4rem; }
+  .grow-cta { width: 100%; }
+}
