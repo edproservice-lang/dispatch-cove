@@ -120,7 +120,7 @@ Finding your first carrier clients requires looking where independent owner-oper
 Digital channels also yield steady results if you target correctly. Local freight groups on social media, state department of transportation active motor carrier lists, and digital load boards offer names and contact details for newly registered MC numbers. Before you pitch, ensure you understand the operational boundaries outlined in [how to become a truck dispatcher with no experience](/getting-started/how-to-become-a-truck-dispatcher-with-no-experience/) so carriers know you operate strictly as an agent, not a broker. Expanding your digital footprint across professional networks gives you a wider net to capture interested operators who prefer text or email over phone calls.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-to-find-owner-operators-to-dispatch.jpg" alt="A semi-truck parked at a travel plaza, representing how to find owner operators to dispatch in the field." width="1200" height="900" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-to-find-owner-operators-to-dispatch.webp" alt="A semi-truck parked at a travel plaza, representing how to find owner operators to dispatch in the field." width="1200" height="900" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/tank-truck-truck-tractor-rest-stop-1388933/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Expanding your search online and offline

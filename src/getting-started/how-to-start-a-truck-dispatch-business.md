@@ -134,7 +134,7 @@ Your daily operations depend heavily on efficient, modern tools to track loads, 
 You also need to establish a clear, profitable fee structure for your services. Most independent dispatchers charge either a competitive percentage of the gross load revenue (typically ranging from 5% to 10%) or a flat weekly fee per truck. You can easily test different revenue models using a [dispatch fee calculator](/tools/dispatch-fee/) to ensure your rates comfortably cover your monthly overhead and personal time.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-to-start-a-truck-dispatch-business.jpg" alt="A clean office desk displaying logistics software used when you start a truck dispatch business." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-to-start-a-truck-dispatch-business.webp" alt="A clean office desk displaying logistics software used when you start a truck dispatch business." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/student-typing-keyboard-text-woman-849822/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Creating carrier agreements and limited power of attorney

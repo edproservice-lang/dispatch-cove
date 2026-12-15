@@ -169,7 +169,7 @@ Understanding how accessorials are calculated prevents billing disputes after de
 A professional dispatcher never signs a rate confirmation immediately upon receipt. Follow this four-step audit checklist for every incoming rate document:
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-to-read-a-rate-confirmation.jpg" alt="A driver reviewing a rate confirmation example on a clipboard beside a commercial semi-trailer." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-to-read-a-rate-confirmation.webp" alt="A driver reviewing a rate confirmation example on a clipboard beside a commercial semi-trailer." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/production-facility-logistic-4408573/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Step 1: Compare the Rate Con to Your Initial Verbal Agreement

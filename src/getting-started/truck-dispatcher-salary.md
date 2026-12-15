@@ -173,7 +173,7 @@ Setting up clear payment terms prevents cash flow friction with your carrier cli
 4. **Deductions check:** Account for any fuel advances or cash flows handled through [fuel card factoring](/factoring/fuel-card-factoring-how-fuel-advances-work/) if the carrier utilizes factoring services.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/truck-dispatcher-salary.jpg" alt="A professional managing freight logistics and discussing a truck dispatcher salary structure." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/truck-dispatcher-salary.webp" alt="A professional managing freight logistics and discussing a truck dispatcher salary structure." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/iphone-smartphone-apps-apple-inc-410324/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
