@@ -172,7 +172,7 @@ Choosing the right partner is critical for a new MC authority. Use the following
 By scoring each provider against these criteria, you can create a short‑list that matches your cash‑flow needs and growth timeline.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/new-mc-authority-freight-factoring.jpg" alt="Driver reviewing paperwork at a truck stop, illustrating factoring for new authority" width="1200" height="900" loading="lazy" decoding="async">
+<img src="/assets/images/articles/new-mc-authority-freight-factoring.webp" alt="Driver reviewing paperwork at a truck stop, illustrating factoring for new authority" width="1200" height="900" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/usa-california-driver-truck-1061843/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

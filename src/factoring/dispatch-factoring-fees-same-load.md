@@ -209,7 +209,7 @@ Small fleets and owner‑operators who need both load‑generation support and q
 A reliable [Transportation Management System (TMS)](/software/free-tms-for-dispatchers/) can automate the fee calculations. See the guide on [Choosing the Best TMS for Owner Operators and Dispatchers](/software/best-tms-for-owner-operators/) for features that integrate dispatch fees and factoring advances in a single dashboard.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/dispatch-factoring-fees-same-load.jpg" alt="Spreadsheet showing dispatch and factoring fee calculations for a single load, illustrating the keyword dispatch and factoring fees" width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/dispatch-factoring-fees-same-load.webp" alt="Spreadsheet showing dispatch and factoring fee calculations for a single load, illustrating the keyword dispatch and factoring fees" width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/accountant-accounting-adviser-1238598/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

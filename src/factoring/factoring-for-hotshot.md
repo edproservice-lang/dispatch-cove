@@ -156,7 +156,7 @@ Choosing the right factoring partner requires looking closely at how their terms
 When evaluating your options, remember to check how the provider handles digital verification. Modern app-based tools make it remarkably easy to upload paperwork as soon as a delivery is signed by the receiver. For a deeper breakdown of fee structures and advance calculations, you can review [how freight factoring rates work and how fee structures impact cash flow](/factoring/how-much-freight-factoring-costs/).
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/factoring-for-hotshot.jpg" alt="View through a windshield of freight trucks traveling on a highway." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/factoring-for-hotshot.webp" alt="View through a windshield of freight trucks traveling on a highway." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/highway-road-trucks-windshield-car-2606937/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
