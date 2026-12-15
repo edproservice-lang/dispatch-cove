@@ -142,7 +142,7 @@ When you examine the current market landscape, it becomes clear that no single p
 To pick the best platform for your business, evaluate your daily workflow against a few key operational criteria. Making a structured choice ensures you pay only for the tools you actually use.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/dat-vs-truckstop-vs-123loadboard-how-to-compare-plans.jpg" alt="An owner-operator evaluating 123loadboard vs dat on a laptop inside a semi truck cab." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/dat-vs-truckstop-vs-123loadboard-how-to-compare-plans.webp" alt="An owner-operator evaluating 123loadboard vs dat on a laptop inside a semi truck cab." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/children-infant-girl-school-306607/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

@@ -164,7 +164,7 @@ To decide if a dispatcher percentage is justified, follow these steps:
 5. **Plug numbers into the Cost per Mile calculator** – Input your fixed and variable costs, plus the expected additional revenue, to see if the net profit stays positive. Use the free tool: [Cost per mile calculator](/tools/cost-per-mile/).
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/dispatcher-fee-break-even-one-truck.jpg" alt="Dispatcher analyzing load data on a laptop, calculating the dispatcher percentage fee." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/dispatcher-fee-break-even-one-truck.webp" alt="Dispatcher analyzing load data on a laptop, calculating the dispatcher percentage fee." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/man-laptop-businessman-entrepreneur-593372/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

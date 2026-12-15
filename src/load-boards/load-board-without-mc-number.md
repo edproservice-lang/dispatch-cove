@@ -170,7 +170,7 @@ The following breakdown details platform access levels and functional permission
 Brokers verify carrier credentials using federal databases before transferring load contracts. You can verify authority status directly through the [FMCSA Licensing and Insurance System](https://li-public.fmcsa.dot.gov/). Because brokers cross-reference carrier details against public insurance filings, an independent dispatcher cannot contract freight under their own business entity.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/load-board-without-mc-number.jpg" alt="A dispatcher researching load board options without an MC number on a laptop screen." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/load-board-without-mc-number.webp" alt="A dispatcher researching load board options without an MC number on a laptop screen." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/telework-technology-laptop-6795505/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

@@ -136,7 +136,7 @@ The break‑even freight rate is the minimum dollar‑per‑mile amount that cov
 A solid break‑even calculation starts with accurate cost data and ends with a single per‑mile figure you can compare to any offered rate. Follow these detailed steps for a repeatable process.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/break-even-freight-rate.jpg" alt="Owner‑operator calculating break even freight rate on a laptop, showing the keyword break even freight rate in the spreadsheet" width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/break-even-freight-rate.webp" alt="Owner‑operator calculating break even freight rate on a laptop, showing the keyword break even freight rate in the spreadsheet" width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/people-talking-father-mr-man-1876726/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

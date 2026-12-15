@@ -208,7 +208,7 @@ When choosing a tool, look for:
 Even a basic calculator on a smartphone can replace manual addition and reduce errors.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/70-hour-8-day-recap-calculator.jpg" alt="Tablet screen showing a 70‑hour 8‑day recap calculator in a dispatch office" width="1200" height="797" loading="lazy" decoding="async">
+<img src="/assets/images/articles/70-hour-8-day-recap-calculator.webp" alt="Tablet screen showing a 70‑hour 8‑day recap calculator in a dispatch office" width="1200" height="797" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/mockup-ipad-iphone-white-mobile-654585/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

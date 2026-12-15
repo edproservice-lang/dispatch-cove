@@ -172,7 +172,7 @@ To estimate earnings, start with the carrier’s gross revenue, subtract any car
 Use the [Dispatch fee calculator](/tools/dispatch-fee/) to experiment with different percentages and flat rates. Remember to factor in any carrier‑paid costs such as fuel advances or tolls; those reduce the net amount the dispatcher actually receives.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-much-do-truck-dispatchers-make-per-load.jpg" alt="Calculator screen showing dispatcher earnings per load calculation" width="1200" height="707" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-much-do-truck-dispatchers-make-per-load.webp" alt="Calculator screen showing dispatcher earnings per load calculation" width="1200" height="707" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/calculator-calculation-insurance-385506/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

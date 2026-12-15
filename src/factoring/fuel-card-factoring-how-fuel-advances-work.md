@@ -139,7 +139,7 @@ Operating a commercial truck requires immediate liquidity for diesel, DEF, and t
 Instead of paying out-of-pocket or waiting for a wire transfer, you use the card at major truck stop networks to cover your fuel expenses. The factoring company then deducts that fuel advance, along with a small factoring fee, when the final broker invoice clears. This setup eliminates the need for separate lines of credit and ensures your trucks never sit idle waiting for money to hit your bank account. To understand how these funding mechanisms fit into your broader cash flow strategy, read our overview on [freight factoring for owner operators and new authorities: how it works and what to compare](/factoring/factoring-companies-for-owner-operators/).
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/fuel-card-factoring-how-fuel-advances-work.jpg" alt="A truck driver using fuel card factoring to pay for diesel at the pump." width="1200" height="795" loading="lazy" decoding="async">
+<img src="/assets/images/articles/fuel-card-factoring-how-fuel-advances-work.webp" alt="A truck driver using fuel card factoring to pay for diesel at the pump." width="1200" height="795" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/digital-print-truck-driver-1198862/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

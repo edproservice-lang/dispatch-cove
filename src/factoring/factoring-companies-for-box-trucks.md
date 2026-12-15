@@ -145,7 +145,7 @@ Dispatchers booking loads for straight trucks must understand how invoice proces
 Selecting a financial partner requires looking beyond surface-level rate marketing. Box truck carriers should analyze contract terms against their specific operational habits, load velocity, and administrative capacity. Consider these core criteria when evaluating prospective funding programs.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/factoring-companies-for-box-trucks.jpg" alt="Calculator and financial documents on a desk, used to review invoice funding terms." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/factoring-companies-for-box-trucks.webp" alt="Calculator and financial documents on a desk, used to review invoice funding terms." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/business-accounting-finance-2700757/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

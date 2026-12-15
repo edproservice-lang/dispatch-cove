@@ -178,7 +178,7 @@ When you have several potential brokers, compare them against these concrete cri
 6. **Factoring** – If the broker works with a reputable factor, you can request direct factoring to avoid delayed payments and improve your cash flow.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/check-broker-credit-before-you-book.jpg" alt="Screen showing a broker credit report, illustrating the freight broker credit score check process" width="1200" height="860" loading="lazy" decoding="async">
+<img src="/assets/images/articles/check-broker-credit-before-you-book.webp" alt="Screen showing a broker credit report, illustrating the freight broker credit score check process" width="1200" height="860" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/accounting-report-credit-card-761599/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

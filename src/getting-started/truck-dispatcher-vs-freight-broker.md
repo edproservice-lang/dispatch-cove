@@ -145,7 +145,7 @@ The line between dispatching and brokering often comes down to legal authority, 
 Crossing this statutory line without proper federal authority can lead to severe federal penalties for unauthorized brokerage. If a dispatcher begins taking control of loads, handling shipper billings as a principal, or acting as a middleman between unassociated carriers and shippers, they may trigger regulatory scrutiny under 49 CFR Part 371.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/truck-dispatcher-vs-freight-broker.jpg" alt="Understanding truck dispatcher vs freight broker rules requires examining federal authority and licensing." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/truck-dispatcher-vs-freight-broker.webp" alt="Understanding truck dispatcher vs freight broker rules requires examining federal authority and licensing." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/computer-pc-workplace-home-office-1185626/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### The Grey Areas of Intermediary Compliance

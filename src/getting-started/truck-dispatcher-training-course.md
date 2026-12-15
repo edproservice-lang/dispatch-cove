@@ -140,7 +140,7 @@ Practical training should expose you to common everyday challenges. These includ
 Evaluating educational programs in the freight sector requires looking past slick marketing videos and aggressive social media claims. Focus on structural criteria that prepare you for daily operations.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/truck-dispatcher-training-course.jpg" alt="A freight professional reviewing paperwork and curriculum for a truck dispatcher training course at a desk." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/truck-dispatcher-training-course.webp" alt="A freight professional reviewing paperwork and curriculum for a truck dispatcher training course at a desk." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/boys-kids-children-happy-sitting-286245/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

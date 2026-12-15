@@ -148,7 +148,7 @@ Every percentage point dedicated to invoice processing reduces your net margin. 
 Several core variables shape the pricing structure a factor presents during underwriting. Factors assess financial risk and administration costs across your account rather than evaluating each load in isolation.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-much-freight-factoring-costs.jpg" alt="Truck dispatcher reviewing invoice terms and freight factoring rates at a desk" width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-much-freight-factoring-costs.webp" alt="Truck dispatcher reviewing invoice terms and freight factoring rates at a desk" width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/student-typing-keyboard-text-849825/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

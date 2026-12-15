@@ -154,7 +154,7 @@ Some scams target carriers through fake rate confirmations designed to harvest s
 Preventing freight fraud requires a disciplined vetting protocol for every new broker before signing a rate confirmation or tendering equipment.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/load-board-scams-how-to-spot-fake-brokers.jpg" alt="A dispatcher checking rate confirmations and official FMCSA records to avoid load board scams." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/load-board-scams-how-to-spot-fake-brokers.webp" alt="A dispatcher checking rate confirmations and official FMCSA records to avoid load board scams." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/man-lawyer-office-desk-computer-5806012/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

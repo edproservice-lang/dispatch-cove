@@ -120,7 +120,7 @@ For a broader view of how these independent services differ from freight brokera
 Dispatchers generally structure their pricing in a few standard ways. Choosing the right model depends on your weekly mileage, how many loads you book, and your preference for predictable expenses versus performance-based costs.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-much-do-truck-dispatchers-charge.jpg" alt="A professional analyzing rate confirmations while learning how much do truck dispatchers charge for independent services." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-much-do-truck-dispatchers-charge.webp" alt="A professional analyzing rate confirmations while learning how much do truck dispatchers charge for independent services." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/new-year-calculator-calculation-1680905/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Percentage of Gross Revenue

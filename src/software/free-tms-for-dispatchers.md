@@ -177,7 +177,7 @@ Running through this operational checklist prevents administrative bottlenecks. 
 Evaluating single-load net earnings during dispatch planning is equally important. Utilizing a [free load profit calculator](/tools/load-profit/) allows dispatchers and owner-operators to compute net trip profits after accounting for fuel expenses, dispatch commissions, factoring fees, and daily operating costs.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/free-tms-for-dispatchers.jpg" alt="A truck dispatcher working at a computer desk evaluating free tms for dispatchers options." width="1200" height="674" loading="lazy" decoding="async">
+<img src="/assets/images/articles/free-tms-for-dispatchers.webp" alt="A truck dispatcher working at a computer desk evaluating free tms for dispatchers options." width="1200" height="674" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/code-html-digital-coding-web-1076536/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

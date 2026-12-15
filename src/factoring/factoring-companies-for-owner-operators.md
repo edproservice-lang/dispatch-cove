@@ -138,7 +138,7 @@ When evaluating these sequential steps, you should also look closely at how diff
 Selecting the right financial partner requires careful evaluation of several core operational metrics. Not all factoring providers operate with transparent fee structures or carrier-friendly terms.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/factoring-companies-for-owner-operators.jpg" alt="Truck driver reviewing rate confirmations and paperwork while working with factoring companies for owner operators." width="1200" height="795" loading="lazy" decoding="async">
+<img src="/assets/images/articles/factoring-companies-for-owner-operators.webp" alt="Truck driver reviewing rate confirmations and paperwork while working with factoring companies for owner operators." width="1200" height="795" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/digital-print-truck-driver-1198858/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Verify advance rates and reserves

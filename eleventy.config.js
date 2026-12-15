@@ -105,6 +105,15 @@ function withAffiliateNote(content) {
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  // Alt/WebP guard (2026-12-14): if a .webp sibling exists for an article/author
+  // image, serve the WebP even when older/autowriter markup still says .jpg.
+  eleventyConfig.addTransform("webpImages", (content, outputPath) => {
+    if (!outputPath || !outputPath.endsWith(".html")) return content;
+    return content.replace(/\/assets\/images\/(articles|authors)\/([A-Za-z0-9-]+)\.jpg/g, (m, dir, name) =>
+      existsSync(join(import.meta.dirname, "src", "assets", "images", dir, `${name}.webp`))
+        ? `/assets/images/${dir}/${name}.webp`
+        : m);
+  });
   eleventyConfig.addPassthroughCopy({ public: "." });
 
   const markdown = markdownIt({

@@ -152,7 +152,7 @@ Beyond immediate cash flow disruptions, double brokering damages a carrier's rep
 Preventing unauthorized load transfers begins with rigorous evaluation during the booking process. Fraudulent brokers often exhibit predictable administrative patterns and operational anomalies that alert dispatchers before paperwork is signed.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/double-brokering-what-it-is-and-how-dispatchers-avoid-it.jpg" alt="A truck driver checking cargo paperwork and bill of lading to avoid double brokering issues" width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/double-brokering-what-it-is-and-how-dispatchers-avoid-it.webp" alt="A truck driver checking cargo paperwork and bill of lading to avoid double brokering issues" width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/orange-automobile-vehicle-truck-4915084/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

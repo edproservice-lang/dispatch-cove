@@ -170,7 +170,7 @@ When the result appears, look at the pieces, not only the final rate. Fixed cost
 Save a copy of the inputs you used. The next time insurance renews, fuel jumps, or mileage drops, run the same form again and you will see whether a load that was acceptable last month still is.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/trucking-cost-per-mile-how-to-calculate-it.jpg" alt="A calculator and paperwork on a desk for working out trucking cost per mile from monthly costs." width="1200" height="900" loading="lazy" decoding="async">
+<img src="/assets/images/articles/trucking-cost-per-mile-how-to-calculate-it.webp" alt="A calculator and paperwork on a desk for working out trucking cost per mile from monthly costs." width="1200" height="900" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/business-calculator-calculation-861325/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

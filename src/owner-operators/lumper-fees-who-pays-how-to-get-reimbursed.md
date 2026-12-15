@@ -176,7 +176,7 @@ When you have documented the lumper fee, the next step is to submit a reimbursem
 For a quick calculation of the net effect on your load’s true rate, try the [True rate per mile calculator](/tools/true-rate-per-mile/). It lets you see how the lumper fee changes your per‑mile earnings after reimbursement.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/lumper-fees-who-pays-how-to-get-reimbursed.jpg" alt="A truck driver reviewing lumper fee paperwork at a dock, showing the keyword lumper fees" width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/lumper-fees-who-pays-how-to-get-reimbursed.webp" alt="A truck driver reviewing lumper fee paperwork at a dock, showing the keyword lumper fees" width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/binding-contract-contract-secure-948442/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
