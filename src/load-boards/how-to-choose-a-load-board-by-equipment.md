@@ -126,7 +126,7 @@ Furthermore, urban deliveries frequently involve strict appointment times, low c
 Selecting the right freight matching service comes down to evaluating a few core operational criteria. You want a platform that matches your specific asset class without forcing you to sift through irrelevant heavy haul freight.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/how-to-choose-a-load-board-by-equipment.jpg" alt="A close up of a digital freight matching screen showing a load board for box trucks filter." width="1200" height="799" loading="lazy" decoding="async">
+<img src="/assets/images/articles/how-to-choose-a-load-board-by-equipment.webp" alt="A close up of a digital freight matching screen showing a load board for box trucks filter." width="1200" height="799" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/steering-wheel-cockpit-truck-4059377/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 ### Equipment filter granularity

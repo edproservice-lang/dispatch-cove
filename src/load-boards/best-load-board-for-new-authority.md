@@ -163,7 +163,7 @@ Below is a practical step‑by‑step process. Follow each step and use the comp
 | 5 | Customer support | Send a pre‑sale question; note response time and clarity. |
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/best-load-board-for-new-authority.jpg" alt="Dispatcher evaluating the best load board for new authority on a laptop screen" width="1200" height="816" loading="lazy" decoding="async">
+<img src="/assets/images/articles/best-load-board-for-new-authority.webp" alt="Dispatcher evaluating the best load board for new authority on a laptop screen" width="1200" height="816" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/board-electronics-computer-453758/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 

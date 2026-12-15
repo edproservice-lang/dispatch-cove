@@ -205,7 +205,7 @@ Securing a profitable run from a free load board requires strict pre-booking val
 * **Examine Rate Confirmation Fine Print:** Carefully inspect layover, detention, and cancellation clauses. Learn [how to read a rate confirmation](/getting-started/how-to-read-a-rate-confirmation/) to protect yourself against unpaid wait times at shipper facilities.
 
 <figure class="frame mid-figure">
-<img src="/assets/images/articles/free-load-boards-for-cargo-vans.jpg" alt="A dispatcher evaluating freight rates found on free load boards for cargo vans." width="1200" height="800" loading="lazy" decoding="async">
+<img src="/assets/images/articles/free-load-boards-for-cargo-vans.webp" alt="A dispatcher evaluating freight rates found on free load boards for cargo vans." width="1200" height="800" loading="lazy" decoding="async">
 <figcaption>Photo: <a href="https://pixabay.com/photos/student-typing-keyboard-text-woman-849828/" rel="nofollow noopener" target="_blank">Pixabay</a></figcaption>
 </figure>
 
