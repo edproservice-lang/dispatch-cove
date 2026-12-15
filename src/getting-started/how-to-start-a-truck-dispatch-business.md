@@ -139,7 +139,7 @@ You also need to establish a clear, profitable fee structure for your services. 
 </figure>
 ### Creating carrier agreements and limited power of attorney
 
-Every carrier you work with must sign a comprehensive dispatch agreement before you book loads for them. This contract outlines your responsibilities, commission fee terms, and payment schedules. You will also need a signed limited power of attorney (POA) form from the carrier. This legal document allows you to sign broker-carrier rate confirmations on their behalf without having to chase down the busy owner-operator for every single signature.
+Every carrier you work with must sign a [comprehensive dispatch agreement](/getting-started/dispatch-service-agreement-template-checklist/) before you book loads for them. This contract outlines your responsibilities, commission fee terms, and payment schedules. You will also need a signed limited power of attorney (POA) form from the carrier. This legal document allows you to sign broker-carrier rate confirmations on their behalf without having to chase down the busy owner-operator for every single signature.
 
 Keeping your paperwork completely organized from day one prevents costly miscommunications and disputes. You should also familiarize yourself with [Hours of Service for Dispatchers](/compliance/hours-of-service-for-dispatchers/) so you never book a load that forces a driver to violate federal driving limits and incur heavy fines.
 

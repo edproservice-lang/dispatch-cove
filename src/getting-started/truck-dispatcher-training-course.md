@@ -146,7 +146,7 @@ Evaluating educational programs in the freight sector requires looking past slic
 
 ### Core curriculum and document training
 
-A valid curriculum must focus heavily on paperwork. Dispatchers handle critical contracts every day. Your course must include practical exercises on reviewing carrier-dispatcher agreements, completing broker setup packets, and auditing load documents.
+A valid curriculum must focus heavily on paperwork. Dispatchers handle critical contracts every day. Your course must include practical exercises on reviewing carrier-dispatcher agreements, [completing broker setup packets](/getting-started/dispatch-service-agreement-template-checklist/), and auditing load documents.
 
 You must learn how to catch hidden clauses before your driver signs. For example, understanding how to handle fine print when [reading a rate confirmation](/getting-started/how-to-read-a-rate-confirmation/) prevents unpaid detention hours or forced loading windows. If a program only provides blank sample PDFs without explaining how to redline or negotiate terms, keep looking.
 
