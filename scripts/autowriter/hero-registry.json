@@ -405,6 +405,15 @@
       "sourceUrl": "https://pixabay.com/photos/semi-trailer-truck-road-follower-534577/",
       "sourceId": "534577",
       "role": "hero"
+    },
+    {
+      "slug": "dispatch-service-contract-red-flags",
+      "file": "src/assets/images/guide-dispatch-service-contract-red-flags-1600.webp",
+      "sha256": "aeb1865ff1aaef5817f543f22819deba4beef6ba0e924d7b94d191a9cec7328f",
+      "dhash": "c3e238f9f070d2ea",
+      "sourceUrl": "https://pixabay.com/photos/dog-woman-owner-pet-companion-5751151/",
+      "sourceId": "5751151",
+      "role": "hero"
     }
   ]
 }

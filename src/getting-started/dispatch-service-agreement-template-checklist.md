@@ -129,7 +129,7 @@ A dispatch service agreement template establishes the legal relationship between
 **Who this is for:** Independent truck dispatchers, small fleet owners, and owner-operators setting up formal service contracts.
 
 ## Why your agreement defines agency and payment terms
-Operating an independent dispatch company requires clear legal boundaries between your business and the carriers you represent. A carrier agreement acts as the foundation of your professional relationship. It clarifies that the dispatcher operates as an agent working exclusively on behalf of the motor carrier, rather than functioning as an unlicensed freight broker.
+Operating an independent dispatch company requires clear legal boundaries between your business and the carriers you represent. A [carrier agreement](/owner-operators/dispatch-service-contract-red-flags/) acts as the foundation of your professional relationship. It clarifies that the dispatcher operates as an agent working exclusively on behalf of the motor carrier, rather than functioning as an unlicensed freight broker.
 
 Understanding the legal distinction between an independent dispatcher and an intermediate broker is vital for regulatory compliance. Under Federal Motor Carrier Safety Administration guidance, dispatchers act on behalf of the motor carrier under a direct agency relationship. To maintain this distinction, your contract must explicitly state that you represent the carrier's interests in finding freight, communicating with brokers, and handling administrative paperwork. Clarifying this relationship prevents confusion over who holds responsibility for freight movement and billing.
 
