@@ -31,6 +31,11 @@ const GROQ_TPM = Math.max(1000, Number(process.env.GROQ_TPM || 8000) || 8000);
 const GROQ_RATE_BUDGET_MS = Math.max(30_000, Number(process.env.GROQ_RATE_BUDGET_MS || 180_000) || 180_000);
 const UA = "DispatchCoveBot/1.0 (+https://dispatchcove.com/contact/)";
 const ENABLE_STORIES = true;
+// Article body length standard (same pattern as Clave Practica): prompt aims
+// for 1,900-2,300 words; drafts outside 1,750-2,510 are rejected and the
+// repair/redraft feedback tells the model how to expand or trim.
+const MIN_WORDS = 1750;
+const MAX_WORDS = 2510;
 const TEST_PIXABAY = process.argv[2] === "--test-pixabay";
 function loadPixabayKey() {
   const fromEnv = (process.env.PIXABAY_API_KEY || "").trim();
@@ -229,7 +234,7 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
   const hdr = join(tmp, "h"), req = join(tmp, "req.json"), respH = join(tmp, "rh"), respB = join(tmp, "rb");
   writeFileSync(hdr, `Authorization: Bearer ${GROQ_KEY}\nContent-Type: application/json\nUser-Agent: ${UA}\n`, { mode: 0o600 });
   const system = json
-    ? "You are a careful article writer. Return only valid JSON that matches the requested schema. No markdown fences and no commentary. When a body field is requested, write a long, complete article of 1,350-1,650 words in that field; short drafts are unusable. Always include faq (4-6 items) and story (exactly 7 cards) as top-level JSON keys, never only as body sections."
+    ? "You are a careful article writer. Return only valid JSON that matches the requested schema. No markdown fences and no commentary. When a body field is requested, write a long, complete article of 1,900-2,300 words in that field (never under 1,750 or over 2,510); short drafts are rejected and sent back to be expanded. Always include faq (4-6 items) and story (exactly 7 cards) as top-level JSON keys, never only as body sections."
     : "You are a careful article writer. Follow the instructions exactly.";
   let lastErr = "";
   try {
@@ -454,6 +459,17 @@ function sameOffer(a, b) {
 const words = (md) => md.replace(/\{%[\s\S]*?%\}/g, " ").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[#*_>`|-]/g, " ").split(/\s+/).filter((w) => /[a-z0-9]/i.test(w)).length;
 const mdLinks = (md) => [...md.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)].map((m) => ({ full: m[0], text: m[1], href: m[2], index: m.index }));
 
+// Web Story title: the model returns it as storyMetaTitle and frontMatter()
+// writes it to story.metaTitle in the front matter (story.njk reads it).
+// It must be its own short, catchy English title, different from the article
+// title/metaTitle; checkArticle() rejects drafts that reuse the title.
+function cleanStoryTitle(s) {
+  return String(s || "").replace(/\s+/g, " ").trim().replace(/…+$/, "").trim();
+}
+function normalizedTitle(s) {
+  return cleanStoryTitle(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, "").trim();
+}
+
 
 // Mechanical fixes done in code so we never spend a Gemini call re-prompting for them.
 function autoFix(a, ctx) {
@@ -507,7 +523,8 @@ function checkArticle(a, ctx) {
   if (errs.length) return errs;
   const body = a.body;
   const wc = words(body);
-  if (wc < 1150 || wc > 1900) errs.push(`body has ${wc} words; it must be 1,250-1,750 words`);
+  if (wc < MIN_WORDS) errs.push(`body has ${wc} words, under the ${MIN_WORDS}-word minimum: expand it to 1,900-2,300 words by adding or deepening H2 sections with practical steps, worked examples, checklists and the table, written for an independent dispatcher or owner-operator; no filler and no repeating the same point in other words`);
+  if (wc > MAX_WORDS) errs.push(`body has ${wc} words, over the ${MAX_WORDS}-word maximum: trim it to 1,900-2,300 words, keeping the short answer, the practical steps, the table, pros/good-to-know and who-it-is-ideal-for sections`);
   if (/^# /m.test(body)) errs.push("body must not contain an H1 (# ). Start sections with ## ");
   if ((body.match(/^## /gm) || []).length < 5) errs.push("body needs at least 5 H2 sections");
   if (!/^### /m.test(body)) errs.push("body needs at least one H3 (###) subsection");
@@ -576,7 +593,7 @@ function checkArticle(a, ctx) {
       if (/^(click here|here|this|read more|this guide|buy now)$/i.test(l.text.trim())) errs.push(`weak affiliate anchor text "${l.text}"`);
     }
   }
-  const hay = [body, ...a.faq.map((f) => `${f.q} ${f.a}`), a.description, a.dek, ...(Array.isArray(a.story) ? a.story.map((s) => `${s.title || ""} ${s.text || ""}`) : [])].join("\n");
+  const hay = [body, ...a.faq.map((f) => `${f.q} ${f.a}`), a.description, a.dek, a.storyMetaTitle || "", a.storyMetaDescription || "", ...(Array.isArray(a.story) ? a.story.map((s) => `${s.title || ""} ${s.text || ""}`) : [])].join("\n");
   const hits = riskyHits(hay);
   if (hits.length) errs.push(`remove these claims (no tests, ratings, testimonials or medical claims): ${hits.join("; ")}`);
   const untested = untestedHits(hay);
@@ -593,6 +610,11 @@ function checkArticle(a, ctx) {
   const hedges = sellerHedgeHits(hay);
   if (hedges.length) errs.push(`state product benefits confidently as what the product is designed to do; do not hedge with seller-attribution phrases (remove: ${hedges.join("; ")})`);
   if (ENABLE_STORIES && (!Array.isArray(a.story) || a.story.length !== 7)) errs.push("story must have exactly 7 cards");
+  if (ENABLE_STORIES) {
+    const storyTitle = cleanStoryTitle(a.storyMetaTitle);
+    if (storyTitle.length < 12 || storyTitle.length > 48) errs.push(`storyMetaTitle must be 12-48 chars (got ${storyTitle.length}): give the Web Story its own short, catchy English title, different from the article title, e.g. "Rate Confirmation Red Flags in Slides"`);
+    if (storyTitle && (normalizedTitle(storyTitle) === normalizedTitle(a.title) || normalizedTitle(storyTitle) === normalizedTitle(a.metaTitle))) errs.push("storyMetaTitle must differ from the article title and metaTitle: write a shorter, catchier Web Story title with a different angle");
+  }
   if (a.faq.length < 4) errs.push("faq needs 4-6 items");
   if (a.metaTitle.length > 65) errs.push("metaTitle must be at most 60 characters");
   if (a.description.length < 110 || a.description.length > 170) errs.push("description must be 140-160 characters");
@@ -660,7 +682,7 @@ ${clusterBlock}${intentBlock}${factsBlock}
 ${productBlock}
 
 HARD RULES
-1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body.
+1. Body: 1,750-2,510 words of Markdown, aiming for 1,900-2,300 (drafts outside 1,750-2,510 are rejected and sent back to be expanded or trimmed, so count as you write). Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English. No preamble, no "in this guide", no throat-clearing. Then write 6-8 more H2 sections of roughly 230-320 words each, with practical steps, worked examples, checklists or lists where they help an independent dispatcher or owner-operator, so the length comes from substance; never pad or repeat the same point in other words. The 4-6 FAQ questions stay in the "faq" field, not the body. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body.
 1b. SHAPE: right after the 40-60 word answer, add one short bold line starting "**Who this is for:**" that names the reader in one sentence. Include one Markdown table (3-6 rows, 2-4 columns) somewhere useful: a comparison, a checklist, or a worked-example layout. Every table cell must be a fact you can stand behind: definitions, criteria, steps, formulas, or facts from the blocks above or from an official source you cite. No prices, fees, rates, plan names, or percentages in a table unless they appear in a block above. If a number would help, use an obvious round example and label it "Example". Never invent statistics.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Dispatch Cove." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "Summar Shield is designed to protect approved invoices when a broker fails to pay," not "according to the seller, Summar Shield..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
@@ -672,12 +694,12 @@ ${toolNudge} Calculator pages live under /tools/ and count toward the 3-6 intern
 5. FAQ: 4-6 real questions people search, answers 2-4 sentences.
 5b. STYLE: US spelling (color, not colour). Named agencies, load boards, and official tools are fine when they are the subject. Do not invent brands. Do not copy the product facts word for word; paraphrase briefly and let the product box carry the details. Only attribute a claim to a source if that page is specifically about it; otherwise state general advice without attribution. Internal links must read naturally: if a target is only loosely related, write a short bridging sentence that gives the reader a real reason to click.
 5c. ADVICE: this is general information, not legal, tax, insurance, or financial advice. Do not claim the guide is advice of that kind, and do not invent deadlines, tax rates, penalties, coverage outcomes, or case results. When you mention rules or filings, point readers to the official source and, if a decision is at stake, to a qualified professional or their base jurisdiction.
-6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene from U.S. trucking or a dispatch office, no brand names, no logos, no text in the scene) and alt text describing that scene. Every card must have a different imageQuery so the publisher can fetch a different photo for each slide. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'} Also give the Web Story its own SEO angle so it does not compete with the article in Google: "storyMetaTitle" is a short, visual Story title (max 48 chars; the page adds " — Web Story"), with a different phrasing from "title" and "metaTitle", for example "5 Quick Steps: ...", "... at a Glance", "... in Slides", "... Checklist in Slides". "storyMetaDescription" is a 110-155 char meta description for the Story that presents it as a quick visual story and ends with "Swipe through, then read the full guide." Benefits-only, no invented numbers, no testing claims.
+6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene from U.S. trucking or a dispatch office, no brand names, no logos, no text in the scene) and alt text describing that scene. Every card must have a different imageQuery so the publisher can fetch a different photo for each slide. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'} Also give the Web Story its own SEO angle so it does not compete with the article in Google: "storyMetaTitle" is the Web Story's own short, catchy English title: 25-45 chars (never over 48; the page adds " — Web Story"), clearly different wording from "title" and "metaTitle" so the Story does not compete with the article, for example "5 Quick Steps: ...", "... at a Glance", "... in Slides", "... Checklist in Slides". No ellipsis, no invented numbers, no income promises, no misleading clickbait. "storyMetaDescription" is a 110-155 char meta description for the Story that presents it as a quick visual story and ends with "Swipe through, then read the full guide." Benefits-only, no invented numbers, no testing claims.
 7. "related": choose the 3 most related existing articles (href from the list) with a one-sentence note on why.
 8. Mid-article photo: do not put any image, figure, or HTML in the body (the publisher inserts one photo later). Set "midImageSection" to the exact H2 text of a practical how-to section near the middle (not "The short answer", not pros/cons, not "who it's ideal for" or "who it is for"). Set "midImageQuery" to a 2-4 word stock-photo search for a real scene that illustrates that section (no brand names, no text in the scene). Set "midImageAlt" to one descriptive sentence for that photo that naturally includes the target keyword.
 
 Return ONLY JSON with this shape:
-{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "storyMetaTitle": "short visual Web Story title, max 48 chars, different angle from the article title", "storyMetaDescription": "110-155 chars, quick visual story, ends: Swipe through, then read the full guide.", "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
+{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "storyMetaTitle": "the Web Story's own short, catchy English title, 25-45 chars, different wording from the article title", "storyMetaDescription": "110-155 chars, quick visual story, ends: Swipe through, then read the full guide.", "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
 ${feedback ? `\nYOUR PREVIOUS DRAFT FAILED THESE CHECKS. Fix every one:\n- ${feedback.join("\n- ")}\n` : ""}`;
 }
 
@@ -1124,7 +1146,8 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
 
 const GROQ_DRAFT_HINT = `
 CRITICAL FOR THIS DRAFT:
-- The "body" field MUST be 1,350-1,650 words of markdown. Count the words before you return. A short body will be rejected.
+- The "body" field MUST be 1,900-2,300 words of markdown (never under 1,750 or over 2,510). Count the words before you return. A short body will be rejected and sent back to be expanded: open with "## The short answer" plus a 40-60 word answer, then 6-8 H2 sections of roughly 230-320 words each with steps and examples.
+- "storyMetaTitle" must be the Web Story's own short, catchy English title (25-45 chars), different from "title" and "metaTitle".
 - Do not put "## Sources", "## FAQ", or "## Frequently asked questions" in the body; those belong in the faq and sources JSON fields.
 - Include at least one ### heading, 5+ ## sections, and open with "## The short answer" followed by a 40-60 word paragraph.
 - "faq" must have 4-6 items and "story" must have exactly 7 cards as top-level JSON fields (not body sections).
@@ -1177,7 +1200,7 @@ async function repairDraft(a, errs, item, existing, provider) {
 - ${errs.join("\n- ")}
 
 Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
-Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards, each with a different imageQuery. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and ${/^https?:\/\//i.test(String(PRODUCTS[item.product]?.href || "")) ? `in-sentence CTAs to ${PRODUCTS[item.product].href}.` : "no link to the product (it has no affiliate URL yet): do not add any URL for it."}` : "Do not add a product shortcode."}
+Rules: "body" MUST be 1,900-2,300 words of markdown, never under 1,750 or over 2,510 (count them; expand short drafts with deeper H2 sections, steps and examples, never filler). "storyMetaTitle" must be the Web Story's own short, catchy English title, 12-48 chars and different from "title" and "metaTitle". Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards, each with a different imageQuery. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and ${/^https?:\/\//i.test(String(PRODUCTS[item.product]?.href || "")) ? `in-sentence CTAs to ${PRODUCTS[item.product].href}.` : "no link to the product (it has no affiliate URL yet): do not add any URL for it."}` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 
 PREVIOUS JSON:
