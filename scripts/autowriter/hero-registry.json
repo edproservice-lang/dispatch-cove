@@ -101,6 +101,15 @@
       "role": "hero"
     },
     {
+      "slug": "dispatch-service-agreement-template-checklist",
+      "file": "src/assets/images/guide-dispatch-service-agreement-template-checklist-1600.webp",
+      "sha256": "16d01f6f994f0360755061c6bd8cd6decf3754e1b24a7c8de6006a57a4fad919",
+      "dhash": "e4e424b73333f8f8",
+      "sourceUrl": "https://pixabay.com/photos/man-sign-paper-write-document-5710164/",
+      "sourceId": "5710164",
+      "role": "hero"
+    },
+    {
       "slug": "how-much-do-truck-dispatchers-charge",
       "file": "src/assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp",
       "sha256": "6629801ab098bcf30bdb84afb425f597855ffe12f007509478a0bebc8244894a",
@@ -308,6 +317,15 @@
       "role": "hero"
     },
     {
+      "slug": "dispatch-service-contract-red-flags",
+      "file": "src/assets/images/guide-dispatch-service-contract-red-flags-1600.webp",
+      "sha256": "aeb1865ff1aaef5817f543f22819deba4beef6ba0e924d7b94d191a9cec7328f",
+      "dhash": "c3e238f9f070d2ea",
+      "sourceUrl": "https://pixabay.com/photos/dog-woman-owner-pet-companion-5751151/",
+      "sourceId": "5751151",
+      "role": "hero"
+    },
+    {
       "slug": "dispatcher-fee-break-even-one-truck",
       "file": "src/assets/images/guide-dispatcher-fee-break-even-one-truck-1600.webp",
       "sha256": "2ea015a894d2c16097881fdb0afcf395a0764b6c1f852e075bbd2c63f8c3fbd6",
@@ -341,6 +359,15 @@
       "dhash": "c4cecc9a9b960a3a",
       "sourceUrl": "https://pixabay.com/photos/woman-girl-freedom-happy-sun-591576/",
       "sourceId": "591576",
+      "role": "hero"
+    },
+    {
+      "slug": "questions-to-ask-before-hiring-a-truck-dispatcher",
+      "file": "src/assets/images/guide-questions-to-ask-before-hiring-a-truck-dispatcher-1600.webp",
+      "sha256": "910bf583dcc9b2cfbc3bb310788e4ad30b6a61f7698a11263583c5de2b15f899",
+      "dhash": "b0a03c70d2283ccc",
+      "sourceUrl": "https://pixabay.com/photos/semi-trailer-truck-road-follower-534577/",
+      "sourceId": "534577",
       "role": "hero"
     },
     {
@@ -389,30 +416,12 @@
       "role": "hero"
     },
     {
-      "slug": "dispatch-service-agreement-template-checklist",
-      "file": "src/assets/images/guide-dispatch-service-agreement-template-checklist-1600.webp",
-      "sha256": "16d01f6f994f0360755061c6bd8cd6decf3754e1b24a7c8de6006a57a4fad919",
-      "dhash": "e4e424b73333f8f8",
-      "sourceUrl": "https://pixabay.com/photos/man-sign-paper-write-document-5710164/",
-      "sourceId": "5710164",
-      "role": "hero"
-    },
-    {
-      "slug": "questions-to-ask-before-hiring-a-truck-dispatcher",
-      "file": "src/assets/images/guide-questions-to-ask-before-hiring-a-truck-dispatcher-1600.webp",
-      "sha256": "910bf583dcc9b2cfbc3bb310788e4ad30b6a61f7698a11263583c5de2b15f899",
-      "dhash": "b0a03c70d2283ccc",
-      "sourceUrl": "https://pixabay.com/photos/semi-trailer-truck-road-follower-534577/",
-      "sourceId": "534577",
-      "role": "hero"
-    },
-    {
-      "slug": "dispatch-service-contract-red-flags",
-      "file": "src/assets/images/guide-dispatch-service-contract-red-flags-1600.webp",
-      "sha256": "aeb1865ff1aaef5817f543f22819deba4beef6ba0e924d7b94d191a9cec7328f",
-      "dhash": "c3e238f9f070d2ea",
-      "sourceUrl": "https://pixabay.com/photos/dog-woman-owner-pet-companion-5751151/",
-      "sourceId": "5751151",
+      "slug": "do-truck-dispatchers-need-a-license",
+      "file": "src/assets/images/guide-do-truck-dispatchers-need-a-license-1600.webp",
+      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
+      "dhash": "12121011111012a4",
+      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
+      "sourceId": "2568755",
       "role": "hero"
     }
   ]
