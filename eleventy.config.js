@@ -205,6 +205,77 @@ function usesOnewayMid(silo, url) {
     || ONEWAY_SLUGS.some((slug) => u.includes(slug));
 }
 
+// CFX Factoring affiliate banners (João's official referral link lives in
+// products.js). Freight factoring is a cash-flow job, separate from Grow's
+// dispatch service and OneWayBIT compliance: CFX takes the mid slot in
+// factoring/cash-flow guides, and a slim late strip elsewhere so every guide
+// carries it without stacking three full banners together. No price/rate in
+// banners; claims are limited to CFX's official factoring page.
+const CFX_DISCLOSURE =
+  "Affiliate link — Dispatch Cove may earn a commission if you sign up, at no extra cost to you.";
+
+function cfxBanner(variant) {
+  const product = products["cfx-factoring"];
+  if (!product || !hasLiveHref(product)) return "";
+  const href = esc(product.href);
+  const link = (cls, label) =>
+    `<a class="${cls} affiliate-link" data-product="CFX Factoring" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+  const brand = `<span class="cfx-brand"><span class="cfx-brand-mark" aria-hidden="true">$</span> CFX Factoring</span>`;
+  if (variant === "mid") {
+    return `<aside class="product cfx-banner cfx-banner--mid" aria-label="CFX Factoring freight factoring offer">
+      <p class="product-kicker">Sponsored · Freight factoring</p>
+      <div class="cfx-banner-body">
+        ${brand}
+        <h3>Delivered today? Don't wait on broker terms to get paid</h3>
+        <ul class="cfx-points">
+          <li>Up to 98% of a verified invoice advanced the same day</li>
+          <li>Free broker credit check and a dedicated account manager</li>
+          <li>Flat-rate pricing, with non-recourse options if a broker goes bankrupt</li>
+        </ul>
+        ${link("btn cfx-cta", "See how CFX same-day factoring works")}
+        <p class="cfx-disclosure">${CFX_DISCLOSURE}</p>
+      </div>
+    </aside>`;
+  }
+  if (variant === "slim") {
+    return `<aside class="product cfx-banner cfx-banner--slim" aria-label="CFX Factoring freight factoring offer">
+      <div class="cfx-banner-body">
+        ${brand}
+        <p><strong>Cash flow tight between settlements?</strong> CFX advances up to 98% of a verified freight invoice the same day, with a free broker credit check.</p>
+        ${link("btn cfx-cta", "Check CFX Factoring")}
+        <p class="cfx-disclosure">${CFX_DISCLOSURE}</p>
+      </div>
+    </aside>`;
+  }
+  // wide banner for home/factoring shelf
+  return `<aside class="product cfx-banner cfx-banner--wide" aria-label="CFX Factoring freight factoring offer">
+    <p class="product-kicker">Sponsored · Freight factoring</p>
+    <div class="cfx-banner-body">
+      ${brand}
+      <h3>Turn delivered invoices into working capital</h3>
+      <p>CFX Factoring is built for owner-operators and fleets who cannot wait 30, 60, or 90 days for broker payment: upload the rate confirmation and BOL, get the paperwork verified, and receive an advance the same day.</p>
+      <p class="cfx-benefits"><strong>Up to 98% advanced same day</strong> <span>· free broker credit checks · dedicated account manager · non-recourse options</span></p>
+      ${link("btn cfx-cta", "Start with CFX Factoring")}
+      <p class="cfx-disclosure">${CFX_DISCLOSURE}</p>
+    </div>
+  </aside>`;
+}
+
+const CFX_MID_SLUGS = [
+  "trucking-invoice-software",
+  "detention-pay-trucking",
+  "check-broker-credit-before-you-book",
+  "lumper-fees-who-pays",
+  "break-even-freight-rate",
+];
+
+function usesCfxMid(silo, url) {
+  const u = String(url || "");
+  return String(silo || "") === "factoring"
+    || /factoring|cash-flow|invoice/i.test(u)
+    || CFX_MID_SLUGS.some((slug) => u.includes(slug));
+}
+
 function withGrowBanners(content, silo, url) {
   const html = String(content ?? "");
   if (!html || html.includes("grow-banner")) return html;
@@ -213,11 +284,33 @@ function withGrowBanners(content, silo, url) {
   const introAt = headings[1]; // right after the short-answer section
   const midIdx = Math.min(headings.length - 2, Math.max(2, Math.floor(headings.length * 0.55)));
   const midAt = headings[midIdx];
-  // Compliance/ELD/software guides: OneWayBIT takes the mid slot (inspection
-  // and documentation fit the topic); Grow keeps intro and closing.
-  const midBanner = usesOnewayMid(silo, url) ? onewayBanner("mid") : growBanner("mid");
+  // Mid slot goes to the offer that fits the reading intent: OneWayBIT for
+  // compliance/ELD/software, CFX for factoring/cash-flow, otherwise Grow.
+  // Grow always keeps intro and closing, so dispatcher-hiring intent stays
+  // Grow territory. When CFX is not the mid offer, a slim CFX strip sits at a
+  // late heading, spaced away from the other banners instead of stacked.
+  const cfxMid = usesCfxMid(silo, url) && !usesOnewayMid(silo, url);
+  const midBanner = usesOnewayMid(silo, url)
+    ? onewayBanner("mid")
+    : cfxMid
+      ? cfxBanner("mid")
+      : growBanner("mid");
   let out = html.slice(0, introAt) + growBanner("intro") + html.slice(introAt, midAt)
-    + midBanner + html.slice(midAt);
+    + midBanner;
+  if (!cfxMid) {
+    const lateIdx = Math.min(
+      headings.length - 1,
+      Math.max(midIdx + 1, Math.floor(headings.length * 0.82)),
+    );
+    const lateAt = headings[lateIdx];
+    if (lateAt > midAt) {
+      out += html.slice(midAt, lateAt) + cfxBanner("slim") + html.slice(lateAt);
+    } else {
+      out += html.slice(midAt) + cfxBanner("slim");
+    }
+  } else {
+    out += html.slice(midAt);
+  }
   out += growBanner("end");
   return out;
 }
@@ -392,6 +485,7 @@ export default function (eleventyConfig) {
   // always precedes the first affiliate link on the page.
   eleventyConfig.addShortcode("growBanner", () => AFFILIATE_NOTE_HTML + growBanner("intro"));
   eleventyConfig.addShortcode("onewayBanner", () => onewayBanner("wide"));
+  eleventyConfig.addShortcode("cfxBanner", () => cfxBanner("wide"));
   eleventyConfig.addFilter("isoDate", toIsoDate);
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {

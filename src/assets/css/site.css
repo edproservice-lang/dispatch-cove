@@ -1290,3 +1290,89 @@ h3.recommend-title {
   .oneway-banner h3 { font-size: 1.3rem; }
   .oneway-cta { width: 100%; }
 }
+
+/* CFX Factoring affiliate banners (2026-12-16) — freight factoring, no price */
+.cfx-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  font-family: var(--sans);
+  margin-top: 1.25rem;
+}
+.cfx-banner .product-kicker { margin: 0 0 0.6rem; }
+.cfx-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+.cfx-brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.55rem;
+  background: linear-gradient(135deg, #0f766e, #134e4a);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.cfx-banner h3 { margin: 0.55rem 0 0.45rem; font-size: 1.5rem; line-height: 1.2; }
+.cfx-banner p { margin: 0.35rem 0; }
+.cfx-cta {
+  margin-top: 0.8rem;
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.35);
+}
+.cfx-cta:hover { background: linear-gradient(135deg, #115e59, #134e4a); color: #fff; }
+.cfx-disclosure { font-size: 0.78rem; opacity: 0.75; margin-top: 0.7rem; }
+.cfx-benefits { font-size: 1.02rem; }
+.cfx-benefits strong { color: #5eead4; }
+.cfx-points { margin: 0.5rem 0 0.2rem; padding-left: 1.15rem; }
+.cfx-points li { margin: 0.3rem 0; }
+.cfx-points li::marker { color: #0f766e; }
+
+/* Wide (home/factoring shelf): highway photo under a dark teal overlay */
+.cfx-banner--wide {
+  border: 0;
+  padding: 1.4rem 1.5rem;
+  background:
+    linear-gradient(90deg, rgba(4, 47, 46, 0.95) 0%, rgba(6, 60, 58, 0.88) 55%, rgba(6, 60, 58, 0.52) 100%),
+    url("/assets/images/guide-factoring-companies-for-owner-operators-1600.webp") center 55% / cover no-repeat,
+    #063c3a;
+  color: #ecfdf5;
+  box-shadow: var(--shadow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+.cfx-banner--wide .product-kicker { color: #5eead4; }
+.cfx-banner--wide h3 { color: #fff; }
+.cfx-banner--wide .cfx-benefits span { opacity: 0.85; }
+
+/* Mid-article: clean light checklist card */
+.cfx-banner--mid {
+  border: 1px solid var(--line-strong);
+  border-left: 6px solid #0f766e;
+  padding: 1.25rem 1.4rem;
+  background: linear-gradient(180deg, #fff, #f0fdfa);
+}
+.cfx-banner--mid .product-kicker { color: #0f766e; }
+
+/* Slim late strip in guides where factoring is not the main topic */
+.cfx-banner--slim {
+  border: 1px solid #99f6e4;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(180deg, #f0fdfa, #ccfbf1);
+}
+.cfx-banner--slim .cfx-cta { margin-top: 0.55rem; }
+
+.tool-card--cfx { border-color: #0f766e; }
+.tool-card--cfx .kicker { color: #0f766e; }
+
+@media (max-width: 640px) {
+  .cfx-banner h3 { font-size: 1.3rem; }
+  .cfx-cta { width: 100%; }
+}
