@@ -27,7 +27,7 @@ section: tools
       </ol>
     </nav>
     {% endif %}
-    {{ content | safe }}
+    {{ content | withToolBanners(page.url) | safe }}
   </div>
 </main>
 {% if related and related.length %}

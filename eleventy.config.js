@@ -315,6 +315,64 @@ function withGrowBanners(content, silo, url) {
   return out;
 }
 
+// Affiliate banners on calculator/tool pages (João, 2026-12-16): each tool
+// carries the offer that matches its job — CFX for factoring/cash-flow/cost,
+// Grow for dispatch/loads/revenue, OneWayBIT for compliance/inspection/ELD.
+// Primary banner sits right after the calculator, an optional slim/closing
+// second banner before the FAQ, never stacked. A future tool gets its banner
+// from the slug keywords below; add an explicit entry here when a tool mixes
+// intents. No price in banners; links only from products.js.
+const TOOL_AFFILIATES = {
+  "factoring-cost": ["cfx"],
+  "dispatch-fee": ["grow"],
+  "load-profit": ["grow", "cfx-slim"],
+  "true-rate-per-mile": ["grow", "cfx-slim"],
+  "cost-per-mile": ["cfx", "grow-end"],
+};
+
+function toolAffiliatesFor(url) {
+  const slug = String(url || "").replace(/^\/tools\//, "").replace(/\/$/, "");
+  if (TOOL_AFFILIATES[slug]) return TOOL_AFFILIATES[slug];
+  if (/inspection|compliance|eld|safety|dvir|bit\b/.test(slug)) return ["oneway"];
+  if (/factoring|cash|invoice|payment|pay\b/.test(slug)) return ["cfx"];
+  if (/dispatch|load|rate|revenue|mile|profit|cost/.test(slug)) return ["grow"];
+  return [];
+}
+
+function toolBannerHtml(kind) {
+  if (kind === "grow") return growBanner("mid");
+  if (kind === "grow-end") return growBanner("end");
+  if (kind === "cfx") return cfxBanner("mid");
+  if (kind === "cfx-slim") return cfxBanner("slim");
+  if (kind === "oneway") return onewayBanner("mid");
+  return "";
+}
+
+function withToolBanners(content, url) {
+  const html = String(content ?? "");
+  const kinds = toolAffiliatesFor(url);
+  if (!html || !kinds.length) return html;
+  if (/grow-banner|oneway-banner|cfx-banner/.test(html)) return html;
+  const headings = [...html.matchAll(/<h2\b[^>]*>/gi)].map((m) => m.index);
+  // headings[0] is the calculator itself; the primary banner goes right
+  // after the calculator block, before the first explanation heading.
+  const primaryAt = headings.length > 1 ? headings[1] : html.length;
+  let out = html.slice(0, primaryAt) + AFFILIATE_NOTE_HTML + toolBannerHtml(kinds[0]);
+  if (kinds[1]) {
+    const faqAt = html.indexOf('id="faq-title"');
+    const secondaryAt = faqAt === -1 ? html.length : html.lastIndexOf("<h2", faqAt);
+    if (secondaryAt > primaryAt) {
+      out += html.slice(primaryAt, secondaryAt) + toolBannerHtml(kinds[1])
+        + html.slice(secondaryAt);
+      return out;
+    }
+    out += html.slice(primaryAt) + toolBannerHtml(kinds[1]);
+    return out;
+  }
+  out += html.slice(primaryAt);
+  return out;
+}
+
 function withAffiliateNote(content) {
   const html = String(content ?? "");
   if (!html || html.includes('class="affiliate-note"') || html.includes("class='affiliate-note'")) return html;
@@ -481,6 +539,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("withAffiliateNote", withAffiliateNote);
   eleventyConfig.addFilter("videoObjectJsonLd", videoObjectJsonLd);
   eleventyConfig.addFilter("withGrowBanners", withGrowBanners);
+  eleventyConfig.addFilter("withToolBanners", withToolBanners);
   // Wide banner for home/shelf pages; emits the commission note first so it
   // always precedes the first affiliate link on the page.
   eleventyConfig.addShortcode("growBanner", () => AFFILIATE_NOTE_HTML + growBanner("intro"));
