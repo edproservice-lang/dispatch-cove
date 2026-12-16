@@ -6,6 +6,7 @@ self.addEventListener('push', function (event) {
   let payload;
   try {
     payload = event.data.json();
+  if (typeof payload === 'string') { try { payload = JSON.parse(payload); } catch (e) { payload = {}; } }
   } catch {
     return;
   }
