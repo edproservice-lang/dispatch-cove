@@ -155,6 +155,7 @@ function parseFrontMatter(file) {
     authorId: fmValue(block, "authorId"),
     silo: fmValue(block, "silo"),
     hero: fmValue(block, "hero"),
+    date: fmValue(block, "date"),
   };
 }
 
@@ -199,6 +200,7 @@ function listGuides() {
       authorId: data.authorId || "",
       silo: data.silo || "",
       hero: data.hero || "",
+      date: data.date || "",
       permalink,
       url: `${site.url}${permalink}`,
     });
@@ -410,6 +412,14 @@ function upsertLog(logData, result) {
   logData.posts = posts;
 }
 
+function isFullyPosted(article, logData, accounts) {
+  const existing = entryFor(article, logData);
+  if (!existing?.facebook?.id || !existing?.instagram?.id) return false;
+  const siteReady = accounts.site?.pageId && accounts.site?.token;
+  if (!siteReady) return true;
+  return Boolean(existing.siteFacebook?.id && (!accounts.site.igId || existing.siteInstagram?.id));
+}
+
 async function main() {
   const accounts = loadAccounts();
   const missing = ["emma-collins", "nate-brooks"].filter((id) => !accounts[id]);
@@ -432,8 +442,20 @@ async function main() {
     if (!slot) throw new Error("BACKFILL_SLOT is required (1-4)");
     const slugsForSlot = ((plan.days || {})[today] || {})[slot] || [];
     if (!slugsForSlot.length) {
-      log(`Backfill: no ${SITE_HOST} articles planned for ${today} slot ${slot}.`);
-      return;
+      // Plan ended 2026-12-05, but autowriter commits made with the workflow
+      // token do not trigger the push social workflow, so new guides kept
+      // piling up unposted. Fall back to the oldest unposted guide, one per
+      // scheduled slot (4/day), respecting the posted log.
+      const logDataFallback = loadLog();
+      const oldest = guides
+        .filter((g) => !isFullyPosted(g, logDataFallback, accounts))
+        .sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
+      if (!oldest) {
+        log(`Backfill: no ${SITE_HOST} articles planned for ${today} slot ${slot}, and none unposted.`);
+        return;
+      }
+      slugsForSlot.push(oldest.slug);
+      log(`Backfill fallback ${today} slot ${slot}: oldest unposted ${oldest.slug}`);
     }
     slugs.push(...slugsForSlot);
     log(`Backfill ${today} slot ${slot}: ${slugsForSlot.join(", ")}`);
@@ -451,6 +473,25 @@ async function main() {
     const added = new Set(changedAddedMarkdown());
     selected = guides.filter((g) => added.has(g.file));
     log(`New guide files in this push: ${selected.map((g) => g.slug).join(", ") || "(none)"}`);
+    // Autowriter commits made with the workflow token do not trigger this
+    // workflow, so guides can pile up unposted. On any push touching an
+    // article, also post recent guides missing from the posted log
+    // (newest first, capped per run to avoid flooding the pages; the
+    // scheduled backfill clears the older backlog one slot at a time).
+    const logDataRetry = loadLog();
+    const cutoff = Date.now() - 10 * 24 * 60 * 60 * 1000;
+    const retry = guides
+      .filter((g) => !selected.includes(g))
+      .filter((g) => {
+        const t = Date.parse(g.date || "");
+        return Number.isFinite(t) && t >= cutoff && !isFullyPosted(g, logDataRetry, accounts);
+      })
+      .sort((a, b) => String(b.date).localeCompare(String(a.date)))
+      .slice(0, 8);
+    if (retry.length) {
+      log(`Retrying recent unposted guides: ${retry.map((g) => g.slug).join(", ")}`);
+      selected = [...selected, ...retry];
+    }
   }
 
   const logData = loadLog();

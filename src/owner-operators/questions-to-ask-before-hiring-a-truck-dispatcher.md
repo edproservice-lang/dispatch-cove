@@ -213,3 +213,4 @@ Working with a third-party dispatch service is ideal for solo owner-operators an
 - [Federal Motor Carrier Safety Administration, FMCSA Regulations](https://www.fmcsa.dot.gov/regulations). Supports official regulatory guidance regarding commercial carrier representation and dispatch operations.
 - [Federal Motor Carrier Safety Administration, Carrier Registration](https://www.fmcsa.dot.gov/registration). Supports information on motor carrier operating authority and compliance filings.
 - [U.S. Department of Transportation (home page)](https://www.transportation.gov). Supports general federal transport management and commercial motor vehicle standards.
+
