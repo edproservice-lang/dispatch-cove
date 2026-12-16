@@ -29,3 +29,14 @@ for (const [dir, maxWidth] of [["src/assets/images/articles", 1200], ["src/asset
     console.log("webp", out);
   }
 }
+
+// Social JPEG guarantee: every hero WebP needs a .jpg sibling for
+// Facebook/Instagram posting (scripts/social/post-articles.mjs).
+for (const file of readdirSync("src/assets/images")) {
+  if (!file.startsWith("guide-") || !file.endsWith("-1600.webp")) continue;
+  if (file.includes("-mid-")) continue;
+  const jpg = `src/assets/images/${file.replace(/\.webp$/, ".jpg")}`;
+  if (existsSync(jpg)) continue;
+  await sharp(`src/assets/images/${file}`).jpeg({ quality: 85 }).toFile(jpg);
+  console.log("social jpeg", jpg);
+}
