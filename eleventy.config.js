@@ -144,8 +144,8 @@ function growBanner(variant) {
       ${brand}
       <h3>Need a dispatcher who works for your truck?</h3>
       <p>Grow Trucking gives you a dedicated dispatcher who finds loads, negotiates rates, and handles the paperwork — so your hours go to driving, not load boards.</p>
-      <p class="grow-price"><strong>5%–8% of gross</strong> <span>or</span> <strong>US$300/week flat</strong> <span>· no long-term contract · 24/7 support</span></p>
-      ${link("btn grow-cta", "See Grow Trucking dispatch plans")}
+      <p class="grow-benefits"><strong>Loads booked for you</strong> <span>· rates negotiated · paperwork handled · no long-term contract · 24/7 support</span></p>
+      ${link("btn grow-cta", "See how Grow Trucking dispatch works")}
       <p class="grow-disclosure">${GROW_DISCLOSURE}</p>
     </div>
   </aside>`;

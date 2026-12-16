@@ -1157,25 +1157,27 @@ h3.recommend-title {
 }
 .grow-cta:hover { background: linear-gradient(135deg, #d97706, #9a3412); color: #fff; }
 .grow-disclosure { font-size: 0.78rem; opacity: 0.75; margin-top: 0.7rem; }
-.grow-price { font-size: 1.02rem; }
-.grow-price strong { color: #fbbf24; }
+.grow-benefits { font-size: 1.02rem; }
+.grow-benefits strong { color: #fbbf24; }
 .grow-points { margin: 0.5rem 0 0.2rem; padding-left: 1.15rem; }
 .grow-points li { margin: 0.3rem 0; }
 .grow-points li::marker { color: var(--clay); }
 
-/* Intro / home: dark navy panel */
+/* Intro / home: highway photo under a dark navy overlay (text stays readable) */
 .grow-banner--intro {
   border: 0;
   padding: 1.4rem 1.5rem;
   background:
-    radial-gradient(420px 200px at 100% 0%, rgba(245, 158, 11, 0.28), transparent 60%),
-    linear-gradient(135deg, #0e2238, #16324f 55%, #1f4a73);
+    linear-gradient(90deg, rgba(10, 28, 46, 0.94) 0%, rgba(14, 34, 56, 0.87) 55%, rgba(14, 34, 56, 0.5) 100%),
+    url("/assets/images/articles/factoring-for-hotshot.webp") center 62% / cover no-repeat,
+    #0e2238;
   color: #eef4fa;
   box-shadow: var(--shadow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 .grow-banner--intro .product-kicker { color: #fbbf24; }
 .grow-banner--intro h3 { color: #fff; }
-.grow-banner--intro .grow-price span { opacity: 0.8; }
+.grow-banner--intro .grow-benefits span { opacity: 0.85; }
 
 /* Mid-article: light checklist card */
 .grow-banner--mid {
@@ -1186,16 +1188,18 @@ h3.recommend-title {
 }
 .grow-banner--mid .product-kicker { color: var(--clay); }
 
-/* Closing: bold warm band */
+/* Closing: truck photo under a warm overlay */
 .grow-banner--end {
   border: 0;
   padding: 1.4rem 1.5rem;
   text-align: center;
   background:
-    radial-gradient(380px 180px at 0% 100%, rgba(22, 50, 79, 0.35), transparent 60%),
-    linear-gradient(135deg, #9a3412, #c05612 55%, #b45309);
+    linear-gradient(90deg, rgba(124, 45, 18, 0.9) 0%, rgba(154, 52, 18, 0.78) 55%, rgba(154, 52, 18, 0.52) 100%),
+    url("/assets/images/articles/double-brokering-what-it-is-and-how-dispatchers-avoid-it.webp") center 32% / cover no-repeat,
+    #9a3412;
   color: #fff7ed;
   box-shadow: var(--shadow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 .grow-banner--end .product-kicker { color: #fde68a; }
 .grow-banner--end h3 { color: #fff; font-size: 1.65rem; }

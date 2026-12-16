@@ -6,10 +6,10 @@ const products = {
     points: [
       "A dedicated dispatcher searches load boards, negotiates rates, and plans routes around your equipment and preferred lanes.",
       "Broker setup packets, rate confirmations, invoicing, and payment follow-up are handled for you while you drive.",
-      "Pricing is typically 5%–8% of gross for dry van, reefer, flatbed, and power only, or a flat US$300 per week per truck, with no setup or cancellation fee.",
+      "Dry van, reefer, flatbed, hotshot, box truck, and power only are covered, with no long-term contract and no cancellation fee — you can stop whenever you want.",
     ],
     href: "https://www.growtrucking.com/r/jjadfts9",
-    cta: "See Grow Trucking dispatch plans",
+    cta: "See how Grow Trucking dispatch works",
     image: "",
     alt: "",
     width: 0,
