@@ -1212,3 +1212,81 @@ h3.recommend-title {
   .grow-banner--end h3 { font-size: 1.4rem; }
   .grow-cta { width: 100%; }
 }
+
+/* OneWayBIT affiliate banners (2026-12-16) — inspection/compliance, no price */
+.oneway-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  font-family: var(--sans);
+  margin-top: 1.25rem;
+}
+.oneway-banner .product-kicker { margin: 0 0 0.6rem; }
+.oneway-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+.oneway-brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.55rem;
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.oneway-banner h3 { margin: 0.55rem 0 0.45rem; font-size: 1.5rem; line-height: 1.2; }
+.oneway-banner p { margin: 0.35rem 0; }
+.oneway-cta {
+  margin-top: 0.8rem;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+.oneway-cta:hover { background: linear-gradient(135deg, #1d4ed8, #1e40af); color: #fff; }
+.oneway-disclosure { font-size: 0.78rem; opacity: 0.75; margin-top: 0.7rem; }
+.oneway-benefits { font-size: 1.02rem; }
+.oneway-benefits strong { color: #93c5fd; }
+.oneway-points { margin: 0.5rem 0 0.2rem; padding-left: 1.15rem; }
+.oneway-points li { margin: 0.3rem 0; }
+.oneway-points li::marker { color: #2563eb; }
+
+/* Wide (tools/compliance shelf): ELD/inspection photo under a dark overlay */
+.oneway-banner--wide {
+  border: 0;
+  padding: 1.4rem 1.5rem;
+  background:
+    linear-gradient(90deg, rgba(8, 25, 52, 0.94) 0%, rgba(12, 34, 66, 0.87) 55%, rgba(12, 34, 66, 0.5) 100%),
+    url("/assets/images/guide-best-eld-for-owner-operators-1600.webp") center 55% / cover no-repeat,
+    #0c2242;
+  color: #eef4fa;
+  box-shadow: var(--shadow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+.oneway-banner--wide .product-kicker { color: #93c5fd; }
+.oneway-banner--wide h3 { color: #fff; }
+.oneway-banner--wide .oneway-benefits span { opacity: 0.85; }
+
+/* Mid-article: clean light checklist card */
+.oneway-banner--mid {
+  border: 1px solid var(--line-strong);
+  border-left: 6px solid #2563eb;
+  padding: 1.25rem 1.4rem;
+  background: linear-gradient(180deg, #fff, #eff6ff);
+}
+.oneway-banner--mid .product-kicker { color: #1d4ed8; }
+
+.tool-card--sponsored { border: 1px solid #2563eb; }
+.tool-card--sponsored .kicker { color: #1d4ed8; }
+
+@media (max-width: 640px) {
+  .oneway-banner h3 { font-size: 1.3rem; }
+  .oneway-cta { width: 100%; }
+}

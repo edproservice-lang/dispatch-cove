@@ -218,6 +218,8 @@ Deploying an electronic logging system brings distinct operational advantages al
 
 An electronic logging setup is ideal for box truck owner-operators and small fleets expanding into regional or long-haul interstate freight. It suits carriers running outside local short-haul radiuses who want to eliminate manual paper logging errors, streamline dispatch operations, and maintain a clean safety record with federal regulators.
 
+Beyond log transfer, the inspection itself still has to be documented. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT's DOT/BIT inspection software</a> keeps those inspection records digital and organized for a small operation.
+
 ## Sources
 
 - [FMCSA, Electronic Logging Devices (ELD) Overview](https://www.fmcsa.dot.gov/hours-service/elds/electronic-logging-devices). Official federal portal outlining ELD technical standards and regulatory requirements.

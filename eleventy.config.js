@@ -151,7 +151,57 @@ function growBanner(variant) {
   </aside>`;
 }
 
-function withGrowBanners(content) {
+// OneWayBIT affiliate banners (João's official partner link lives in
+// products.js). Inspection/compliance software — a different job from the
+// Grow Trucking dispatch service, so it takes the mid-article slot in
+// compliance, ELD, and software guides while Grow keeps intro and closing.
+const ONEWAY_DISCLOSURE =
+  "Affiliate link — Dispatch Cove may earn a commission if you sign up, at no extra cost to you.";
+
+function onewayBanner(variant) {
+  const product = products["onewaybit"];
+  if (!product || !hasLiveHref(product)) return "";
+  const href = esc(product.href);
+  const link = (cls, label) =>
+    `<a class="${cls} affiliate-link" data-product="OneWayBIT" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+  const brand = `<span class="oneway-brand"><span class="oneway-brand-mark" aria-hidden="true">✓</span> OneWayBIT</span>`;
+  if (variant === "mid") {
+    return `<aside class="product oneway-banner oneway-banner--mid" aria-label="OneWayBIT inspection and compliance software offer">
+      <p class="product-kicker">Sponsored · Inspection &amp; compliance software</p>
+      <div class="oneway-banner-body">
+        ${brand}
+        <h3>Run DOT inspections without the paper chase</h3>
+        <ul class="oneway-points">
+          <li>Digital DOT/BIT inspection workflows for truck and trailer</li>
+          <li>Inspection records organized and ready for an officer or auditor</li>
+          <li>Made for owner-operators and small fleets</li>
+        </ul>
+        ${link("btn oneway-cta", "See how OneWayBIT inspections work")}
+        <p class="oneway-disclosure">${ONEWAY_DISCLOSURE}</p>
+      </div>
+    </aside>`;
+  }
+  // wide banner for tools/compliance shelf
+  return `<aside class="product oneway-banner oneway-banner--wide" aria-label="OneWayBIT inspection and compliance software offer">
+    <p class="product-kicker">Sponsored · Inspection &amp; compliance software</p>
+    <div class="oneway-banner-body">
+      ${brand}
+      <h3>Inspections done right, records ready when asked</h3>
+      <p>OneWayBIT turns DOT and BIT inspections into a digital workflow, so inspection records stay organized instead of buried in paper folders.</p>
+      <p class="oneway-benefits"><strong>First month free for new signups</strong> <span>· digital inspection forms · records in one place · built for small fleets</span></p>
+      ${link("btn oneway-cta", "Try OneWayBIT for your inspections")}
+      <p class="oneway-disclosure">${ONEWAY_DISCLOSURE}</p>
+    </div>
+  </aside>`;
+}
+
+const ONEWAY_SILOS = new Set(["compliance", "software"]);
+
+function usesOnewayMid(silo, url) {
+  return ONEWAY_SILOS.has(String(silo || "")) || /eld/i.test(String(url || ""));
+}
+
+function withGrowBanners(content, silo, url) {
   const html = String(content ?? "");
   if (!html || html.includes("grow-banner")) return html;
   const headings = [...html.matchAll(/<h2\b[^>]*>/gi)].map((m) => m.index);
@@ -159,8 +209,11 @@ function withGrowBanners(content) {
   const introAt = headings[1]; // right after the short-answer section
   const midIdx = Math.min(headings.length - 2, Math.max(2, Math.floor(headings.length * 0.55)));
   const midAt = headings[midIdx];
+  // Compliance/ELD/software guides: OneWayBIT takes the mid slot (inspection
+  // and documentation fit the topic); Grow keeps intro and closing.
+  const midBanner = usesOnewayMid(silo, url) ? onewayBanner("mid") : growBanner("mid");
   let out = html.slice(0, introAt) + growBanner("intro") + html.slice(introAt, midAt)
-    + growBanner("mid") + html.slice(midAt);
+    + midBanner + html.slice(midAt);
   out += growBanner("end");
   return out;
 }
@@ -273,6 +326,7 @@ export default function (eleventyConfig) {
   // Wide banner for home/shelf pages; emits the commission note first so it
   // always precedes the first affiliate link on the page.
   eleventyConfig.addShortcode("growBanner", () => AFFILIATE_NOTE_HTML + growBanner("intro"));
+  eleventyConfig.addShortcode("onewayBanner", () => onewayBanner("wide"));
   eleventyConfig.addFilter("isoDate", toIsoDate);
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {

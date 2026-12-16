@@ -149,6 +149,8 @@ If a driver or a carrier uses an exception, they should do it under the current 
 
 Electronic logging devices record the clock the carrier will be asked to explain. Upcoming coverage of ELD choices for a new authority belongs on the [owner-operator shelf](/owner-operators/). The rule itself still starts with the official summary.
 
+Hours are only half of compliance — the truck also has to pass inspection with records to show for it. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT's DOT/BIT inspection software</a> keeps inspection workflows digital and records organized for owner-operators and small fleets.
+
 ## Sources
 
 - Federal Motor Carrier Safety Administration, [Summary of Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations). This guide follows the property-carrying driver summary on that page.

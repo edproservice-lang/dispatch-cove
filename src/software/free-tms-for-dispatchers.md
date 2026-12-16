@@ -211,6 +211,8 @@ Administrative workflows move efficiently with built-in invoicing tools, revenue
 
 {% product "tmsdash" %}
 
+Free TMS tools rarely cover inspection documentation. For that side, <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT's inspection software</a> runs DOT/BIT inspections digitally and keeps records in one place.
+
 ## Sources
 
 - [Federal Motor Carrier Safety Administration, Registration & Regulatory Guidance](https://www.fmcsa.dot.gov/registration). Provides regulatory standards for commercial motor carrier registration, operating authority, and administrative compliance.
