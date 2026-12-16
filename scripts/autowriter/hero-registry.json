@@ -119,6 +119,15 @@
       "role": "hero"
     },
     {
+      "slug": "carrier-packet-documents-checklist",
+      "file": "src/assets/images/guide-carrier-packet-documents-checklist-1600.webp",
+      "sha256": "68503f74ec4aa4bd391018bd467b49045c3b7e8f471990c8b51b4d19371423a9",
+      "dhash": "7070cc4b9b33c5b4",
+      "sourceUrl": "https://pixabay.com/photos/working-business-women-female-work-1219889/",
+      "sourceId": "1219889",
+      "role": "hero"
+    },
+    {
       "slug": "carrier-setup-with-brokers",
       "file": "src/assets/images/guide-carrier-setup-with-brokers-1600.webp",
       "sha256": "54ecbefd6f9a5de1254511d62c1a130de460802ad97b0f441b21227045780717",
@@ -452,12 +461,12 @@
       "role": "hero"
     },
     {
-      "slug": "carrier-packet-documents-checklist",
-      "file": "src/assets/images/guide-carrier-packet-documents-checklist-1600.webp",
-      "sha256": "68503f74ec4aa4bd391018bd467b49045c3b7e8f471990c8b51b4d19371423a9",
-      "dhash": "7070cc4b9b33c5b4",
-      "sourceUrl": "https://pixabay.com/photos/working-business-women-female-work-1219889/",
-      "sourceId": "1219889",
+      "slug": "trucking-invoice-template",
+      "file": "src/assets/images/guide-trucking-invoice-template-1600.webp",
+      "sha256": "6b329fcd4f38518047fc5b57ef5b7fad0c48edc9302e2a4ca205c4b6646690e1",
+      "dhash": "7fcf8d8e838b89c8",
+      "sourceUrl": "https://pixabay.com/photos/tax-forms-income-business-468440/",
+      "sourceId": "468440",
       "role": "hero"
     }
   ]
