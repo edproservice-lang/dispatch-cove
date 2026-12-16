@@ -1,7 +1,20 @@
 // Decode Muse hero images, regenerate hero + story cover sizes, and convert
 // article mid images + author photos (JPGs already in the repo) to light WebP.
-import { readFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
 import sharp from 'sharp';
+// Decode extra Muse images (mid-article + Web Story pages) shipped as b64
+// text, since snapshot pushes carry UTF-8 only. Filename encodes the target
+// repo path with "__" for "/".
+if (existsSync('scripts/muse-images-b64')) {
+  for (const file of readdirSync('scripts/muse-images-b64')) {
+    if (!file.endsWith('.b64.txt')) continue;
+    const target = file.replace('.b64.txt', '').split('__').join('/');
+    mkdirSync(dirname(target), { recursive: true });
+    writeFileSync(target, Buffer.from(readFileSync(`scripts/muse-images-b64/${file}`, 'utf8'), 'base64'));
+    console.log('image decoded', target);
+  }
+}
 for (const file of readdirSync('scripts/muse-heroes')) {
   if (!file.endsWith('.b64.txt')) continue;
   const slug = file.replace('.b64.txt', '');
