@@ -129,7 +129,7 @@ story:
 
 ## The short answer
 
-Carrier setup with brokers is the formal onboarding process a motor carrier must complete before booking loads with a freight brokerage. To get set up, you submit your MC or USDOT number, W-9, signed carrier agreement, insurance certificate naming the broker as certificate holder, and a completed profile.
+[Carrier setup with brokers](/getting-started/carrier-packet-documents-checklist/) is the formal onboarding process a motor carrier must complete before booking loads with a freight brokerage. To get set up, you submit your MC or USDOT number, W-9, signed carrier agreement, insurance certificate naming the broker as certificate holder, and a completed profile.
 
 **Who this is for:** Independent owner-operators, small fleet managers, and truck dispatchers handling broker onboarding.
 

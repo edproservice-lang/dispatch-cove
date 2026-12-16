@@ -123,7 +123,7 @@ story:
 
 ## The short answer
 
-A quality truck dispatcher training course teaches load board navigation, rate negotiation, carrier onboarding agreements, [broker setup packets](/getting-started/carrier-setup-with-brokers/), and federal compliance rules. Look for courses offering practical document practice, real software workflows, and post-training support rather than general overviews. Avoid programs that promise instant wealth or guarantee carrier leads without practical skill development.
+A quality truck dispatcher training course teaches load board navigation, rate negotiation, [carrier onboarding agreements](/getting-started/carrier-packet-documents-checklist/), [broker setup packets](/getting-started/carrier-setup-with-brokers/), and federal compliance rules. Look for courses offering practical document practice, real software workflows, and post-training support rather than general overviews. Avoid programs that promise instant wealth or guarantee carrier leads without practical skill development.
 
 **Who this is for:** Independent dispatchers, aspiring freight business owners, and small fleet managers evaluating paid educational programs.
 

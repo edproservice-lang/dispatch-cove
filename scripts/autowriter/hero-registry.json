@@ -110,6 +110,15 @@
       "role": "hero"
     },
     {
+      "slug": "box-truck-dispatcher",
+      "file": "src/assets/images/guide-box-truck-dispatcher-1600.webp",
+      "sha256": "a555dc062726b7b63fe67ab929359b6d7e91bf29f6dd39f5e330f8091e07639c",
+      "dhash": "f0f0c4b2f4bcdcc5",
+      "sourceUrl": "https://pixabay.com/photos/construction-site-crane-pier-1156575/",
+      "sourceId": "1156575",
+      "role": "hero"
+    },
+    {
       "slug": "carrier-setup-with-brokers",
       "file": "src/assets/images/guide-carrier-setup-with-brokers-1600.webp",
       "sha256": "54ecbefd6f9a5de1254511d62c1a130de460802ad97b0f441b21227045780717",
@@ -443,12 +452,12 @@
       "role": "hero"
     },
     {
-      "slug": "box-truck-dispatcher",
-      "file": "src/assets/images/guide-box-truck-dispatcher-1600.webp",
-      "sha256": "a555dc062726b7b63fe67ab929359b6d7e91bf29f6dd39f5e330f8091e07639c",
-      "dhash": "f0f0c4b2f4bcdcc5",
-      "sourceUrl": "https://pixabay.com/photos/construction-site-crane-pier-1156575/",
-      "sourceId": "1156575",
+      "slug": "carrier-packet-documents-checklist",
+      "file": "src/assets/images/guide-carrier-packet-documents-checklist-1600.webp",
+      "sha256": "68503f74ec4aa4bd391018bd467b49045c3b7e8f471990c8b51b4d19371423a9",
+      "dhash": "7070cc4b9b33c5b4",
+      "sourceUrl": "https://pixabay.com/photos/working-business-women-female-work-1219889/",
+      "sourceId": "1219889",
       "role": "hero"
     }
   ]
