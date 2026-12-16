@@ -237,6 +237,8 @@ For administrative efficiency, TMSDASH generates accurate freight invoices strai
 
 {% product "tmsdash" %}
 
+Clean invoice packets help with factoring; clean inspection records help at roadside and audit time. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT's DOT/BIT inspection software</a> keeps that documentation digital and organized.
+
 ## Sources
 
 - [Federal Motor Carrier Safety Administration, Summary of Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations). Provides safety standards and operational duty window limits for commercial motor vehicle drivers.

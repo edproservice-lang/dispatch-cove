@@ -251,6 +251,8 @@ Understanding the broader HOS framework is easier after reading the **[Hours of 
 ## Summary
 The 70‑hour 8‑day recap is a straightforward rolling total that tells you exactly how many on‑duty hours you have left before a mandatory reset. By logging daily, subtracting any qualifying 34‑hour off‑duty period, and updating the window each day, you stay compliant and can schedule loads with confidence. Use the tables and calculators linked throughout this guide to turn raw numbers into actionable decisions.
 
+Recap math keeps the driver legal; inspection records keep the truck legal. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT's inspection and compliance software</a> digitizes DOT/BIT inspections and keeps the records ready when an officer asks.
+
 ## Sources
 
 - [FMCSA Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/driver-hours-of-service). Supports the definition of on‑duty and the 70‑hour limit

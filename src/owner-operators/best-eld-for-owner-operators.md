@@ -253,6 +253,8 @@ The industry is evolving with AI‑driven analytics, integration of electronic t
 - For invoicing, see the guide on [trucking invoice software for small carriers](/software/trucking-invoice-software-for-small-carriers/).
 - If you need to compare load‑board data with your ELD records, the [DAT vs Truckstop for a New Dispatcher](/load-boards/dat-vs-truckstop-for-a-new-dispatcher/) article explains key differences.
 
+An ELD covers hours; inspections are a separate compliance job. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT</a> handles DOT/BIT inspection workflows and records digitally for owner-operators and small fleets.
+
 ## Sources
 
 - [FMCSA, Electronic Logging Device (ELD) Guidance](https://www.fmcsa.dot.gov/hours-service/elds). Official list of approved ELDs and compliance requirements

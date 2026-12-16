@@ -210,6 +210,8 @@ Truxello TMS is built specifically for carriers and small dispatch offices that 
 
 The platform features a drag-and-drop dispatch board, live GPS tracking with automated ETAs, a dedicated driver app, and broker tracking links that keep everyone aligned. Invoicing goes out directly from your own Gmail or Outlook account, packaging the rate confirmation and proof of delivery into a single professional transmission. With native QuickBooks Online synchronization and integrated Truckstop load search capabilities, Truxello TMS gives small offices the digital infrastructure they need to scale efficiently. {% product "truxello" %}
 
+A TMS runs loads and billing; inspection compliance usually needs its own tool. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT</a> covers digital DOT/BIT inspections and organized inspection records for small fleets.
+
 ## Sources
 
 - [Federal Motor Carrier Safety Administration, Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations). Outlines federal driving limits and rest requirements that every dispatcher must verify before assigning loads.

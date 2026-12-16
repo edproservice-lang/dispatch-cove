@@ -221,6 +221,8 @@ The platform keeps your entire office and driving team aligned with an intuitive
 
 {% product "truxello" %}
 
+Spreadsheets break down fastest on compliance documentation. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT</a> digitizes DOT/BIT inspection workflows so inspection records do not live in a tab someone forgot to update.
+
 ## Sources
 
 - [Federal Motor Carrier Safety Administration, Hours of Service Regulations](https://www.fmcsa.dot.gov/regulations/hours-of-service). Provides federal driving hour limits and compliance rules for commercial motor vehicles.

@@ -193,6 +193,8 @@ IFTA covers motor fuel use tax reporting and uses a license and decals. The Inte
 
 Owner-operators gathering the rest of a new-authority checklist can start on the [owner-operator shelf](/owner-operators/). Dispatchers who also plan the driver’s clock should read [hours of service for dispatchers](/compliance/hours-of-service-for-dispatchers/).
 
+IFTA filings sit next to inspection records in any audit folder. <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT</a> runs DOT/BIT inspections digitally, so inspection documentation stays organized alongside the rest of your compliance paperwork.
+
 ## Sources
 
 - IFTA, Inc., [Carrier Information](https://www.iftach.org/Carriers/), including the quarterly filing calendar and the note that a return is generally required even if you did not operate during the quarter.

@@ -16,6 +16,23 @@ const products = {
     height: 0,
     caption: "Affiliate link: Dispatch Cove may earn a commission if you sign up through this link, at no extra cost to you.",
   },
+  "onewaybit": {
+    name: "OneWayBIT inspection and compliance software",
+    summary:
+      "OneWayBIT helps owner-operators and small fleets run DOT and BIT inspections digitally, keep inspection records organized, and stay ready when an officer or auditor asks for documentation.",
+    points: [
+      "Digital DOT/BIT inspection workflows replace paper forms in the cab and the office.",
+      "Inspection records stay organized and searchable instead of scattered across folders and inboxes.",
+      "Built for owner-operators, small fleets, dispatchers, and safety managers who handle compliance themselves.",
+    ],
+    href: "https://app.onewaybit.com?fpr=l3i62n",
+    cta: "See how OneWayBIT inspections work",
+    image: "",
+    alt: "",
+    width: 0,
+    height: 0,
+    caption: "Affiliate link: Dispatch Cove may earn a commission if you sign up through this link, at no extra cost to you.",
+  },
   "qp-trucking": {
     name: "QP Trucking factoring",
     summary:
