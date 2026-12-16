@@ -211,6 +211,8 @@ This guide is ideal for independent owner-operators, small fleet managers, and p
 
 Good record-keeping protects your cash flow and reduces billing disputes with brokers. When dealing with multiple loads a week, organizing your accessorial documents alongside your standard rate confirmations saves hours of administrative work at the end of the month. Maintaining transparent billing practices also builds stronger relationships with reliable brokers who respect carrier time.
 
+Documentation discipline pays the same way at inspection time: <a class="affiliate-link" data-product="OneWayBIT" href="https://app.onewaybit.com?fpr=l3i62n" rel="sponsored nofollow noopener" target="_blank">OneWayBIT's DOT/BIT inspection software</a> keeps inspection records digital and organized instead of scattered across the cab.
+
 ## Sources
 
 - [Federal Motor Carrier Safety Administration, Hours of Service](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations). Supports compliance and hours tracking requirements for commercial motor vehicle operators.

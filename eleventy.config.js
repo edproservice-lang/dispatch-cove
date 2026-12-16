@@ -197,8 +197,12 @@ function onewayBanner(variant) {
 
 const ONEWAY_SILOS = new Set(["compliance", "software"]);
 
+const ONEWAY_SLUGS = ["detention-pay-trucking", "carrier-setup-with-brokers"];
+
 function usesOnewayMid(silo, url) {
-  return ONEWAY_SILOS.has(String(silo || "")) || /eld/i.test(String(url || ""));
+  const u = String(url || "");
+  return ONEWAY_SILOS.has(String(silo || "")) || /eld/i.test(u)
+    || ONEWAY_SLUGS.some((slug) => u.includes(slug));
 }
 
 function withGrowBanners(content, silo, url) {
