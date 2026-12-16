@@ -33,6 +33,23 @@ const products = {
     height: 0,
     caption: "Affiliate link: Dispatch Cove may earn a commission if you sign up through this link, at no extra cost to you.",
   },
+  "cfx-factoring": {
+    name: "CFX Factoring",
+    summary:
+      "CFX Solutions provides same-day freight factoring for owner-operators and fleets, advancing up to 98% of a verified invoice with flat-rate pricing, free broker credit checks, and non-recourse options.",
+    points: [
+      "Upload the rate confirmation and signed BOL through the 24/7 online portal.",
+      "A dedicated account manager verifies the paperwork, with a free broker credit check before you commit.",
+      "Up to 98% of the invoice can be advanced the same day, with non-recourse options that protect against broker bankruptcy.",
+    ],
+    href: "https://crm.cfxfactor.com/carrier-intake?ref=jtu6FDUM",
+    cta: "See how CFX same-day factoring works",
+    image: "",
+    alt: "",
+    width: 0,
+    height: 0,
+    caption: "Affiliate link: Dispatch Cove may earn a commission if you sign up through this link, at no extra cost to you.",
+  },
   "qp-trucking": {
     name: "QP Trucking factoring",
     summary:
