@@ -110,6 +110,15 @@
       "role": "hero"
     },
     {
+      "slug": "do-truck-dispatchers-need-a-license",
+      "file": "src/assets/images/guide-do-truck-dispatchers-need-a-license-1600.webp",
+      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
+      "dhash": "12121011111012a4",
+      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
+      "sourceId": "2568755",
+      "role": "hero"
+    },
+    {
       "slug": "how-much-do-truck-dispatchers-charge",
       "file": "src/assets/images/guide-how-much-do-truck-dispatchers-charge-1600.webp",
       "sha256": "6629801ab098bcf30bdb84afb425f597855ffe12f007509478a0bebc8244894a",
@@ -416,12 +425,12 @@
       "role": "hero"
     },
     {
-      "slug": "do-truck-dispatchers-need-a-license",
-      "file": "src/assets/images/guide-do-truck-dispatchers-need-a-license-1600.webp",
-      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
-      "dhash": "12121011111012a4",
-      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
-      "sourceId": "2568755",
+      "slug": "carrier-setup-with-brokers",
+      "file": "src/assets/images/guide-carrier-setup-with-brokers-1600.webp",
+      "sha256": "54ecbefd6f9a5de1254511d62c1a130de460802ad97b0f441b21227045780717",
+      "dhash": "b1e12b4307469333",
+      "sourceUrl": "https://pixabay.com/photos/income-tax-calculator-accounting-4097292/",
+      "sourceId": "4097292",
       "role": "hero"
     }
   ]

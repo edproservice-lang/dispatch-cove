@@ -119,7 +119,7 @@ autowriter:
 
 ## The short answer
 
-Learning how to start a truck dispatch business requires setting up a legal home office, securing reliable computer equipment, obtaining carrier agreements, and building a solid network of motor carriers. You act as an independent contractor booking freight, handling paperwork, and managing routes without needing a CDL or a costly freight broker bond.
+Learning how to start a truck dispatch business requires setting up a legal home office, securing reliable computer equipment, [obtaining carrier agreements](/getting-started/carrier-setup-with-brokers/), and building a solid network of motor carriers. You act as an independent contractor booking freight, handling paperwork, and managing routes without needing a CDL or a costly freight broker bond.
 
 ## Understanding the role and legal basics
 

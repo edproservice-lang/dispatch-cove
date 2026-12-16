@@ -125,7 +125,7 @@ Digital channels also yield steady results if you target correctly. Local freigh
 </figure>
 ### Expanding your search online and offline
 
-When scaling beyond your immediate geographical area, digital databases become your primary hunting ground. The Federal Motor Carrier Safety Administration public portal allows you to search for newly issued motor carrier numbers. These new operators are prime candidates because they often struggle with the administrative overload of setting up broker accounts, negotiating initial loads, and managing paperwork while trying to drive. By reaching out within their first thirty days on the road, you position yourself as an essential back-office partner right when they need support the most. Combining these online strategies with physical networking at local industry association meetings ensures a well-rounded acquisition funnel.
+When scaling beyond your immediate geographical area, digital databases become your primary hunting ground. The Federal Motor Carrier Safety Administration public portal allows you to search for newly issued motor carrier numbers. These new operators are prime candidates because they often struggle with the administrative overload of [setting up broker accounts](/getting-started/carrier-setup-with-brokers/), negotiating initial loads, and managing paperwork while trying to drive. By reaching out within their first thirty days on the road, you position yourself as an essential back-office partner right when they need support the most. Combining these online strategies with physical networking at local industry association meetings ensures a well-rounded acquisition funnel.
 
 ## How to pitch your dispatch services
 
