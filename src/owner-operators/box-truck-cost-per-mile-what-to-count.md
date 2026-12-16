@@ -128,7 +128,7 @@ story:
 ---
 
 ## The short answer
-A box truck’s cost per mile is the total of fixed expenses (depreciation, insurance, licensing), variable costs (fuel, tires, maintenance) divided by the miles you actually drive, both loaded and deadhead. Include driver pay, permits and any dispatch or factoring fees for an accurate per‑mile figure.
+A [box truck’s cost per mile](/getting-started/box-truck-dispatcher/) is the total of fixed expenses (depreciation, insurance, licensing), variable costs (fuel, tires, maintenance) divided by the miles you actually drive, both loaded and deadhead. Include driver pay, permits and any dispatch or factoring fees for an accurate per‑mile figure.
 
 **Who this is for:** Owner‑operators, small fleet managers and dispatchers who need a reliable per‑mile cost to set rates and evaluate profitability.
 

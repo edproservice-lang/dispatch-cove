@@ -11,6 +11,15 @@
       "role": "hero"
     },
     {
+      "slug": "dot-inspection-checklist-for-owner-operators",
+      "file": "src/assets/images/guide-dot-inspection-checklist-for-owner-operators-1600.webp",
+      "sha256": "897a3bdc57aa9fb57614e0147eb0063191376eeb605d103d807de09826025f3a",
+      "dhash": "d699c9c4d2de266c",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "hours-of-service-for-dispatchers",
       "file": "src/assets/images/guide-hours-of-service-for-dispatchers-1600.webp",
       "sha256": "6f3ca330a43eb2414e887f5d3c85dc7fa92a333c2ef07e875ad001e8a90ca7d1",
@@ -98,6 +107,15 @@
       "dhash": "f4f6d6a3ebe963c2",
       "sourceUrl": "https://pixabay.com/photos/truck-snow-winter-nature-landscape-4666300/",
       "sourceId": "4666300",
+      "role": "hero"
+    },
+    {
+      "slug": "carrier-setup-with-brokers",
+      "file": "src/assets/images/guide-carrier-setup-with-brokers-1600.webp",
+      "sha256": "54ecbefd6f9a5de1254511d62c1a130de460802ad97b0f441b21227045780717",
+      "dhash": "b1e12b4307469333",
+      "sourceUrl": "https://pixabay.com/photos/income-tax-calculator-accounting-4097292/",
+      "sourceId": "4097292",
       "role": "hero"
     },
     {
@@ -425,12 +443,12 @@
       "role": "hero"
     },
     {
-      "slug": "carrier-setup-with-brokers",
-      "file": "src/assets/images/guide-carrier-setup-with-brokers-1600.webp",
-      "sha256": "54ecbefd6f9a5de1254511d62c1a130de460802ad97b0f441b21227045780717",
-      "dhash": "b1e12b4307469333",
-      "sourceUrl": "https://pixabay.com/photos/income-tax-calculator-accounting-4097292/",
-      "sourceId": "4097292",
+      "slug": "box-truck-dispatcher",
+      "file": "src/assets/images/guide-box-truck-dispatcher-1600.webp",
+      "sha256": "a555dc062726b7b63fe67ab929359b6d7e91bf29f6dd39f5e330f8091e07639c",
+      "dhash": "f0f0c4b2f4bcdcc5",
+      "sourceUrl": "https://pixabay.com/photos/construction-site-crane-pier-1156575/",
+      "sourceId": "1156575",
       "role": "hero"
     }
   ]
