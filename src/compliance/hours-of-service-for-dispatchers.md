@@ -3,13 +3,13 @@ layout: layouts/article.njk
 tags: guide
 title: "Hours of Service for Dispatchers"
 metaTitle: "Hours of Service for Dispatchers"
-description: "A dispatcher has to book loads a driver can legally run. Here are the federal hours-of-service limits and a check to run before you accept a rate confirmation."
+description: "Hours of service for dispatchers in 2026: the 11-hour, 14-hour, break, and weekly limits from FMCSA, and the clock check to run before booking."
 dek: "The posted rate does not matter if the driver cannot legally get there. Hours of service are a booking constraint, not a rule the dispatcher can work around after the fact."
 silo: compliance
 siloName: Compliance
 authorId: emma-collins
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-17
 readTime: 8 min read
 hero: /assets/images/guide-hours-of-service-for-dispatchers
 heroHeight: 900
@@ -104,6 +104,17 @@ faq:
 A truck dispatcher in the United States books freight for a carrier. The driver’s hours of service decide whether that freight can actually be run. Before you accept a rate confirmation, you need a realistic clock: remaining driving time, the 14-hour window, the 30-minute break, the weekly cycle, and enough time left to reach a legal place to stop. A load that only works if everything goes perfectly is not a well-booked load.
 
 This is general information about how those limits affect dispatching. It is not legal advice, and it is not a substitute for the current Federal Motor Carrier Safety Administration rules.
+
+**The federal limits at a glance (property-carrying drivers):**
+
+| Limit | Rule | Dispatch check |
+| --- | --- | --- |
+| Driving limit | 11 hours after 10 consecutive hours off duty | Remaining drive time before pickup |
+| Duty window | No driving beyond the 14th hour after coming on duty | Dock and waiting time count against it |
+| Break | 30-minute interruption after 8 cumulative driving hours | When the next break is due |
+| Weekly cycle | 60 hours in 7 days or 70 hours in 8 days | Cycle hours left, not just today |
+
+Source: [FMCSA summary of hours-of-service regulations](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations). Keep the quarter in view too with the [IFTA due dates](/compliance/ifta-due-dates/), and price the legal miles with the [true rate per mile calculator](/tools/true-rate-per-mile/).
 
 ## The limits that decide a load
 

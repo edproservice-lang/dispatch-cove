@@ -9,7 +9,7 @@ silo: compliance
 siloName: Compliance
 authorId: emma-collins
 date: 2026-11-26
-updated: 2026-12-09
+updated: 2026-12-17
 readTime: 9 min read
 hero: /assets/images/guide-ifta-due-dates
 heroHeight: 900
@@ -110,6 +110,17 @@ faq:
 IFTA quarterly returns, and the tax due with them, are due on the last day of the month after the quarter ends: April 30, July 31, October 31, and January 31 of the following year. If that date falls on a Saturday, Sunday, or legal holiday, the due date moves to the next business day. Those standard dates come from [IFTA, Inc.’s carrier information page](https://www.iftach.org/Carriers/). Confirm the date that applies to you, including holidays, with your base jurisdiction.
 
 This page is general information, not tax or legal advice. It does not calculate what you owe, and it does not walk through how to file a return.
+
+**Next IFTA due dates at a glance:**
+
+| Quarter | Due date after the weekend rule |
+| --- | --- |
+| 3Q 2026 (July–September 2026) | Monday, November 2, 2026 |
+| 4Q 2026 (October–December 2026) | Monday, February 1, 2027 |
+| 1Q 2027 (January–March 2027) | Friday, April 30, 2027 |
+| 2Q 2027 (April–June 2027) | Monday, August 2, 2027 |
+
+Dates follow the official rule from [IFTA, Inc.](https://www.iftach.org/Carriers/): last day of the month after the quarter, moving to the next business day on a weekend or legal holiday. Confirm holidays with your base jurisdiction. Pair the calendar with the [hours-of-service limits](/compliance/hours-of-service-for-dispatchers/) and the [cost per mile calculator](/tools/cost-per-mile/) when you plan a quarter.
 
 ## The official due-date rule
 

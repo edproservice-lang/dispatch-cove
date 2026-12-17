@@ -3,13 +3,13 @@ layout: layouts/article.njk
 tags: guide
 title: "How to find owner operators to dispatch: Your first clients"
 metaTitle: "How to Find Owner Operators & Carriers as a Dispatcher"
-description: "How to find owner operators to dispatch and carriers as a dispatcher: where carrier clients look, how to pitch your services, and how to sign your first clients."
+description: "How to find owner-operators to dispatch in 2026: where carrier clients look, how to pitch your dispatch service, and how to sign your first trucks."
 dek: Landing your first carrier clients takes more than a cold call. Here is how independent dispatchers find, vet, and sign owner-operators.
 silo: getting-started
 siloName: Getting Started
 authorId: emma-collins
 date: 2026-11-29
-updated: 2026-12-09
+updated: 2026-12-17
 readTime: 6 min read
 hero: /assets/images/guide-how-to-find-owner-operators-to-dispatch
 heroHeight: 900
@@ -112,6 +112,17 @@ autowriter:
 To find owner-operators to dispatch, start by building a clear service offer and searching local freight yards, state truck registry databases, load board shipper listings, and targeted social media groups. Reach out directly with transparent terms, focusing on how you save them time and protect their margins.
 
 **Who this is for:** Independent dispatchers, new startup dispatch services, and logistics professionals launching a commercial truck dispatch business in the United States.
+
+**Where the first clients usually come from:**
+
+| Channel | First move | Bring with you |
+| --- | --- | --- |
+| Local yards and truck stops | Introduce yourself in person | One-page service offer with your fee and terms |
+| Dispatcher and owner-operator groups | Answer questions, then offer help | Proof you know lanes, rates, and paperwork |
+| Carrier referrals | Ask every happy client for one name | A simple referral ask they can forward |
+| Load board and registry research | Build a call list of small carriers | Notes on equipment, lanes, and authority status |
+
+Before the first pitch, know your numbers from [how much truck dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/) and check what you can legally do on a [load board without an MC number](/load-boards/load-board-without-mc-number/).
 
 ## Where to look for carrier clients
 

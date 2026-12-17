@@ -3,13 +3,13 @@ layout: layouts/article.njk
 tags: guide
 title: How to choose a load board for box trucks and other equipment
 metaTitle: How to Choose a Load Board by Equipment Type
-description: Learn how to choose a load board for box trucks, cargo vans, hotshots, and power only. Compare filters, equipment matching, and dispatch workflows.
+description: "How to choose a load board by equipment in 2026: box truck, cargo van, hotshot, and power-only filters that match freight to your truck."
 dek: Matching your equipment to the right freight platform keeps your truck moving and eliminates wasted miles. Here is how to select a load board built for your exact trailer type.
 silo: load-boards
 siloName: Load Boards
 authorId: nate-brooks
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-17
 readTime: 6 min read
 hero: /assets/images/guide-how-to-choose-a-load-board-by-equipment
 heroHeight: 900
@@ -108,6 +108,18 @@ autowriter:
 Choosing a load board for box trucks requires filtering by liftgate requirements, dock-high access, and interior dimensions rather than standard dry van length. While general freight networks list thousands of 53-foot trailers, box truck operators need platforms that specialize in 24-foot and 26-foot straight trucks with specific weight capacities and residential delivery options.
 
 **Who this is for:** Owner-operators and independent dispatchers running box trucks, cargo vans, hotshots, or power-only units who need reliable freight matching without wasting hours on empty miles.
+
+**The filter that matters most, by equipment:**
+
+| Equipment | Filter to set first | Then check |
+| --- | --- | --- |
+| Box truck | Liftgate and dock-high requirements | Interior dimensions and pallet count |
+| Cargo van | Van type and load dimensions | Expedited freight volume in your lanes |
+| Hotshot | Trailer length and weight capacity | Partial loads that pair on one deck |
+| Power only | Trailer type and drop/hook terms | Trailer pool locations near your lanes |
+| Dry van, reefer, flatbed | Trailer type and commodity | Lane density and broker quality |
+
+New authority as well as specific equipment? Combine this with the [best load board for a new authority](/load-boards/best-load-board-for-new-authority/) checklist, and sanity-check rates in the [cost per mile calculator](/tools/cost-per-mile/).
 
 ## Understanding equipment-specific freight matching
 

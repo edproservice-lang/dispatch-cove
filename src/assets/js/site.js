@@ -36,7 +36,34 @@
     /* The current page can still append what it already has. */
   }
 
-  document.querySelectorAll("a.affiliate-link[href]").forEach(function (link) {
+  // Affiliate click measurement (2026-12-17): every affiliate outbound click
+  // fires affiliate_outbound_click with the affiliate, the source page, and
+  // the CTA position, so Search Console impressions can be crossed with the
+  // clicks that actually leave for Grow Trucking, OneWayBIT, and CFX. The
+  // event goes through gtag, so the cookie-consent default in base.njk
+  // (analytics denied until the reader accepts) keeps applying.
+  function affiliateName(link) {
+    var named = link.getAttribute("data-affiliate") || link.getAttribute("data-product") || "";
+    if (named) return named;
+    var href = (link.getAttribute("href") || "").toLowerCase();
+    if (href.indexOf("growtrucking.com") !== -1) return "Grow Trucking";
+    if (href.indexOf("onewaybit.com") !== -1) return "OneWayBIT";
+    if (href.indexOf("cfxfactor.com") !== -1) return "CFX Factoring";
+    try { return new URL(link.href).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
+  }
+  function ctaPosition(link) {
+    var declared = link.getAttribute("data-cta-position") || "";
+    if (declared) return declared;
+    var box = link.closest ? link.closest("aside, .tool-card, .product") : null;
+    var cls = box ? (box.className || "") : "";
+    var variant = cls.match(/(grow|oneway|cfx)-banner--(intro|mid|end|slim|wide)/);
+    if (variant) return "banner-" + variant[2];
+    if (/tool-card--sponsored/.test(cls) || /tool-card--sponsored/.test(link.className || "")) return "tools-card";
+    if (box) return "product-box";
+    return "in-text";
+  }
+  var affiliateLinks = document.querySelectorAll("a.affiliate-link[href], a[rel~='sponsored'][href]");
+  affiliateLinks.forEach(function (link, index) {
     var href = link.getAttribute("href") || "";
     if (!/^https?:\/\//i.test(href)) return;
     var extra = [];
@@ -50,9 +77,17 @@
     }
     link.addEventListener("click", function () {
       if (typeof window.gtag === "function") {
+        var affiliate = affiliateName(link);
         window.gtag("event", "affiliate_outbound_click", {
           link_url: link.href,
-          product_name: link.getAttribute("data-product") || "",
+          link_text: (link.textContent || "").trim().replace(/\s+/g, " ").slice(0, 100),
+          product_name: affiliate,
+          affiliate_name: affiliate,
+          page_path: window.location.pathname,
+          page_location: window.location.href,
+          page_title: document.title,
+          cta_position: ctaPosition(link),
+          cta_index: index + 1,
           transport_type: "beacon"
         });
       }

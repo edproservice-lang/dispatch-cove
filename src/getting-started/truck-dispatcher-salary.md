@@ -3,12 +3,12 @@ layout: layouts/article.njk
 tags: guide
 title: "Truck Dispatcher Salary: What Independents Earn and Pay Models"
 metaTitle: "Truck Dispatcher Salary: How Dispatchers Make Money Per Load"
-description: "Truck dispatcher salary explained: how dispatchers make money, how much they make per load, and how percentage splits and flat fees per truck work."
+description: "Truck dispatcher salary in 2026: BLS wage data for employed dispatchers, plus how independent dispatchers get paid per load and per truck."
 dek: Independent truck dispatchers earn money through percentage splits or flat fees per truck. Here is how their compensation works and what you can expect to make.
 silo: getting-started
 siloName: Getting Started
 date: 2026-12-04
-updated: 2026-12-09
+updated: 2026-12-17
 readTime: 6 min read
 authorId: emma-collins
 hero: /assets/images/guide-truck-dispatcher-salary
@@ -130,6 +130,16 @@ story:
 A truck dispatcher salary typically ranges from $40,000 to $70,000 per year for W2 employees, while independent dispatchers earn between 5% and 10% of gross freight revenue per truck or charge $150 to $300 per truck weekly. Earnings scale directly with the number of trucks managed and negotiated linehaul rates across various lanes.
 
 **Who this is for:** Independent dispatchers, new business owners, and small fleet operators figuring out realistic freight revenue splits.
+
+**What official wage data says (employed dispatchers):**
+
+| BLS OEWS, May 2024 | Annual wage |
+| --- | --- |
+| 10th percentile | $34,600 |
+| Median | $48,880 |
+| 90th percentile | $76,130 |
+
+These are U.S. Bureau of Labor Statistics figures for employed "dispatchers, except police, fire, and ambulance" (via [CareerOneStop](https://cloudfront.careeronestop.org/Toolkit/Wages/find-salary.aspx?keyword=Dispatchers,%20Except%20Police,%20Fire,%20and%20Ambulance&soccode=435032&location=Montana&dataview=table&hourly=False&national=True), U.S. Department of Labor). They exclude the self-employed, so independent dispatchers are not in this table: independent pay comes from the percentage or flat fee agreed with each carrier, which is why [how much dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/) and the [dispatch fee calculator](/tools/dispatch-fee/) matter more for pricing your own service.
 
 ## Understanding the Independent Dispatch Model
 
