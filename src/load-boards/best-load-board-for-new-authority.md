@@ -3,12 +3,12 @@ layout: layouts/article.njk
 tags: guide
 title: "Best load board for new authority: what to look for"
 metaTitle: Best load board for new authority guide
-description: Discover how new authorities can pick the perfect load board—key criteria, checklist, and tips to boost loads while staying compliant and saving time.
+description: "Best load board for a new authority in 2026: broker vetting, equipment filters, lane volume, and the checklist to pick a board that books your first loads."
 dek: A concise guide for new authorities on selecting the best load board. Covers key criteria, a decision checklist, pros, and ideal user profiles.
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-17
 readTime: 8 min read
 authorId: nate-brooks
 hero: /assets/images/guide-best-load-board-for-new-authority
@@ -139,6 +139,18 @@ story:
 A new authority should pick a load board that offers reliable [broker vetting](/owner-operators/questions-to-ask-before-hiring-a-truck-dispatcher/), equipment filters, real‑time load updates, and easy integration with dispatch tools. Look for a platform with a solid reputation, transparent pricing, and features that match your fleet size and equipment type.
 
 **Who this is for:** New MC authority owners, small fleets, and owner‑operators who need a dependable source of loads without overwhelming complexity.
+
+**New-authority load board checklist:**
+
+| Criterion | What to check | Why it helps |
+| --- | --- | --- |
+| Broker vetting | Credit and days-to-pay data on each broker | Protects your first settlements |
+| Equipment filters | Your exact trailer or truck type | Fewer wasted calls on freight you cannot haul |
+| Lane volume | Loads in the lanes you actually run | A big national count means little off your lanes |
+| New-authority access | Whether brokers book carriers with fresh MC numbers | Avoids paying for freight you cannot take yet |
+| Rate tools | Lane rate history before you call | Stronger negotiation from the first load |
+
+Still waiting on authority? See what a [load board without an MC number](/load-boards/load-board-without-mc-number/) lets you do today, and check any rate against the [true rate per mile calculator](/tools/true-rate-per-mile/).
 
 ## Best load board for new authority: key criteria
 When you search for the best load board for new authority, focus on these core factors. They determine whether the board will actually help you book profitable loads and keep you compliant.

@@ -3,12 +3,12 @@ layout: layouts/article.njk
 tags: guide
 title: How Much Do Truck Dispatchers Make Per Load?
 metaTitle: Truck Dispatcher Earnings Per Load Explained
-description: Learn how much truck dispatchers make per load, the factors that affect earnings, fee structures, and tips to maximize income for small fleets.
+description: "How much do truck dispatchers make per load in 2026? Percentage vs flat-fee math, worked examples, and how to set a fee that pays for your time."
 dek: A practical guide showing realistic per‑load earnings for dispatchers, with calculations, fee‑setting advice, and actionable tips for owners‑operators and small fleets.
 silo: getting-started
 siloName: Getting Started
 date: 2026-12-05
-updated: 2026-12-10
+updated: 2026-12-17
 readTime: 7 min read
 authorId: emma-collins
 hero: /assets/images/guide-how-much-do-truck-dispatchers-make-per-load
@@ -134,6 +134,16 @@ story:
 Truck dispatchers typically earn between $75 and $150 per load, depending on the load size, distance, freight type, and the fee structure they use. Independent dispatchers often charge a flat fee or a percentage of the line‑haul, which translates to that range on most standard loads.
 
 **Who this is for:** Owner‑operators, small fleet managers, and new dispatchers who want to understand realistic per‑load earnings.
+
+**How per-load pay is calculated:**
+
+| Fee model | Per-load pay formula | Illustrative example |
+| --- | --- | --- |
+| Percentage of linehaul | Load rate × your percentage | 5% of a $2,000 load = $100 for that load |
+| Flat fee per load | The agreed flat amount | The same amount on a short or long load |
+| Flat fee per truck, weekly | Weekly fee ÷ loads booked that week | More loads in the week lowers the per-load figure |
+
+The example is arithmetic, not a market rate: your percentage or flat fee is what you agree with each carrier. Run your own numbers in the [dispatch fee calculator](/tools/dispatch-fee/), and see how this fits the bigger picture in [truck dispatcher salary](/getting-started/truck-dispatcher-salary/) and [how to find owner-operators to dispatch](/getting-started/how-to-find-owner-operators-to-dispatch/).
 
 ## How much do truck dispatchers make per load?
 The amount a dispatcher makes on a single load is not a fixed salary; it is a fee applied to the carrier’s revenue. Most dispatchers work on a [commission model](/owner-operators/dispatcher-fee-break-even-one-truck/), taking anywhere from 5 % to 10 % of the line‑haul pay. Flat‑fee arrangements range from $50 to $125 per load, while hybrid models combine a lower percentage with a modest flat charge. For example, a $1,200 line‑haul at a 7 % commission yields $84 for the dispatcher; a $100 flat fee on the same load yields $100. The exact figure depends on the contract, the market, and the dispatcher’s overhead. For a broader view of dispatcher compensation, see our [Truck dispatcher salary: what independent dispatchers can earn and how they are paid](/getting-started/truck-dispatcher-salary/).

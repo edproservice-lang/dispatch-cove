@@ -38,7 +38,7 @@ function hasLiveHref(product) {
 }
 
 function affiliateImageLink(product, imgHtml) {
-  return `<a class="product-photo-link affiliate-link" data-product="${esc(product.name)}" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">${imgHtml}</a>`;
+  return `<a class="product-photo-link affiliate-link" data-product="${esc(product.name)}" data-affiliate="${esc(product.name)}" data-cta-position="product-photo" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">${imgHtml}</a>`;
 }
 
 const productByImage = new Map(
@@ -107,7 +107,7 @@ function growBanner(variant) {
   if (!product || !hasLiveHref(product)) return "";
   const href = esc(product.href);
   const link = (cls, label) =>
-    `<a class="${cls} affiliate-link" data-product="Grow Trucking" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+    `<a class="${cls} affiliate-link" data-product="Grow Trucking" data-affiliate="Grow Trucking" data-cta-position="banner-${variant}" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
   const brand = `<span class="grow-brand"><span class="grow-brand-mark" aria-hidden="true">G</span> Grow Trucking</span>`;
   if (variant === "mid") {
     return `<aside class="product grow-banner grow-banner--mid" aria-label="Grow Trucking dispatch service offer">
@@ -163,7 +163,7 @@ function onewayBanner(variant) {
   if (!product || !hasLiveHref(product)) return "";
   const href = esc(product.href);
   const link = (cls, label) =>
-    `<a class="${cls} affiliate-link" data-product="OneWayBIT" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+    `<a class="${cls} affiliate-link" data-product="OneWayBIT" data-affiliate="OneWayBIT" data-cta-position="banner-${variant}" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
   const brand = `<span class="oneway-brand"><span class="oneway-brand-mark" aria-hidden="true">✓</span> OneWayBIT</span>`;
   if (variant === "mid") {
     return `<aside class="product oneway-banner oneway-banner--mid" aria-label="OneWayBIT inspection and compliance software offer">
@@ -219,7 +219,7 @@ function cfxBanner(variant) {
   if (!product || !hasLiveHref(product)) return "";
   const href = esc(product.href);
   const link = (cls, label) =>
-    `<a class="${cls} affiliate-link" data-product="CFX Factoring" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
+    `<a class="${cls} affiliate-link" data-product="CFX Factoring" data-affiliate="CFX Factoring" data-cta-position="banner-${variant}" href="${href}" rel="sponsored nofollow noopener" target="_blank">${label}</a>`;
   const brand = `<span class="cfx-brand"><span class="cfx-brand-mark" aria-hidden="true">$</span> CFX Factoring</span>`;
   if (variant === "mid") {
     return `<aside class="product cfx-banner cfx-banner--mid" aria-label="CFX Factoring freight factoring offer">
@@ -596,7 +596,7 @@ export default function (eleventyConfig) {
       ? (live ? affiliateImageLink(product, photo) : photo)
       : "";
     const cta = live
-      ? `<a class="btn affiliate-link" data-product="${esc(product.name)}" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">${esc(product.cta)}</a>`
+      ? `<a class="btn affiliate-link" data-product="${esc(product.name)}" data-affiliate="${esc(product.name)}" data-cta-position="product-box" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">${esc(product.cta)}</a>`
       : `<p class="product-todo">TODO: affiliate URL pending for ${esc(product.name)}. This box has no live offer link yet.</p>`;
     return `<aside class="product" aria-label="${esc(product.name)} offer">
       <p class="product-kicker">${live ? "Seller offer · Affiliate link" : "Seller offer · Affiliate link pending"}</p>

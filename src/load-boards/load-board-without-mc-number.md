@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "Load Board Without MC Number: What Dispatchers Can Do"
 metaTitle: "Load Board Without an MC Number? What's Allowed in 2026"
-description: "No MC number yet? See what dispatchers and new carriers can do on load boards, what brokers require before you book, and the compliant setup to use."
+description: "Load board without an MC number in 2026: what dispatchers can search, what brokers require before booking, and the compliant setup for new carriers."
 dek: Learn how independent dispatchers and new authority carriers search freight, handle broker requirements, and set up load board access without an MC number.
 silo: load-boards
 siloName: Load Boards
@@ -130,6 +130,16 @@ story:
 You can browse a load board without an MC number as an independent dispatcher using market-research accounts or under a client's carrier profile, but you cannot directly book freight or sign rate confirmations. Freight brokers require an active motor carrier (MC) or USDOT number with valid insurance before releasing loads or transferring rate agreements.
 
 **Who this is for:** Independent dispatchers, freight agents, and prospective owner-operators evaluating platform access before their operating authority becomes active.
+
+**Load board without an MC number, at a glance (2026):**
+
+| Your role | Search loads | Book freight | What you need |
+| --- | --- | --- | --- |
+| Independent dispatcher | Yes, research or client account | For your carrier client | Client with active MC/USDOT and insurance |
+| New carrier, authority pending | Research access only | After authority is active | Active MC/USDOT, insurance filings, broker setup |
+| Active carrier | Yes | Yes | Your own authority and broker packets |
+
+New to the authority side? Start with the [best load board for a new authority](/load-boards/best-load-board-for-new-authority/), then run the numbers in the [dispatch fee calculator](/tools/dispatch-fee/) before you pay for a subscription.
 
 ## Can You Access a Load Board Without an MC Number?
 
