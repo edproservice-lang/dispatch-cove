@@ -117,11 +117,40 @@ story:
       imageHeight: 960
       alt: An owner operator preparing to enter a parked semi truck cab.
       tone: ink
+video:
+  id: RFt4c7fnYRs
+  title: "Dispatch Service Contract Red Flags: How to Spot Bad Agreements"
+  uploadDate: 2026-12-17
+  duration: 53
 ---
 
 ## The short answer
 
 Dispatch service contract red flags include forced dispatch language, long binding terms with steep cancellation fees, broad power-of-attorney clauses, hidden administrative billing, and restrictions on choosing freight or factoring partners. A balanced agreement clearly preserves your right to accept or decline loads while establishing standard percentage or flat fee payment terms without locking you into mandatory load volume.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=RFt4c7fnYRs" rel="nofollow noopener" data-yt="RFt4c7fnYRs" aria-label="Play video: Dispatch Service Contract Red Flags: How to Spot Bad Agreements in 53 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-dispatch-service-contract-red-flags-800.webp" alt="An owner-operator reviewing paperwork at a desk inside a semi-truck cab." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Dispatch Service Contract Red Flags: How to Spot Bad Agreements in 53 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Dispatch Service Contract Red Flags: How to Spot Bad Agreements";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent owner-operators and small fleet managers evaluating an agency agreement before hiring an independent truck dispatcher.
 

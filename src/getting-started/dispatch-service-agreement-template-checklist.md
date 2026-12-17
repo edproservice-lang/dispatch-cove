@@ -121,10 +121,39 @@ story:
       imageHeight: 960
       alt: A semi truck driving down an open highway at sunset.
       tone: ink
+video:
+  id: ZeZaUdwTs2A
+  title: "Dispatch Service Agreement Template Checklist: What to Include"
+  uploadDate: 2026-12-17
+  duration: 56
 ---
 
 ## The short answer
 A dispatch service agreement template establishes the legal relationship between an independent truck dispatcher and a motor carrier. It defines the dispatcher's authority to negotiate freight, specifies service fees, outlines load acceptance procedures, and confirms that the carrier retains final authority over load selection and vehicle operations while remaining fully responsible for safety compliance.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ZeZaUdwTs2A" rel="nofollow noopener" data-yt="ZeZaUdwTs2A" aria-label="Play video: Dispatch Service Agreement Template Checklist: What to Include in 56 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-dispatch-service-agreement-template-checklist-800.webp" alt="A truck dispatcher organizing a dispatch service agreement template and carrier paperwork at a clean office desk." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Dispatch Service Agreement Template Checklist: What to Include in 56 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Dispatch Service Agreement Template Checklist: What to Include";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent truck dispatchers, small fleet owners, and owner-operators setting up formal service contracts.
 
