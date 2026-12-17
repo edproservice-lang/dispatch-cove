@@ -123,6 +123,11 @@ story:
       imageHeight: 960
       alt: A dispatcher reviewing freight logistics data at an office desk.
       tone: ink
+video:
+  id: dXpKjIzfzzY
+  title: "Hotshot vs Box Truck: Equipment Guide for Owner-Operators"
+  uploadDate: 2026-12-17
+  duration: 51
 ---
 
 ## The short answer
@@ -130,6 +135,30 @@ story:
 When comparing hotshot vs box truck setups, hotshot rigs rely on a heavy-duty pickup truck pulling an open flatbed trailer to haul machinery, vehicles, and oversized freight, whereas box trucks use an enclosed cargo body for dry freight and dock deliveries. Choosing between them comes down to freight type, weather exposure, dock height matching, and trailer setup.
 
 **Who this is for:** Independent drivers and fleet owners deciding between open-deck hotshot towing and enclosed box truck hauling for a new authority.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=dXpKjIzfzzY" rel="nofollow noopener" data-yt="dXpKjIzfzzY" aria-label="Play video: Hotshot vs Box Truck: Equipment Guide for Owner-Operators in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-hotshot-vs-box-truck-800.webp" alt="A pickup truck towing a loaded gooseneck trailer on a U.S. interstate highway." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Hotshot vs Box Truck: Equipment Guide for Owner-Operators in 51 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Hotshot vs Box Truck: Equipment Guide for Owner-Operators";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 ## Hotshot vs box truck: Key operational differences
 
