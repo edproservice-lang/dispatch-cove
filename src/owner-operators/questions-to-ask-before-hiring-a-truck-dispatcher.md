@@ -117,11 +117,40 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: OZkn8Brs0sY
+  title: "Questions to Ask to Find the Best Dispatch Service for Owner Operators"
+  uploadDate: 2026-12-17
+  duration: 52
 ---
 
 ## The short answer
 
 Finding the best dispatch service for owner operators starts with asking targeted questions about load booking authority, fee structures, communication channels, and broker credit checks. Before signing an agreement, verify whether the dispatcher operates independently or as a licensed freight broker, how they handle rate negotiation, and what specific paperwork and invoicing support they provide for your trucking business.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=OZkn8Brs0sY" rel="nofollow noopener" data-yt="OZkn8Brs0sY" aria-label="Play video: Questions to Ask to Find the Best Dispatch Service for Owner Operators in 52 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-questions-to-ask-before-hiring-a-truck-dispatcher-800.webp" alt="Commercial semi truck driving on an open U.S. highway during daytime." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Questions to Ask to Find the Best Dispatch Service for Owner Operators in 52 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Questions to Ask to Find the Best Dispatch Service for Owner Operators";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent owner-operators evaluating third-party dispatchers to outsource freight booking, rate negotiation, and back-office load administration.
 

@@ -123,10 +123,39 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: HmPHbvzb5to
+  title: "Lumper Fees in Trucking: Who Pays and How to Get Reimbursed"
+  uploadDate: 2026-12-17
+  duration: 47
 ---
 
 ## The short answer
 Lumper fees are charges that a loading dock or freight broker may require a driver to pay for a third‑party worker who assists with loading or unloading; usually the shipper pays, but many contracts shift the cost to the carrier, and drivers can request reimbursement by documenting the fee and billing the broker per the rate confirmation.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=HmPHbvzb5to" rel="nofollow noopener" data-yt="HmPHbvzb5to" aria-label="Play video: Lumper Fees in Trucking: Who Pays and How to Get Reimbursed in 47 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-lumper-fees-who-pays-how-to-get-reimbursed-800.webp" alt="Truck driver at a dock with a lumper assisting the load" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Lumper Fees in Trucking: Who Pays and How to Get Reimbursed in 47 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Lumper Fees in Trucking: Who Pays and How to Get Reimbursed";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Owner‑operators, small fleet managers, and dispatchers who handle load contracts and need to understand who should cover lumper charges.
 
