@@ -613,6 +613,7 @@ function checkArticle(a, ctx) {
   if (ENABLE_STORIES) {
     const storyTitle = cleanStoryTitle(a.storyMetaTitle);
     if (storyTitle.length < 12 || storyTitle.length > 48) errs.push(`storyMetaTitle must be 12-48 chars (got ${storyTitle.length}): give the Web Story its own short, catchy English title, different from the article title, e.g. "Rate Confirmation Red Flags in Slides"`);
+    if (storyTitle && storyTitle.length > String(a.title || "").trim().length - 5) errs.push(`storyMetaTitle must be clearly shorter than the article title (${String(a.title).trim().length} chars): use at most ${String(a.title).trim().length - 5} chars`);
     if (storyTitle && (normalizedTitle(storyTitle) === normalizedTitle(a.title) || normalizedTitle(storyTitle) === normalizedTitle(a.metaTitle))) errs.push("storyMetaTitle must differ from the article title and metaTitle: write a shorter, catchier Web Story title with a different angle");
   }
   if (a.faq.length < 4) errs.push("faq needs 4-6 items");
@@ -1134,9 +1135,12 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
     autowriter: { provider: a._provider || "gemini", model: a._model, queueId: item.id },
   };
   if (ENABLE_STORIES) {
+    // Cover headline must be clearly shorter than the article title (João, 17/12/2026).
+    if (storyPages?.[0] && String(storyPages[0].title || "").trim().length > String(a.title || "").trim().length - 5) storyPages[0].title = storyAngleFields(a, storyPages).metaTitle;
     fm.story = {
       slug: a.slug,
       ...storyAngleFields(a, storyPages),
+
       ...(item.product ? { product: item.product } : {}),
       pages: storyPages,
     };

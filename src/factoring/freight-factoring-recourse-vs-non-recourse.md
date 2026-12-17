@@ -20,7 +20,7 @@ ogAlt: "A calculator and financial paperwork on a wooden desk."
 permalink: /factoring/freight-factoring-recourse-vs-non-recourse/
 story:
   slug: freight-factoring-recourse-vs-non-recourse
-  metaTitle: "Who Holds the Credit Risk? Factoring Slides"
+  metaTitle: "Recourse or Non-Recourse?"
   metaDescription: "A quick visual explainer of how recourse and non-recourse factoring split the credit risk when a broker does not pay. Swipe through, then read the full guide."
   pages:
     - id: cover

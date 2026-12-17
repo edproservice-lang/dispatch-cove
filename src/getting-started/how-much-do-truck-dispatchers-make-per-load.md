@@ -70,9 +70,10 @@ autowriter:
   queueId: dispatcher-per-load
 story:
   slug: how-much-do-truck-dispatchers-make-per-load
+  metaTitle: "Dispatcher Pay Per Load"
   pages:
     - id: cover
-      title: How Much Do Dispatchers Earn Per Load?
+      title: "Dispatcher Pay Per Load"
       text: A quick snapshot of average earnings and fee models for truck dispatchers.
       image: /assets/images/stories/how-much-do-truck-dispatchers-make-per-load/p1.webp
       imageWidth: 720

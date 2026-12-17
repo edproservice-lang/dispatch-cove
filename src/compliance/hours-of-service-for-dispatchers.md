@@ -20,9 +20,10 @@ ogAlt: "Freight trucks parked in a row at a highway lot under a clear sky."
 permalink: /compliance/hours-of-service-for-dispatchers/
 story:
   slug: hours-of-service-for-dispatchers
+  metaTitle: "HOS Rules for Dispatchers"
   pages:
     - id: cover
-      title: "Hours of service, for dispatchers"
+      title: "HOS Rules for Dispatchers"
       text: "A rate is only useful if the driver can legally run the trip."
       image: /assets/images/stories/hours-of-service-for-dispatchers/p1.webp
       imageWidth: 720
