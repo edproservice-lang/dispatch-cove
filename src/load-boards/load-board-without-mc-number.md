@@ -2,13 +2,13 @@
 layout: layouts/article.njk
 tags: guide
 title: "Load Board Without MC Number: What Dispatchers Can Do"
-metaTitle: "Load Board Without MC Number: Dispatcher Options & Rules"
-description: Can you use a load board without an MC number? Learn how dispatchers and new carriers search freight, manage client accounts, and stay compliant.
+metaTitle: "Load Board Without an MC Number? What's Allowed in 2026"
+description: "No MC number yet? See what dispatchers and new carriers can do on load boards, what brokers require before you book, and the compliant setup to use."
 dek: Learn how independent dispatchers and new authority carriers search freight, handle broker requirements, and set up load board access without an MC number.
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-17
 readTime: 6 min read
 authorId: nate-brooks
 hero: /assets/images/guide-load-board-without-mc-number
