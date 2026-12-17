@@ -236,6 +236,15 @@
       "role": "hero"
     },
     {
+      "slug": "trucking-invoice-template",
+      "file": "src/assets/images/guide-trucking-invoice-template-1600.webp",
+      "sha256": "6b329fcd4f38518047fc5b57ef5b7fad0c48edc9302e2a4ca205c4b6646690e1",
+      "dhash": "7fcf8d8e838b89c8",
+      "sourceUrl": "https://pixabay.com/photos/tax-forms-income-business-468440/",
+      "sourceId": "468440",
+      "role": "hero"
+    },
+    {
       "slug": "best-load-board-for-new-authority",
       "file": "src/assets/images/guide-best-load-board-for-new-authority-1600.webp",
       "sha256": "928d43b4a344964fadfb9c62c3ff6efaa6a3fe41477b22b74c88db0cc456924e",
@@ -461,12 +470,12 @@
       "role": "hero"
     },
     {
-      "slug": "trucking-invoice-template",
-      "file": "src/assets/images/guide-trucking-invoice-template-1600.webp",
-      "sha256": "6b329fcd4f38518047fc5b57ef5b7fad0c48edc9302e2a4ca205c4b6646690e1",
-      "dhash": "7fcf8d8e838b89c8",
-      "sourceUrl": "https://pixabay.com/photos/tax-forms-income-business-468440/",
-      "sourceId": "468440",
+      "slug": "rate-confirmation-vs-bill-of-lading",
+      "file": "src/assets/images/guide-rate-confirmation-vs-bill-of-lading-1600.webp",
+      "sha256": "2f3941d888fcc06aea109a115a1cebaff27abc92a75dfccc8669bd8a4a5e3d8c",
+      "dhash": "3333333bceb558d2",
+      "sourceUrl": "https://pixabay.com/photos/mistake-spill-slip-up-accident-876597/",
+      "sourceId": "876597",
       "role": "hero"
     }
   ]
