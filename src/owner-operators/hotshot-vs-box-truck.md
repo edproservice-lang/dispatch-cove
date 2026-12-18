@@ -125,6 +125,7 @@ story:
       tone: ink
 video:
   id: dXpKjIzfzzY
+  presenter: true
   title: "Hotshot vs Box Truck: Equipment Guide for Owner-Operators"
   uploadDate: 2026-12-17
   duration: 51
