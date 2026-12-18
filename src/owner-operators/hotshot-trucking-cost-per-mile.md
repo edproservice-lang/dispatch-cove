@@ -121,11 +121,40 @@ story:
       imageHeight: 960
       alt: An aerial view of a truck stop and highway interchange at sunset.
       tone: ink
+video:
+  id: tPlWjS22T4I
+  title: "Hotshot Trucking Cost Per Mile: What to Count"
+  uploadDate: 2026-12-18
+  duration: 52
 ---
 
 ## The short answer
 
 Hotshot trucking cost per mile is the total operating expense divided by total miles driven over a specific period. To find this number, you must add your fixed monthly costs—such as insurance, truck payments, and commercial permits—to your variable costs like fuel, tires, and maintenance, then divide by your total loaded and deadhead mileage.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=tPlWjS22T4I" rel="nofollow noopener" data-yt="tPlWjS22T4I" aria-label="Play video: Hotshot Trucking Cost Per Mile: What to Count in 52 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-hotshot-trucking-cost-per-mile-800.webp" alt="A modern heavy-duty pickup truck with a flatbed trailer parked at a highway rest stop." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Hotshot Trucking Cost Per Mile: What to Count in 52 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Hotshot Trucking Cost Per Mile: What to Count";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Owner-operators and small fleet dispatchers running class 3 through 5 trucks with flatbed or step-deck trailers.
 

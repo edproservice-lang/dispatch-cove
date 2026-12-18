@@ -123,11 +123,40 @@ story:
       imageHeight: 960
       alt: A semi truck driving down an open American highway.
       tone: ink
+video:
+  id: nDtvQtIs_tI
+  title: "Detention pay trucking: how to document and bill it"
+  uploadDate: 2026-12-18
+  duration: 49
 ---
 
 ## The short answer
 
 Detention pay trucking compensation requires recording exact arrival and departure times, notifying brokers before the free time expires, and securing signed facility paperwork. Most standard freight contracts include two hours of free loading or unloading time before hourly detention rates begin to accumulate.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=nDtvQtIs_tI" rel="nofollow noopener" data-yt="nDtvQtIs_tI" aria-label="Play video: Detention pay trucking: how to document and bill it in 49 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-detention-pay-trucking-how-to-document-and-bill-it-800.webp" alt="A semi truck parked at a modern warehouse loading dock waiting for freight." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Detention pay trucking: how to document and bill it in 49 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Detention pay trucking: how to document and bill it";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Owner-operators, small fleet managers, and independent truck dispatchers who want to collect every dollar owed for facility delays.
 

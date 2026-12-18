@@ -125,10 +125,39 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: Z-rEvEGsSks
+  title: "Box truck cost per mile: what to count"
+  uploadDate: 2026-12-18
+  duration: 45
 ---
 
 ## The short answer
 A [box truck’s cost per mile](/getting-started/box-truck-dispatcher/) is the total of fixed expenses (depreciation, insurance, licensing), variable costs (fuel, tires, maintenance) divided by the miles you actually drive, both loaded and deadhead. Include driver pay, permits and any dispatch or factoring fees for an accurate per‑mile figure.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=Z-rEvEGsSks" rel="nofollow noopener" data-yt="Z-rEvEGsSks" aria-label="Play video: Box truck cost per mile: what to count in 45 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-box-truck-cost-per-mile-what-to-count-800.webp" alt="Box truck cruising on an interstate highway" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Box truck cost per mile: what to count in 45 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Box truck cost per mile: what to count";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Owner‑operators, small fleet managers and dispatchers who need a reliable per‑mile cost to set rates and evaluate profitability.
 
