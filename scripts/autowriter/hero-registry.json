@@ -11,6 +11,15 @@
       "role": "hero"
     },
     {
+      "slug": "bit-inspection-requirements-california",
+      "file": "src/assets/images/guide-bit-inspection-requirements-california-1600.webp",
+      "sha256": "e92268cef80e78070de0e402d454c3105c0ccdb193b3c8189c4365b668cdeef7",
+      "dhash": "00ed8d83925b99c0",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "dot-inspection-checklist-for-owner-operators",
       "file": "src/assets/images/guide-dot-inspection-checklist-for-owner-operators-1600.webp",
       "sha256": "897a3bdc57aa9fb57614e0147eb0063191376eeb605d103d807de09826025f3a",
@@ -33,6 +42,15 @@
       "file": "src/assets/images/guide-ifta-due-dates-1600.webp",
       "sha256": "079ef8a2252c8645fd332ac81823768dfcd47bbf58b58f604a29dbb46588569f",
       "dhash": "f3e28ebff8a6d3f8",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "pre-trip-inspection-checklist-for-truck-drivers",
+      "file": "src/assets/images/guide-pre-trip-inspection-checklist-for-truck-drivers-1600.webp",
+      "sha256": "e445835628d95ced714764ecb1c770a29ccaeeaa778e29437d6c8566fae6fb70",
+      "dhash": "de9c1f7f4c4e4c4e",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -107,6 +125,15 @@
       "dhash": "f4f6d6a3ebe963c2",
       "sourceUrl": "https://pixabay.com/photos/truck-snow-winter-nature-landscape-4666300/",
       "sourceId": "4666300",
+      "role": "hero"
+    },
+    {
+      "slug": "quick-pay-vs-factoring-for-owner-operators",
+      "file": "src/assets/images/guide-quick-pay-vs-factoring-for-owner-operators-1600.webp",
+      "sha256": "b19a0e9c638a714ef587b00955d5530d7941622ba56f356542617cd9f1326b1f",
+      "dhash": "0921212141f1a232",
+      "sourceUrl": "",
+      "sourceId": "",
       "role": "hero"
     },
     {
@@ -416,6 +443,15 @@
       "role": "hero"
     },
     {
+      "slug": "hotshot-vs-box-truck",
+      "file": "src/assets/images/guide-hotshot-vs-box-truck-1600.webp",
+      "sha256": "af627e255ca52752c25f8ff510069ef6aa806f26fbce68a7e2acc107d7d99486",
+      "dhash": "99fff6e79ecdcfe3",
+      "sourceUrl": "https://pixabay.com/photos/caravan-travel-camping-camper-4488439/",
+      "sourceId": "4488439",
+      "role": "hero"
+    },
+    {
       "slug": "lumper-fees-who-pays-how-to-get-reimbursed",
       "file": "src/assets/images/guide-lumper-fees-who-pays-how-to-get-reimbursed-1600.webp",
       "sha256": "85dfdc84609b3c4892678a4b05b41a69d9794df7920d61ba2add80464d000d36",
@@ -479,12 +515,12 @@
       "role": "hero"
     },
     {
-      "slug": "hotshot-vs-box-truck",
-      "file": "src/assets/images/guide-hotshot-vs-box-truck-1600.webp",
-      "sha256": "af627e255ca52752c25f8ff510069ef6aa806f26fbce68a7e2acc107d7d99486",
-      "dhash": "99fff6e79ecdcfe3",
-      "sourceUrl": "https://pixabay.com/photos/caravan-travel-camping-camper-4488439/",
-      "sourceId": "4488439",
+      "slug": "revised-rate-confirmation-what-to-do",
+      "file": "src/assets/images/guide-revised-rate-confirmation-what-to-do-1600.webp",
+      "sha256": "8f7d2d11db10247bd506ec4403852cc6298dd2b591a7babe401148ec1529ced5",
+      "dhash": "64cccd9a32f29498",
+      "sourceUrl": "https://pixabay.com/photos/office-desk-document-review-editing-10410918/",
+      "sourceId": "10410918",
       "role": "hero"
     }
   ]
