@@ -531,6 +531,15 @@
       "sourceUrl": "https://pixabay.com/photos/police-truck-semi-semi-truck-drive-1499374/",
       "sourceId": "1499374",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-get-mc-number-in-texas",
+      "file": "src/assets/images/guide-how-to-get-mc-number-in-texas-1600.webp",
+      "sha256": "9eb0d03b0d349e9fc9590726e80673142a9fde5962afdf336afc3dfbd4431910",
+      "dhash": "e0d0e864f3e60f3f",
+      "sourceUrl": "https://pixabay.com/photos/utah-road-cars-mountains-5641320/",
+      "sourceId": "5641320",
+      "role": "hero"
     }
   ]
 }
