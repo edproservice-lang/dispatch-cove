@@ -522,6 +522,15 @@
       "sourceUrl": "https://pixabay.com/photos/office-desk-document-review-editing-10410918/",
       "sourceId": "10410918",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-get-mc-number",
+      "file": "src/assets/images/guide-how-to-get-mc-number-1600.webp",
+      "sha256": "dbf6fffb502105392ea2b809358912f30e4299d5f91f9271aff04ce9660ffedc",
+      "dhash": "fdfd31387399b3e0",
+      "sourceUrl": "https://pixabay.com/photos/police-truck-semi-semi-truck-drive-1499374/",
+      "sourceId": "1499374",
+      "role": "hero"
     }
   ]
 }
