@@ -137,7 +137,7 @@ To learn how to get an MC number, you must register your legal business entity, 
 
 Before launching a new motor carrier business, independent operators must distinguish between a USDOT number and an MC (Motor Carrier) number. A USDOT number serves as a unique company identifier used by federal and state agencies to monitor safety records, audit compliance, and track inspection data. Most commercial vehicle operators operating interstate or carrying specific weights must hold an active USDOT number regardless of whether they haul freight for compensation.
 
-An MC number, by contrast, confers specific operating authority to engage in for-hire interstate transportation of regulated commodities or passengers. If you intend to haul commercial freight across state lines for direct pay, federal regulations require operating authority. Private fleets hauling their own manufactured products across state borders generally only require a USDOT number, whereas freight brokers, freight forwarders, and for-hire interstate trucking companies require an active MC number.
+An MC number, by contrast, confers specific operating authority to engage in for-hire interstate transportation of regulated commodities or passengers. If you intend to haul commercial freight across state lines for direct pay, federal regulations require operating authority. Private fleets hauling their own manufactured products across state borders generally only require a USDOT number, whereas freight brokers, freight forwarders, and for-hire interstate trucking companies require an active MC number. That federal rule is for interstate work: if your trucks and freight stay inside one state, state rules apply instead, as our guide to [how to get an MC number in Texas](/compliance/how-to-get-mc-number-in-texas/) explains for Texas-only operations.
 
 When preparing carrier paperwork for broker onboarding or dispatch clients, maintaining complete regulatory documentation is essential. New carriers should compile their legal entity documents, tax filings, and federal registrations into a master compliance folder. You can review our detailed [carrier packet documents checklist](/getting-started/carrier-packet-documents-checklist/) to ensure all paperwork is properly organized before applying for active authority.
 
@@ -177,7 +177,7 @@ Calculating total operating expenses accurately ensures your trucking business m
 
 ## Understanding the FMCSA Vetting Timeline and Active Status
 
-Many new carrier owners assume that obtaining an MC number allows them to haul freight immediately. However, an MC number alone is not authority to operate: the carrier may not begin until authority shows as ACTIVE in FMCSA's Licensing and Insurance system. Point readers to FMCSA for timing and current steps.
+Many new carrier owners assume that obtaining an MC number allows them to haul freight immediately. However, an MC number alone is not authority to operate: the carrier may not begin until authority shows as ACTIVE in FMCSA's Licensing and Insurance system, so check that system for your current status before booking any load.
 
 Once your initial application is submitted, the FMCSA initiates a mandatory statutory public notice period. This protest period lasts 10 business days from the date your application appears in the FMCSA Register. During this timeline, existing carriers or legal entities may theoretically object to the granting of operating authority, though formal protests are extremely rare for standard freight carriers.
 
