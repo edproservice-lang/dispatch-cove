@@ -38,6 +38,24 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-get-mc-number-in-texas",
+      "file": "src/assets/images/guide-how-to-get-mc-number-in-texas-1600.webp",
+      "sha256": "9eb0d03b0d349e9fc9590726e80673142a9fde5962afdf336afc3dfbd4431910",
+      "dhash": "e0d0e864f3e60f3f",
+      "sourceUrl": "https://pixabay.com/photos/utah-road-cars-mountains-5641320/",
+      "sourceId": "5641320",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-get-mc-number",
+      "file": "src/assets/images/guide-how-to-get-mc-number-1600.webp",
+      "sha256": "dbf6fffb502105392ea2b809358912f30e4299d5f91f9271aff04ce9660ffedc",
+      "dhash": "fdfd31387399b3e0",
+      "sourceUrl": "https://pixabay.com/photos/police-truck-semi-semi-truck-drive-1499374/",
+      "sourceId": "1499374",
+      "role": "hero"
+    },
+    {
       "slug": "ifta-due-dates",
       "file": "src/assets/images/guide-ifta-due-dates-1600.webp",
       "sha256": "079ef8a2252c8645fd332ac81823768dfcd47bbf58b58f604a29dbb46588569f",
@@ -242,6 +260,15 @@
       "dhash": "3333333bceb558d2",
       "sourceUrl": "https://pixabay.com/photos/mistake-spill-slip-up-accident-876597/",
       "sourceId": "876597",
+      "role": "hero"
+    },
+    {
+      "slug": "revised-rate-confirmation-what-to-do",
+      "file": "src/assets/images/guide-revised-rate-confirmation-what-to-do-1600.webp",
+      "sha256": "8f7d2d11db10247bd506ec4403852cc6298dd2b591a7babe401148ec1529ced5",
+      "dhash": "64cccd9a32f29498",
+      "sourceUrl": "https://pixabay.com/photos/office-desk-document-review-editing-10410918/",
+      "sourceId": "10410918",
       "role": "hero"
     },
     {
@@ -515,30 +542,12 @@
       "role": "hero"
     },
     {
-      "slug": "revised-rate-confirmation-what-to-do",
-      "file": "src/assets/images/guide-revised-rate-confirmation-what-to-do-1600.webp",
-      "sha256": "8f7d2d11db10247bd506ec4403852cc6298dd2b591a7babe401148ec1529ced5",
-      "dhash": "64cccd9a32f29498",
-      "sourceUrl": "https://pixabay.com/photos/office-desk-document-review-editing-10410918/",
-      "sourceId": "10410918",
-      "role": "hero"
-    },
-    {
-      "slug": "how-to-get-mc-number",
-      "file": "src/assets/images/guide-how-to-get-mc-number-1600.webp",
-      "sha256": "dbf6fffb502105392ea2b809358912f30e4299d5f91f9271aff04ce9660ffedc",
-      "dhash": "fdfd31387399b3e0",
-      "sourceUrl": "https://pixabay.com/photos/police-truck-semi-semi-truck-drive-1499374/",
-      "sourceId": "1499374",
-      "role": "hero"
-    },
-    {
-      "slug": "how-to-get-mc-number-in-texas",
-      "file": "src/assets/images/guide-how-to-get-mc-number-in-texas-1600.webp",
-      "sha256": "9eb0d03b0d349e9fc9590726e80673142a9fde5962afdf336afc3dfbd4431910",
-      "dhash": "e0d0e864f3e60f3f",
-      "sourceUrl": "https://pixabay.com/photos/utah-road-cars-mountains-5641320/",
-      "sourceId": "5641320",
+      "slug": "hotshot-rates-per-mile-how-to-judge-whether-a-load-pays",
+      "file": "src/assets/images/guide-hotshot-rates-per-mile-how-to-judge-whether-a-load-pays-1600.webp",
+      "sha256": "84b1000e1e31bec65283462a80575e6ca291735c966b9a1de24bfbf987b36eb2",
+      "dhash": "1c1f1b4b73d79373",
+      "sourceUrl": "https://pixabay.com/photos/piaggio-ape-vespacar-trivespa-italy-7254648/",
+      "sourceId": "7254648",
       "role": "hero"
     }
   ]
