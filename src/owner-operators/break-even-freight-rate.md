@@ -125,10 +125,39 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: V2wtjedkTQQ
+  title: "Break Even Freight Rate: The Lowest Rate Worth Accepting"
+  uploadDate: 2026-12-19
+  duration: 46
 ---
 
 ## The short answer
 The break‑even freight rate is the minimum dollar‑per‑mile amount that covers all your variable and fixed costs for a load, leaving you no profit or loss after fuel, maintenance, insurance, permits, truck payments, and driver pay. It represents the baseline you must meet before any profit is realized.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=V2wtjedkTQQ" rel="nofollow noopener" data-yt="V2wtjedkTQQ" aria-label="Play video: Break Even Freight Rate: The Lowest Rate Worth Accepting in 46 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-break-even-freight-rate-800.webp" alt="Driver reviewing a spreadsheet of expenses and mileage on a laptop in a truck cabin" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Break Even Freight Rate: The Lowest Rate Worth Accepting in 46 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Break Even Freight Rate: The Lowest Rate Worth Accepting";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Owner‑operators and small‑fleet dispatchers who need a quick, reliable way to decide if a posted rate is worth accepting.
 
