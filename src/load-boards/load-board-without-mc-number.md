@@ -127,7 +127,7 @@ story:
 
 ## The short answer
 
-You can browse a load board without an MC number as an independent dispatcher using market-research accounts or under a client's carrier profile, but you cannot directly book freight or sign rate confirmations. Freight brokers require an active motor carrier (MC) or USDOT number with valid insurance before releasing loads or transferring rate agreements.
+You can [browse a load board without an MC number](/load-boards/free-load-boards-for-dispatchers/) as an independent dispatcher using market-research accounts or under a client's carrier profile, but you cannot directly book freight or sign rate confirmations. Freight brokers require an active motor carrier (MC) or USDOT number with valid insurance before releasing loads or transferring rate agreements.
 
 **Who this is for:** Independent dispatchers, freight agents, and prospective owner-operators evaluating platform access before their operating authority becomes active.
 

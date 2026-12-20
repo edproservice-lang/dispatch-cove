@@ -154,7 +154,7 @@ You must learn how to catch hidden clauses before your driver signs. For example
 
 Theory means little if you do not know how to operate standard dispatch tools. Quality programs provide direct walkthroughs of load boards, transportation management systems (TMS), and digital mapping utilities.
 
-You should learn how to search for loads using filters, post trucks to capture call-in traffic, and evaluate broker credit ratings. A course should clearly explain platform mechanics, such as comparing a [DAT versus Truckstop workflow](/load-boards/dat-vs-truckstop-for-a-new-dispatcher/) to select freight based on lane density and equipment type. If a training program never shows software dashboards in action, it does not prepare you for daily production.
+You should learn how to [search for loads using filters](/load-boards/free-load-boards-for-dispatchers/), post trucks to capture call-in traffic, and evaluate broker credit ratings. A course should clearly explain platform mechanics, such as comparing a [DAT versus Truckstop workflow](/load-boards/dat-vs-truckstop-for-a-new-dispatcher/) to select freight based on lane density and equipment type. If a training program never shows software dashboards in action, it does not prepare you for daily production.
 
 ### Pricing transparency and lifetime resources
 

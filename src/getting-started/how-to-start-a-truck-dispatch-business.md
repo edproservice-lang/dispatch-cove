@@ -129,7 +129,7 @@ Operating legally means registering your formal business structure with your sta
 
 ## Setting up your back-office and daily workflow
 
-Your daily operations depend heavily on efficient, modern tools to track loads, communicate seamlessly with drivers, and manage billing without errors. You will need a high-speed internet connection, a reliable VoIP phone service with clear reception, and active subscriptions to major load boards like DAT or Truckstop to source available freight. Many new dispatchers start by exploring [Getting Started guides](/getting-started/) to fully understand the administrative foundation required for smooth independent operations.
+Your daily operations depend heavily on efficient, modern tools to track loads, communicate seamlessly with drivers, and manage billing without errors. You will need a high-speed internet connection, a reliable VoIP phone service with clear reception, and active subscriptions to [major load boards like DAT or Truckstop](/load-boards/free-load-boards-for-dispatchers/) to source available freight. Many new dispatchers start by exploring [Getting Started guides](/getting-started/) to fully understand the administrative foundation required for smooth independent operations.
 
 You also need to establish a clear, profitable fee structure for your services. Most independent dispatchers charge either a competitive percentage of the gross load revenue (typically ranging from 5% to 10%) or a flat weekly fee per truck. You can easily test different revenue models using a [dispatch fee calculator](/tools/dispatch-fee/) to ensure your rates comfortably cover your monthly overhead and personal time.
 

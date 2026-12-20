@@ -461,6 +461,15 @@
       "role": "hero"
     },
     {
+      "slug": "hotshot-rates-per-mile-how-to-judge-whether-a-load-pays",
+      "file": "src/assets/images/guide-hotshot-rates-per-mile-how-to-judge-whether-a-load-pays-1600.webp",
+      "sha256": "84b1000e1e31bec65283462a80575e6ca291735c966b9a1de24bfbf987b36eb2",
+      "dhash": "1c1f1b4b73d79373",
+      "sourceUrl": "https://pixabay.com/photos/piaggio-ape-vespacar-trivespa-italy-7254648/",
+      "sourceId": "7254648",
+      "role": "hero"
+    },
+    {
       "slug": "hotshot-trucking-cost-per-mile",
       "file": "src/assets/images/guide-hotshot-trucking-cost-per-mile-1600.webp",
       "sha256": "223192be22e968cf21def57da88eb60ea063bd4c9586d2251e980d5a44659247",
@@ -542,12 +551,12 @@
       "role": "hero"
     },
     {
-      "slug": "hotshot-rates-per-mile-how-to-judge-whether-a-load-pays",
-      "file": "src/assets/images/guide-hotshot-rates-per-mile-how-to-judge-whether-a-load-pays-1600.webp",
-      "sha256": "84b1000e1e31bec65283462a80575e6ca291735c966b9a1de24bfbf987b36eb2",
-      "dhash": "1c1f1b4b73d79373",
-      "sourceUrl": "https://pixabay.com/photos/piaggio-ape-vespacar-trivespa-italy-7254648/",
-      "sourceId": "7254648",
+      "slug": "free-load-boards-for-dispatchers",
+      "file": "src/assets/images/guide-free-load-boards-for-dispatchers-1600.webp",
+      "sha256": "3ae4d7c64c4bfbc8f9e6bdfd6afcf02df69b478e6ba744ec207a3026432619fc",
+      "dhash": "6c6d517070722589",
+      "sourceUrl": "https://pixabay.com/photos/startup-business-people-students-849804/",
+      "sourceId": "849804",
       "role": "hero"
     }
   ]
