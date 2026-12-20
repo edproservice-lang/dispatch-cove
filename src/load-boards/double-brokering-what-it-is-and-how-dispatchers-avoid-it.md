@@ -121,11 +121,40 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: pP9ybCJYBLc
+  title: "Double Brokering: What It Is and How Dispatchers Avoid It"
+  uploadDate: 2026-12-19
+  duration: 51
 ---
 
 ## The short answer
 
 Double brokering occurs when an unauthorized entity accepts a freight load from a primary broker or shipper and re-brokers it to another motor carrier without permission. This illegal practice creates severe payment risks, as the illegitimate middleman collects payment from the original broker while leaving the hauling carrier unpaid for their work.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=pP9ybCJYBLc" rel="nofollow noopener" data-yt="pP9ybCJYBLc" aria-label="Play video: Double Brokering: What It Is and How Dispatchers Avoid It in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-double-brokering-what-it-is-and-how-dispatchers-avoid-it-800.webp" alt="A truck dispatcher working at a desk reviewing freight paperwork and load listings" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Double Brokering: What It Is and How Dispatchers Avoid It in 51 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Double Brokering: What It Is and How Dispatchers Avoid It";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent dispatchers, small fleet owners, and owner-operators who want to detect unauthorized load transfers and protect their freight payments.
 
