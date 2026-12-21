@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: "How to find owner operators to dispatch: Your first clients"
-metaTitle: "How to Find Owner Operators & Carriers as a Dispatcher"
-description: "How to find owner-operators to dispatch in 2026: where carrier clients look, how to pitch your dispatch service, and how to sign your first trucks."
+metaTitle: "How to Find Owner-Operators to Dispatch (2026 Guide)"
+description: "How to find owner-operators to dispatch in 2026: proven outreach channels, cold-pitch scripts, and a carrier vetting checklist to sign your first trucks."
 dek: Landing your first carrier clients takes more than a cold call. Here is how independent dispatchers find, vet, and sign owner-operators.
 silo: getting-started
 siloName: Getting Started
 authorId: emma-collins
 date: 2026-11-29
-updated: 2026-12-17
+updated: 2026-12-21
 readTime: 6 min read
 hero: /assets/images/guide-how-to-find-owner-operators-to-dispatch
 heroHeight: 900

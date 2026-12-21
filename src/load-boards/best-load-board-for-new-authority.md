@@ -2,13 +2,13 @@
 layout: layouts/article.njk
 tags: guide
 title: "Best load board for new authority: what to look for"
-metaTitle: Best load board for new authority guide
-description: "Best load board for a new authority in 2026: broker vetting, equipment filters, lane volume, and the checklist to pick a board that books your first loads."
+metaTitle: "Best Load Board for New Authority (2026): Top Picks"
+description: "Best load board for a new MC authority in 2026: compare DAT, Truckstop, and 123Loadboard on broker vetting, lane volume, and filters to book first loads."
 dek: A concise guide for new authorities on selecting the best load board. Covers key criteria, a decision checklist, pros, and ideal user profiles.
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-10
-updated: 2026-12-17
+updated: 2026-12-21
 readTime: 8 min read
 authorId: nate-brooks
 hero: /assets/images/guide-best-load-board-for-new-authority
