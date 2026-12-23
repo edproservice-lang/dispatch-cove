@@ -65,6 +65,15 @@
       "role": "hero"
     },
     {
+      "slug": "ifta-fuel-tax-rates-by-state",
+      "file": "src/assets/images/guide-ifta-fuel-tax-rates-by-state-1600.webp",
+      "sha256": "c956f40d729d6a80b1e4816e369feb45e0ffad2416234b562b9a159374f32895",
+      "dhash": "bc8c888283a10713",
+      "sourceUrl": "https://pixabay.com/photos/taxi-london-automobile-red-england-1932107/",
+      "sourceId": "1932107",
+      "role": "hero"
+    },
+    {
       "slug": "pre-trip-inspection-checklist-for-truck-drivers",
       "file": "src/assets/images/guide-pre-trip-inspection-checklist-for-truck-drivers-1600.webp",
       "sha256": "e445835628d95ced714764ecb1c770a29ccaeeaa778e29437d6c8566fae6fb70",
@@ -398,6 +407,15 @@
       "role": "hero"
     },
     {
+      "slug": "load-board-subscription-cost-tiers",
+      "file": "src/assets/images/guide-load-board-subscription-cost-tiers-1600.webp",
+      "sha256": "546afd22980ddde6add759f5a557d543294830d0df435bd1ef17e055322d3f9a",
+      "dhash": "0438360e7ada596f",
+      "sourceUrl": "https://pixabay.com/photos/car-rust-antique-vehicle-old-1455746/",
+      "sourceId": "1455746",
+      "role": "hero"
+    },
+    {
       "slug": "load-board-without-mc-number",
       "file": "src/assets/images/guide-load-board-without-mc-number-1600.webp",
       "sha256": "d6a849addce26caeeebf77bcf310dfbbf9bd5bf00e7f994e9cf0cc1561289c3a",
@@ -569,21 +587,12 @@
       "role": "hero"
     },
     {
-      "slug": "load-board-subscription-cost-tiers",
-      "file": "src/assets/images/guide-load-board-subscription-cost-tiers-1600.webp",
-      "sha256": "546afd22980ddde6add759f5a557d543294830d0df435bd1ef17e055322d3f9a",
-      "dhash": "0438360e7ada596f",
-      "sourceUrl": "https://pixabay.com/photos/car-rust-antique-vehicle-old-1455746/",
-      "sourceId": "1455746",
-      "role": "hero"
-    },
-    {
-      "slug": "ifta-fuel-tax-rates-by-state",
-      "file": "src/assets/images/guide-ifta-fuel-tax-rates-by-state-1600.webp",
-      "sha256": "c956f40d729d6a80b1e4816e369feb45e0ffad2416234b562b9a159374f32895",
-      "dhash": "bc8c888283a10713",
-      "sourceUrl": "https://pixabay.com/photos/taxi-london-automobile-red-england-1932107/",
-      "sourceId": "1932107",
+      "slug": "load-boards-for-dispatchers-how-to-choose-and-use-them",
+      "file": "src/assets/images/guide-load-boards-for-dispatchers-how-to-choose-and-use-them-1600.webp",
+      "sha256": "06a50b96eec557daa07539259d7d3f008bbdac84269ab049af3c460401068e1a",
+      "dhash": "e07134b2aef3f2f0",
+      "sourceUrl": "https://pixabay.com/photos/home-office-computer-desk-display-1867761/",
+      "sourceId": "1867761",
       "role": "hero"
     }
   ]

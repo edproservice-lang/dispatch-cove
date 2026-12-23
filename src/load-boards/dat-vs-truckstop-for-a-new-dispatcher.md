@@ -108,7 +108,7 @@ faq:
 ---
 ## The short answer
 
-DAT and Truckstop are the two load boards a new dispatcher hears about first. Both let you search freight, post trucks, and check market conditions. Neither is automatically the only board you need. The useful difference is how each service's rate tools, credit data, and workflow fit the trucks you dispatch, and which paid plan you can justify early on.
+DAT and Truckstop are the two [load boards](/load-boards/load-boards-for-dispatchers-how-to-choose-and-use-them/) a new dispatcher hears about first. Both let you search freight, post trucks, and check market conditions. Neither is automatically the only board you need. The useful difference is how each service's rate tools, credit data, and workflow fit the trucks you dispatch, and which paid plan you can justify early on.
 
 ## What both boards will do for you
 

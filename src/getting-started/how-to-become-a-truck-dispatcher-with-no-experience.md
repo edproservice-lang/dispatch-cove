@@ -108,7 +108,7 @@ faq:
 ---
 ## The short answer
 
-You can start dispatching trucks in the United States without a CDL or prior dispatcher experience. The job is arranging freight for a carrier you are contracted with: finding loads, checking the broker, agreeing a rate, and keeping the truck moving. You do need a written working arrangement, a load board, and a clear line between dispatching and brokerage.
+You can start dispatching trucks in the United States without a CDL or prior dispatcher experience. The job is arranging freight for a carrier you are contracted with: finding loads, checking the broker, agreeing a rate, and keeping the truck moving. You do need a written working arrangement, [a load board](/load-boards/load-boards-for-dispatchers-how-to-choose-and-use-them/), and a clear line between dispatching and brokerage.
 
 ## What a truck dispatcher actually does
 

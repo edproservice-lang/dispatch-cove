@@ -123,7 +123,7 @@ Learning how to start a truck dispatch business requires setting up a legal home
 
 ## Understanding the role and legal basics
 
-A truck dispatch business acts as an authorized agent for motor carriers rather than a traditional freight broker. You never take physical custody of the cargo, nor do you assume financial liability for the shipment. Instead, your core responsibilities include finding available freight on load boards, negotiating lucrative rates with brokers and shippers, handling mandatory check-calls, and completing carrier packets on behalf of the owner-operators you represent.
+A truck dispatch business acts as an authorized agent for motor carriers rather than a traditional freight broker. You never take physical custody of the cargo, nor do you assume financial liability for the shipment. Instead, your core responsibilities include finding available freight on [load boards](/load-boards/load-boards-for-dispatchers-how-to-choose-and-use-them/), negotiating lucrative rates with brokers and shippers, handling mandatory check-calls, and completing carrier packets on behalf of the owner-operators you represent.
 
 Operating legally means registering your formal business structure with your state, obtaining a federal Employer Identification Number (EIN), and maintaining meticulous records of every transaction. While independent dispatchers generally do not need a federal broker license, you must ensure your contracted motor carriers maintain active authority, adequate public liability insurance, and proper cargo coverage before you book any freight on their behalf. Verifying these documents protects your reputation and keeps your carriers legally compliant on the highway.
 
