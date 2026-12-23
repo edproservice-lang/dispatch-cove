@@ -129,7 +129,7 @@ story:
 
 ## The short answer
 
-Free load boards for dispatchers allow independent freight coordinators and small fleet owners to search available loads, review posted lanes, and contact shippers or brokers without paying recurring monthly subscription fees. While they offer fewer automated rate analytics than premium enterprise platforms, these tools help bootstrap a new operation.
+Free load boards for dispatchers allow independent freight coordinators and small fleet owners to search available loads, review posted lanes, and contact shippers or brokers without paying recurring [monthly subscription fees](/load-boards/load-board-subscription-cost-tiers/). While they offer fewer automated rate analytics than premium enterprise platforms, these tools help bootstrap a new operation.
 
 **Who this is for:** Independent truck dispatchers, new carrier authorities, and owner-operators scaling a small fleet on a tight budget.
 

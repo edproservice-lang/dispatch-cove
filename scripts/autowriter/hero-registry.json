@@ -74,6 +74,15 @@
       "role": "hero"
     },
     {
+      "slug": "ucr-filing-for-small-carriers",
+      "file": "src/assets/images/guide-ucr-filing-for-small-carriers-1600.webp",
+      "sha256": "6249e9279a370d702113f419970c802e87a05389b7ef798b8ed91c734e6bbea1",
+      "dhash": "83c3ccecccdecec2",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "dispatch-factoring-fees-same-load",
       "file": "src/assets/images/guide-dispatch-factoring-fees-same-load-1600.webp",
       "sha256": "1dd2899e1506acfb60db7c88baf5f91412b52d080f48f8cdec7da6493ccf201d",
@@ -362,6 +371,15 @@
       "role": "hero"
     },
     {
+      "slug": "free-load-boards-for-dispatchers",
+      "file": "src/assets/images/guide-free-load-boards-for-dispatchers-1600.webp",
+      "sha256": "3ae4d7c64c4bfbc8f9e6bdfd6afcf02df69b478e6ba744ec207a3026432619fc",
+      "dhash": "6c6d517070722589",
+      "sourceUrl": "https://pixabay.com/photos/startup-business-people-students-849804/",
+      "sourceId": "849804",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-choose-a-load-board-by-equipment",
       "file": "src/assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp",
       "sha256": "f47e962fc712160553b4d984c9605067e2b8df20848ba9c3f951438b538b6d4f",
@@ -551,12 +569,12 @@
       "role": "hero"
     },
     {
-      "slug": "free-load-boards-for-dispatchers",
-      "file": "src/assets/images/guide-free-load-boards-for-dispatchers-1600.webp",
-      "sha256": "3ae4d7c64c4bfbc8f9e6bdfd6afcf02df69b478e6ba744ec207a3026432619fc",
-      "dhash": "6c6d517070722589",
-      "sourceUrl": "https://pixabay.com/photos/startup-business-people-students-849804/",
-      "sourceId": "849804",
+      "slug": "load-board-subscription-cost-tiers",
+      "file": "src/assets/images/guide-load-board-subscription-cost-tiers-1600.webp",
+      "sha256": "546afd22980ddde6add759f5a557d543294830d0df435bd1ef17e055322d3f9a",
+      "dhash": "0438360e7ada596f",
+      "sourceUrl": "https://pixabay.com/photos/car-rust-antique-vehicle-old-1455746/",
+      "sourceId": "1455746",
       "role": "hero"
     }
   ]
