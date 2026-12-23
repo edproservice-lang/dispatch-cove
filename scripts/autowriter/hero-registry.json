@@ -576,6 +576,15 @@
       "sourceUrl": "https://pixabay.com/photos/car-rust-antique-vehicle-old-1455746/",
       "sourceId": "1455746",
       "role": "hero"
+    },
+    {
+      "slug": "ifta-fuel-tax-rates-by-state",
+      "file": "src/assets/images/guide-ifta-fuel-tax-rates-by-state-1600.webp",
+      "sha256": "c956f40d729d6a80b1e4816e369feb45e0ffad2416234b562b9a159374f32895",
+      "dhash": "bc8c888283a10713",
+      "sourceUrl": "https://pixabay.com/photos/taxi-london-automobile-red-england-1932107/",
+      "sourceId": "1932107",
+      "role": "hero"
     }
   ]
 }
