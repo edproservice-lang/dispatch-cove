@@ -123,11 +123,40 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: r2eVfZVJgVA
+  title: "Load Board Without MC Number: What Dispatchers Can Do"
+  uploadDate: 2026-12-24
+  duration: 54
 ---
 
 ## The short answer
 
 You can [browse a load board without an MC number](/load-boards/free-load-boards-for-dispatchers/) as an independent dispatcher using market-research accounts or under a client's carrier profile, but you cannot directly book freight or sign rate confirmations. Freight brokers require an active motor carrier (MC) or USDOT number with valid insurance before releasing loads or transferring rate agreements.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=r2eVfZVJgVA" rel="nofollow noopener" data-yt="r2eVfZVJgVA" aria-label="Play video: Load Board Without MC Number: What Dispatchers Can Do in 54 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-load-board-without-mc-number-800.webp" alt="A truck dispatcher working at a computer station managing freight workflows." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Load Board Without MC Number: What Dispatchers Can Do in 54 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Load Board Without MC Number: What Dispatchers Can Do";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent dispatchers, freight agents, and prospective owner-operators evaluating platform access before their operating authority becomes active.
 
