@@ -123,11 +123,40 @@ story:
       imageHeight: 960
       alt: A clean modern office workspace with computer monitors.
       tone: ink
+video:
+  id: ZZJ67kktSm4
+  title: "Load Boards for Hotshot Trucking: Free vs Paid"
+  uploadDate: 2026-12-24
+  duration: 49
 ---
 
 ## The short answer
 
 A free load board for hotshot allows owner-operators to source basic freight without upfront subscriptions, while paid options provide advanced filtering, credit scores, and faster rate data. Choosing the right platform depends on your equipment dimensions, your cash flow needs, and whether you prefer direct broker relationships or public freight networks.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ZZJ67kktSm4" rel="nofollow noopener" data-yt="ZZJ67kktSm4" aria-label="Play video: Load Boards for Hotshot Trucking: Free vs Paid in 49 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid-800.webp" alt="A hotshot truck with a flatbed trailer parked at a freight yard." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Load Boards for Hotshot Trucking: Free vs Paid in 49 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Load Boards for Hotshot Trucking: Free vs Paid";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent hotshot owner-operators and small fleet dispatchers comparing subscription fees and free broker portals.
 

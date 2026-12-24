@@ -133,10 +133,39 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: MhISyh3cYMQ
+  title: "Best load board for new authority: what to look for"
+  uploadDate: 2026-12-24
+  duration: 54
 ---
 
 ## The short answer
 A new authority should pick a load board that offers reliable [broker vetting](/owner-operators/questions-to-ask-before-hiring-a-truck-dispatcher/), equipment filters, real‑time load updates, and easy integration with dispatch tools. Look for a platform with a solid reputation, transparent pricing, and features that match your fleet size and equipment type.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=MhISyh3cYMQ" rel="nofollow noopener" data-yt="MhISyh3cYMQ" aria-label="Play video: Best load board for new authority: what to look for in 54 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-best-load-board-for-new-authority-800.webp" alt="Dispatcher reviewing load board on computer in an office" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Best load board for new authority: what to look for in 54 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Best load board for new authority: what to look for";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** New MC authority owners, small fleets, and owner‑operators who need a dependable source of loads without overwhelming complexity.
 
