@@ -425,6 +425,15 @@
       "role": "hero"
     },
     {
+      "slug": "load-boards-for-dispatchers-how-to-choose-and-use-them",
+      "file": "src/assets/images/guide-load-boards-for-dispatchers-how-to-choose-and-use-them-1600.webp",
+      "sha256": "06a50b96eec557daa07539259d7d3f008bbdac84269ab049af3c460401068e1a",
+      "dhash": "e07134b2aef3f2f0",
+      "sourceUrl": "https://pixabay.com/photos/home-office-computer-desk-display-1867761/",
+      "sourceId": "1867761",
+      "role": "hero"
+    },
+    {
       "slug": "load-boards-for-hotshot-trucking-free-vs-paid",
       "file": "src/assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid-1600.webp",
       "sha256": "9ef5f438e48565192c2bdba5e5198a43e02a361d8d7af8e2a399c0ac4bbb1fe6",
@@ -587,12 +596,12 @@
       "role": "hero"
     },
     {
-      "slug": "load-boards-for-dispatchers-how-to-choose-and-use-them",
-      "file": "src/assets/images/guide-load-boards-for-dispatchers-how-to-choose-and-use-them-1600.webp",
-      "sha256": "06a50b96eec557daa07539259d7d3f008bbdac84269ab049af3c460401068e1a",
-      "dhash": "e07134b2aef3f2f0",
-      "sourceUrl": "https://pixabay.com/photos/home-office-computer-desk-display-1867761/",
-      "sourceId": "1867761",
+      "slug": "ifta-calculator",
+      "file": "src/assets/images/guide-ifta-calculator-1600.webp",
+      "sha256": "ecd4e3e0b3c659f0ac54b1f4d132854ec1c334822f06d73be24fa2fd061a40fa",
+      "dhash": "71b9c9a5ac6c064b",
+      "sourceUrl": "https://pixabay.com/photos/airport-aircraft-departure-travel-1105980/",
+      "sourceId": "1105980",
       "role": "hero"
     }
   ]
