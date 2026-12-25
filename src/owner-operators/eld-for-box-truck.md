@@ -117,11 +117,40 @@ story:
       imageHeight: 960
       alt: A box truck driving towards the horizon at sunset.
       tone: ink
+video:
+  id: 1XceG-dRq_Q
+  title: "ELD for Box Truck Guide: Rules, Requirements, and Comparison"
+  uploadDate: 2026-12-25
+  duration: 59
 ---
 
 ## The short answer
 
 You need an ELD for a box truck if the vehicle gross vehicle weight rating exceeds 10,001 pounds, operates in interstate commerce, and requires hours-of-service logs for more than eight days in any 30-day period. Box truck operators running strictly within the FMCSA 150 air-mile short-haul exemption do not require an ELD.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=1XceG-dRq_Q" rel="nofollow noopener" data-yt="1XceG-dRq_Q" aria-label="Play video: ELD for Box Truck Guide: Rules, Requirements, and Comparison in 59 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-eld-for-box-truck-800.webp" alt="A medium-duty white box truck driving on an American interstate highway." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: ELD for Box Truck Guide: Rules, Requirements, and Comparison in 59 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "ELD for Box Truck Guide: Rules, Requirements, and Comparison";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 **Who this is for:** Independent box truck owner-operators and small fleet dispatchers evaluating federal logging requirements and hardware options.
 
