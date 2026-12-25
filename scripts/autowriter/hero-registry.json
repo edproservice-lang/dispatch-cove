@@ -56,6 +56,15 @@
       "role": "hero"
     },
     {
+      "slug": "ifta-calculator",
+      "file": "src/assets/images/guide-ifta-calculator-1600.webp",
+      "sha256": "ecd4e3e0b3c659f0ac54b1f4d132854ec1c334822f06d73be24fa2fd061a40fa",
+      "dhash": "71b9c9a5ac6c064b",
+      "sourceUrl": "https://pixabay.com/photos/airport-aircraft-departure-travel-1105980/",
+      "sourceId": "1105980",
+      "role": "hero"
+    },
+    {
       "slug": "ifta-due-dates",
       "file": "src/assets/images/guide-ifta-due-dates-1600.webp",
       "sha256": "079ef8a2252c8645fd332ac81823768dfcd47bbf58b58f604a29dbb46588569f",
@@ -168,6 +177,15 @@
       "file": "src/assets/images/guide-quick-pay-vs-factoring-for-owner-operators-1600.webp",
       "sha256": "b19a0e9c638a714ef587b00955d5530d7941622ba56f356542617cd9f1326b1f",
       "dhash": "0921212141f1a232",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "what-a-notice-of-assignment-is",
+      "file": "src/assets/images/guide-what-a-notice-of-assignment-is-1600.webp",
+      "sha256": "e596e51b93941151f90504a0f34eebb58d6e3b2b2af74bcf8ebabaf9c82fb48b",
+      "dhash": "395d3d3d3dfee972",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -533,6 +551,24 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-reduce-deadhead-miles",
+      "file": "src/assets/images/guide-how-to-reduce-deadhead-miles-1600.webp",
+      "sha256": "beea3e1a3b9839b14a43b314f64e8515428f1414fa25b2a8fdcc22aa8aacb85e",
+      "dhash": "ff7f3f67632ce08a",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "insurance-checklist-when-hiring-a-dispatcher",
+      "file": "src/assets/images/guide-insurance-checklist-when-hiring-a-dispatcher-1600.webp",
+      "sha256": "22474374f9e2a11cb3c1b76293c49857b89d8faab42e3743c814bf08f54c2c87",
+      "dhash": "6c9397a63726ecb8",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "lumper-fees-who-pays-how-to-get-reimbursed",
       "file": "src/assets/images/guide-lumper-fees-who-pays-how-to-get-reimbursed-1600.webp",
       "sha256": "85dfdc84609b3c4892678a4b05b41a69d9794df7920d61ba2add80464d000d36",
@@ -596,12 +632,12 @@
       "role": "hero"
     },
     {
-      "slug": "ifta-calculator",
-      "file": "src/assets/images/guide-ifta-calculator-1600.webp",
-      "sha256": "ecd4e3e0b3c659f0ac54b1f4d132854ec1c334822f06d73be24fa2fd061a40fa",
-      "dhash": "71b9c9a5ac6c064b",
-      "sourceUrl": "https://pixabay.com/photos/airport-aircraft-departure-travel-1105980/",
-      "sourceId": "1105980",
+      "slug": "how-to-negotiate-freight-rates-dispatcher",
+      "file": "src/assets/images/guide-how-to-negotiate-freight-rates-dispatcher-1600.webp",
+      "sha256": "7ad53d9424f307d5a6837d14820a1bea0204ef5295aaf10b5e7108a73e299eb6",
+      "dhash": "5818182c38421332",
+      "sourceUrl": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/",
+      "sourceId": "500291",
       "role": "hero"
     }
   ]
