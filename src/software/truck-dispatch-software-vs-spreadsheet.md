@@ -120,11 +120,26 @@ story:
       imageHeight: 960
       alt: A professional truck driver sitting comfortably in the cab of a tractor trailer.
       tone: ink
+video:
+  id: bBFzIXO1KI0
+  title: "Truck Dispatch Software vs. Spreadsheets: When to Switch"
+  uploadDate: 2026-12-26
+  duration: 53
 ---
 
 ## The short answer
 
 A small dispatch office should move from a spreadsheet to truck dispatch software when managing load confirmations, driver updates, and invoicing in separate tabs causes retyping errors, missed check calls, or billing delays. Dedicated software centralizes load entry, tracking, and billing into one workflow, saving hours each week once you dispatch more than three to five trucks.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=bBFzIXO1KI0" rel="nofollow noopener" data-yt="bBFzIXO1KI0" aria-label="Play video: Truck Dispatch Software vs. Spreadsheets: When to Switch in 53 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-truck-dispatch-software-vs-spreadsheet-800.webp" alt="A truck dispatcher working on a desk computer in a small fleet management office." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Truck Dispatch Software vs. Spreadsheets: When to Switch in 53 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** Independent dispatchers and small fleet managers deciding whether to replace spreadsheets with a dedicated dispatch tool.
 

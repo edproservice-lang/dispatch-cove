@@ -135,10 +135,25 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: GrIcsD45Cis
+  title: "How dispatch and factoring fees work on the same load"
+  uploadDate: 2026-12-26
+  duration: 49
 ---
 
 ## The short answer
 When a carrier hires a dispatcher and also uses a factoring company for the same load, the dispatch fee is taken from the gross freight payment before the factor advances cash, and the factoring fee is deducted from the amount the factor later settles, so both fees reduce the net revenue.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=GrIcsD45Cis" rel="nofollow noopener" data-yt="GrIcsD45Cis" aria-label="Play video: How dispatch and factoring fees work on the same load in 49 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-dispatch-factoring-fees-same-load-800.webp" alt="Dispatcher reviewing load details on a computer screen" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How dispatch and factoring fees work on the same load in 49 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** Dispatchers, small‑fleet owners, and owner‑operators who need to understand how a dispatch fee and a factoring fee interact on a single load.
 
