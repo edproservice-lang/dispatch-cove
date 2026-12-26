@@ -120,11 +120,26 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: ZoDy-GqPLHU
+  title: "Free TMS for Dispatchers: What to Check Before You Commit"
+  uploadDate: 2026-12-26
+  duration: 60
 ---
 
 ## The short answer
 
 A free tms for dispatchers provides essential software tools to record freight loads, organize rate confirmations, and assign drivers without monthly subscription fees. However, no-cost tiers often limit active load volume, user access, software integrations, or compliance features, requiring careful review before moving your freight operations off spreadsheets.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ZoDy-GqPLHU" rel="nofollow noopener" data-yt="ZoDy-GqPLHU" aria-label="Play video: Free TMS for Dispatchers: What to Check Before You Commit in 60 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-free-tms-for-dispatchers-800.webp" alt="A truck dispatcher at a clean office desk reviewing freight load schedules on computer monitors." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Free TMS for Dispatchers: What to Check Before You Commit in 60 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** Independent truck dispatchers and small fleet managers evaluating free freight software to streamline daily dispatch and load tracking.
 
