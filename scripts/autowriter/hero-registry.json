@@ -38,6 +38,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-file-ifta-quarterly",
+      "file": "src/assets/images/guide-how-to-file-ifta-quarterly-1600.webp",
+      "sha256": "f0879b940d0cf3e9ab76e070e91f41660a851f4fc9f0a2bac9bf9e7fa29050e1",
+      "dhash": "dfdcdcbb39717378",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-get-mc-number-in-texas",
       "file": "src/assets/images/guide-how-to-get-mc-number-in-texas-1600.webp",
       "sha256": "9eb0d03b0d349e9fc9590726e80673142a9fde5962afdf336afc3dfbd4431910",
@@ -186,6 +195,15 @@
       "file": "src/assets/images/guide-what-a-notice-of-assignment-is-1600.webp",
       "sha256": "e596e51b93941151f90504a0f34eebb58d6e3b2b2af74bcf8ebabaf9c82fb48b",
       "dhash": "395d3d3d3dfee972",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "bol-vs-pod",
+      "file": "src/assets/images/guide-bol-vs-pod-1600.webp",
+      "sha256": "57e89f4ef48c66d9a5ea005293845bf537d5621efd49630ebccc6b2c1304d7db",
+      "dhash": "6ee6666323a630b3",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -416,6 +434,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-negotiate-freight-rates-dispatcher",
+      "file": "src/assets/images/guide-how-to-negotiate-freight-rates-dispatcher-1600.webp",
+      "sha256": "7ad53d9424f307d5a6837d14820a1bea0204ef5295aaf10b5e7108a73e299eb6",
+      "dhash": "5818182c38421332",
+      "sourceUrl": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/",
+      "sourceId": "500291",
+      "role": "hero"
+    },
+    {
       "slug": "load-board-scams-how-to-spot-fake-brokers",
       "file": "src/assets/images/guide-load-board-scams-how-to-spot-fake-brokers-1600.webp",
       "sha256": "0ded064c7b25e8feef14e93fa996ac8acf28756c7a6609ac41e7d6449e77deea",
@@ -521,6 +548,15 @@
       "dhash": "010071783c6636f8",
       "sourceUrl": "https://pixabay.com/photos/on-the-move-slow-shutter-truck-road-2284405/",
       "sourceId": "2284405",
+      "role": "hero"
+    },
+    {
+      "slug": "first-90-days-with-a-new-mc-authority",
+      "file": "src/assets/images/guide-first-90-days-with-a-new-mc-authority-1600.webp",
+      "sha256": "32886c34b0db47e012a2159f70bbd33f5dd831d865be02de2e66209bdf4f8152",
+      "dhash": "9e969ea4b2b63c38",
+      "sourceUrl": "",
+      "sourceId": "",
       "role": "hero"
     },
     {
@@ -632,12 +668,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-negotiate-freight-rates-dispatcher",
-      "file": "src/assets/images/guide-how-to-negotiate-freight-rates-dispatcher-1600.webp",
-      "sha256": "7ad53d9424f307d5a6837d14820a1bea0204ef5295aaf10b5e7108a73e299eb6",
-      "dhash": "5818182c38421332",
-      "sourceUrl": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/",
-      "sourceId": "500291",
+      "slug": "freight-invoice-short-pay",
+      "file": "src/assets/images/guide-freight-invoice-short-pay-1600.webp",
+      "sha256": "62240b484cbf959d77982b5a638a7c217282719ee930b9f3be201024cc6fbc0f",
+      "dhash": "ce92317c783d1c2d",
+      "sourceUrl": "https://pixabay.com/photos/audit-auditor-analysis-examination-4190944/",
+      "sourceId": "4190944",
       "role": "hero"
     }
   ]
