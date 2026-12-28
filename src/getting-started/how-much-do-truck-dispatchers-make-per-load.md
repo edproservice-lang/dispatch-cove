@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: How Much Do Truck Dispatchers Make Per Load?
-metaTitle: Truck Dispatcher Earnings Per Load Explained
+metaTitle: "How Much Do Truck Dispatchers Make Per Load? (2026 Math)"
 description: "How much do truck dispatchers make per load in 2026? Percentage vs flat-fee math, worked examples, and how to set a fee that pays for your time."
 dek: A practical guide showing realistic per‑load earnings for dispatchers, with calculations, fee‑setting advice, and actionable tips for owners‑operators and small fleets.
 silo: getting-started

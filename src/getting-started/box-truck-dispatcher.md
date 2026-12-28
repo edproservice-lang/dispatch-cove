@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: "Box Truck Dispatcher: How the Work Differs From a Semi"
-metaTitle: "Box Truck Dispatcher: Key Differences vs Semi Freight"
+metaTitle: "Box Truck Dispatcher Guide (2026): Loads, Rates & Setup"
 description: Learn how a box truck dispatcher operates compared to dispatching semi-trucks, including load board strategies, weight limits, compliance, and rate math.
 dek: Dispatching straight trucks requires distinct load sourcing, regulatory awareness, and rate negotiation strategies compared to managing Class 8 semi-tractors.
 silo: getting-started

@@ -2,8 +2,8 @@
 layout: layouts/article.njk
 tags: guide
 title: "Free Load Boards for Dispatchers: How to Find Freight Without Paying Monthly Fees"
-metaTitle: "Free Load Boards for Dispatchers: Sourcing Guide"
-description: Discover free load boards for dispatchers and owner-operators to source freight without monthly subscriptions. Learn vetting steps, search tips, and strategies.
+metaTitle: "Free Load Boards for Dispatchers (2026): Best Options & Tips"
+description: "Free load boards for dispatchers in 2026: where to find freight without monthly fees, how to vet brokers, and when a paid board starts to pay off."
 dek: Independent dispatchers and owner-operators can source active freight without high subscription costs by leveraging public listings, government databases, and free digital portals.
 silo: load-boards
 siloName: Load Boards
