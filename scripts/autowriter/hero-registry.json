@@ -290,6 +290,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-find-carriers-as-a-dispatcher",
+      "file": "src/assets/images/guide-how-to-find-carriers-as-a-dispatcher-1600.webp",
+      "sha256": "c13b94f2685ef9c38804933f5b2e1394102c1ff1f2eed074be9a4de840a6e9c3",
+      "dhash": "242464342e343434",
+      "sourceUrl": "https://pixabay.com/photos/man-cell-phone-tuxedo-entrepreneur-2635036/",
+      "sourceId": "2635036",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-find-owner-operators-to-dispatch",
       "file": "src/assets/images/guide-how-to-find-owner-operators-to-dispatch-1600.webp",
       "sha256": "c2da58fb931b7ab5973b106126e959ba40f9f4d36359b8763810f4fda7e9ba3b",
@@ -677,12 +686,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-find-carriers-as-a-dispatcher",
-      "file": "src/assets/images/guide-how-to-find-carriers-as-a-dispatcher-1600.webp",
-      "sha256": "c13b94f2685ef9c38804933f5b2e1394102c1ff1f2eed074be9a4de840a6e9c3",
-      "dhash": "242464342e343434",
-      "sourceUrl": "https://pixabay.com/photos/man-cell-phone-tuxedo-entrepreneur-2635036/",
-      "sourceId": "2635036",
+      "slug": "best-load-board-for-flatbed-hotshot",
+      "file": "src/assets/images/guide-best-load-board-for-flatbed-hotshot-1600.webp",
+      "sha256": "0e66f78ef24fa55f464ea1003fc232a9de36eb7a4706bee12e08c8f3fff3bdf8",
+      "dhash": "cdd9f0c88f0d2f33",
+      "sourceUrl": "https://pixabay.com/photos/truck-18-wheeler-car-vehicle-auto-7309442/",
+      "sourceId": "7309442",
       "role": "hero"
     }
   ]
