@@ -155,6 +155,15 @@
       "role": "hero"
     },
     {
+      "slug": "freight-invoice-short-pay",
+      "file": "src/assets/images/guide-freight-invoice-short-pay-1600.webp",
+      "sha256": "62240b484cbf959d77982b5a638a7c217282719ee930b9f3be201024cc6fbc0f",
+      "dhash": "ce92317c783d1c2d",
+      "sourceUrl": "https://pixabay.com/photos/audit-auditor-analysis-examination-4190944/",
+      "sourceId": "4190944",
+      "role": "hero"
+    },
+    {
       "slug": "fuel-card-factoring-how-fuel-advances-work",
       "file": "src/assets/images/guide-fuel-card-factoring-how-fuel-advances-work-1600.webp",
       "sha256": "3c13e1ac993229f47e39368e2b9150282f1a4374543592d9804ea00815059d68",
@@ -668,12 +677,12 @@
       "role": "hero"
     },
     {
-      "slug": "freight-invoice-short-pay",
-      "file": "src/assets/images/guide-freight-invoice-short-pay-1600.webp",
-      "sha256": "62240b484cbf959d77982b5a638a7c217282719ee930b9f3be201024cc6fbc0f",
-      "dhash": "ce92317c783d1c2d",
-      "sourceUrl": "https://pixabay.com/photos/audit-auditor-analysis-examination-4190944/",
-      "sourceId": "4190944",
+      "slug": "how-to-find-carriers-as-a-dispatcher",
+      "file": "src/assets/images/guide-how-to-find-carriers-as-a-dispatcher-1600.webp",
+      "sha256": "c13b94f2685ef9c38804933f5b2e1394102c1ff1f2eed074be9a4de840a6e9c3",
+      "dhash": "242464342e343434",
+      "sourceUrl": "https://pixabay.com/photos/man-cell-phone-tuxedo-entrepreneur-2635036/",
+      "sourceId": "2635036",
       "role": "hero"
     }
   ]
