@@ -380,6 +380,15 @@
       "role": "hero"
     },
     {
+      "slug": "best-load-board-for-flatbed-hotshot",
+      "file": "src/assets/images/guide-best-load-board-for-flatbed-hotshot-1600.webp",
+      "sha256": "0e66f78ef24fa55f464ea1003fc232a9de36eb7a4706bee12e08c8f3fff3bdf8",
+      "dhash": "cdd9f0c88f0d2f33",
+      "sourceUrl": "https://pixabay.com/photos/truck-18-wheeler-car-vehicle-auto-7309442/",
+      "sourceId": "7309442",
+      "role": "hero"
+    },
+    {
       "slug": "best-load-board-for-new-authority",
       "file": "src/assets/images/guide-best-load-board-for-new-authority-1600.webp",
       "sha256": "928d43b4a344964fadfb9c62c3ff6efaa6a3fe41477b22b74c88db0cc456924e",
@@ -686,12 +695,12 @@
       "role": "hero"
     },
     {
-      "slug": "best-load-board-for-flatbed-hotshot",
-      "file": "src/assets/images/guide-best-load-board-for-flatbed-hotshot-1600.webp",
-      "sha256": "0e66f78ef24fa55f464ea1003fc232a9de36eb7a4706bee12e08c8f3fff3bdf8",
-      "dhash": "cdd9f0c88f0d2f33",
-      "sourceUrl": "https://pixabay.com/photos/truck-18-wheeler-car-vehicle-auto-7309442/",
-      "sourceId": "7309442",
+      "slug": "truck-dispatcher-salary-per-hour",
+      "file": "src/assets/images/guide-truck-dispatcher-salary-per-hour-1600.webp",
+      "sha256": "94655ff21e8904ba0c746d89d135dbcde686cc95c4c7bbdb415f9a7f5b482b1c",
+      "dhash": "cc094173e1723419",
+      "sourceUrl": "https://pixabay.com/photos/macbook-apple-imac-computer-screen-606763/",
+      "sourceId": "606763",
       "role": "hero"
     }
   ]
