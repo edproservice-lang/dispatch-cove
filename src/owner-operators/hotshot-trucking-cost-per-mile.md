@@ -8,7 +8,7 @@ dek: Master your hotshot trucking cost per mile by accounting for fuel, maintena
 silo: owner-operators
 siloName: Owner-Operators
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-29
 readTime: 6 min read
 authorId: nate-brooks
 hero: /assets/images/guide-hotshot-trucking-cost-per-mile
@@ -169,6 +169,8 @@ Fixed costs remain the same whether your rig sits in the driveway or runs across
 Hotshot trucking carries a unique cost structure that separates it from standard semi-truck operations. Because many hotshot operators use heavy-duty pickup trucks rather than Class 8 sleeper cabs, purchase prices and maintenance intervals vary significantly. 
 
 Furthermore, pickup trucks used for commercial hauling often experience higher maintenance frequency when pushed to their towing limits day in and day out. Components such as transmissions, turbochargers, and heavy-duty braking systems undergo immense stress. Factoring these specific mechanical realities into your cost per mile calculation ensures you set aside enough capital for major repairs before they sideline your operation.
+
+If you have not bought your equipment yet, compare [hotshot vs box truck costs and CDL rules](/owner-operators/hotshot-vs-box-truck/) to see which setup fits the freight and budget you are planning for.
 
 ## Calculating Fixed and Variable Expenses
 

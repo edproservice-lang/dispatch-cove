@@ -8,7 +8,7 @@ dek: A comprehensive guide for owner-operators and dispatchers on navigating FMC
 silo: compliance
 siloName: Compliance
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-29
 readTime: 9 min read
 authorId: emma-collins
 hero: /assets/images/guide-how-to-get-mc-number
@@ -154,6 +154,8 @@ Third, review your application details thoroughly before final electronic signat
 ### Preparing Your Digital Paperwork Folder
 
 Before launching the online application portal, assemble all necessary legal, financial, and operational documents. Having your articles of organization, employer identification number letter, commercial truck VINs, and estimated annual mileage figures ready prevents session timeouts and data entry errors inside the federal portal.
+
+While your application is pending, you may still want to research lanes and freight. See which [load boards you can use without an MC number](/load-boards/load-board-without-mc-number/) before you pay for a subscription.
 
 ## Costs Associated with Obtaining Operating Authority
 

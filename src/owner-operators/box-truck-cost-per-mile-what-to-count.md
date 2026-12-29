@@ -8,7 +8,7 @@ dek: A practical guide for owner‑operators and small fleets to compute every e
 silo: owner-operators
 siloName: Owner-Operators
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-29
 readTime: 7 min read
 authorId: nate-brooks
 hero: /assets/images/guide-box-truck-cost-per-mile-what-to-count
@@ -189,6 +189,8 @@ Maintenance includes oil changes, brakes, filters and unscheduled repairs. Estim
 
 ### Insurance, permits and other overhead
 Insurance premiums vary by carrier size and coverage limits. Take the monthly premium and divide by projected miles. Permits (e.g., oversize‑load or hazardous‑material endorsements) are annual; allocate a monthly portion. Include any dispatch software fees, office utilities, and a proportion of your phone plan if you use it for dispatching.
+
+Still deciding which vehicle to buy? Our [hotshot vs box truck comparison](/owner-operators/hotshot-vs-box-truck/) covers costs, licensing, and the types of freight each one handles.
 
 ## Calculating your box truck cost per mile
 Follow these steps to produce a reliable per‑mile cost:

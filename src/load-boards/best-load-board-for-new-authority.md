@@ -8,7 +8,7 @@ dek: A concise guide for new authorities on selecting the best load board. Cover
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-10
-updated: 2026-12-21
+updated: 2026-12-29
 readTime: 8 min read
 authorId: nate-brooks
 hero: /assets/images/guide-best-load-board-for-new-authority
@@ -141,7 +141,20 @@ video:
 ---
 
 ## The short answer
-A new authority should pick a load board that offers reliable [broker vetting](/owner-operators/questions-to-ask-before-hiring-a-truck-dispatcher/), equipment filters, real‑time load updates, and easy integration with dispatch tools. Look for a platform with a solid reputation, transparent pricing, and features that match your fleet size and equipment type.
+For most new authorities, **Truckstop Basic is a practical starting point**: Truckstop says new authorities can sign up, and it marks Basic as the plan for new owner-operators. The better choice changes with your budget and the tools you need.
+
+- **Truckstop Basic ($42/month, plus fees and taxes):** best for a new carrier that wants to see which brokers work with newer authorities. It includes an authority age filter and unlimited load search.
+- **123Loadboard Standard ($39/month):** best for a low starting budget or for exploring loads before your authority is active. Carriers can register without an MC or DOT number, and the plan includes a five-day free trial.
+- **DAT One Enhanced ($149/month):** best for a new owner-operator who wants lane rate averages when negotiating. DAT recommends Enhanced for new owner-operators; DAT One Standard starts at $59/month.
+
+**What a new authority needs to sign up:**
+
+- **Truckstop:** an active motor carrier authority (MC number), a valid DOT number, and contact and payment information. A $42 application fee is credited to your first month if you are approved.
+- **DAT:** an active USDOT number and account details. DAT checks your company's authority and insurance before you continue; invalid authority or missing or expired insurance can stop self-signup.
+- **123Loadboard:** no MC or DOT number to register as a carrier, although brokers and shippers often request these numbers when you book a load.
+- **For interstate for-hire freight:** active FMCSA operating authority, with the required insurance filed with FMCSA. See our guide to [how to get an MC number](/compliance/how-to-get-mc-number/) if you are still applying.
+
+Prices and signup rules were checked on December 29, 2026. Compare all tiers in [DAT vs Truckstop vs 123Loadboard](/load-boards/dat-vs-truckstop-vs-123loadboard-how-to-compare-plans/).
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
@@ -280,3 +293,7 @@ Choosing the right load board is a foundational decision that influences every a
 - [FMCSA – Operating Authority](https://www.fmcsa.dot.gov/registration/authority). Supports broker verification and authority requirements
 - [FMCSA – SAFER System (home page)](https://safer.fmcsa.dot.gov/). Provides broker safety scores and registration data
 - [U.S. Department of Transportation – Freight Regulations (home page)](https://www.transportation.gov/). General freight and safety regulations
+- [Truckstop FAQs](https://truckstop.com/frequently-asked-questions/) and [Truckstop pricing](https://truckstop.com/product/load-board/pricing/). Truckstop signup requirements and plans.
+- [DAT carrier requirements](https://one.support.dat.com/9-resources-52e74931/carrier-requirements-for-dat-services-7e1dff96), [DAT self-signup guide](https://one.support.dat.com/9-troubleshooting-2734b01a/subscribe-to-the-dat-load-board-self-sign-up-ssu-wit-3ea0a1e7), and [DAT pricing](https://www.dat.com/pricing). DAT account requirements and plans.
+- [123Loadboard authority FAQ](https://help.123loadboard.com/hc/en-us/articles/360036407254-Do-I-need-authority-to-sign-up-and-use-123Loadboard) and [123Loadboard pricing](https://www.123loadboard.com/pricing/). 123Loadboard registration rules and plans.
+- [FMCSA types of operating authority](https://www.fmcsa.dot.gov/registration/types-operating-authority). Federal authority and insurance requirements.

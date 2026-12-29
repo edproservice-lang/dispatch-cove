@@ -8,7 +8,7 @@ dek: Learn how independent dispatchers and new authority carriers search freight
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-10
-updated: 2026-12-17
+updated: 2026-12-29
 readTime: 6 min read
 authorId: nate-brooks
 hero: /assets/images/guide-load-board-without-mc-number
@@ -160,13 +160,18 @@ link.parentNode.replaceChild(iframe, link);
 
 **Who this is for:** Independent dispatchers, freight agents, and prospective owner-operators evaluating platform access before their operating authority becomes active.
 
-**Load board without an MC number, at a glance (2026):**
+**Who can sign up for a load board, and where an MC number is required (2026):**
 
-| Your role | Search loads | Book freight | What you need |
-| --- | --- | --- | --- |
-| Independent dispatcher | Yes, research or client account | For your carrier client | Client with active MC/USDOT and insurance |
-| New carrier, authority pending | Research access only | After authority is active | Active MC/USDOT, insurance filings, broker setup |
-| Active carrier | Yes | Yes | Your own authority and broker packets |
+| Who you are | DAT | Truckstop | 123Loadboard |
+| :--- | :--- | :--- | :--- |
+| **Carrier with active MC authority** | Can subscribe; requires an active USDOT number, and DAT verifies authority | Can sign up with an active MC number and a valid DOT number | Can register |
+| **Intrastate carrier with USDOT, no MC** | Can use DAT with an active USDOT number | The signup FAQ lists an active MC and a valid DOT; the loads shown match the carrier's operating authority | Can register without an MC or DOT number |
+| **Carrier or driver with neither MC nor DOT** | Carrier accounts require an active USDOT number | Requires an active MC and a valid DOT number | Can register without an MC or DOT number |
+| **New carrier waiting for authority** | DAT stops self-signup if authority is invalid or insurance is missing | Needs active MC authority before signing up | Can register while waiting |
+| **Independent dispatcher** | Verified dispatcher account with a US place of business, an online presence, and more than one approved carrier MC | Carrier signup uses the carrier's MC and DOT; ask Truckstop about access for your carrier's team | Can register without an MC or DOT number |
+| **Freight broker** | Offers separate broker plans | Requires active freight broker authority (MC number) | Requires broker authority (MC number) |
+
+Being able to open an account is different from being able to haul a load. A for-hire carrier transporting federally regulated freight across state lines needs FMCSA operating authority, and brokers and shippers often ask for authority details before releasing a load.
 
 New to the authority side? Start with the [best load board for a new authority](/load-boards/best-load-board-for-new-authority/), then run the numbers in the [dispatch fee calculator](/tools/dispatch-fee/) before you pay for a subscription.
 
@@ -179,6 +184,16 @@ If you are an owner-operator waiting on your operating authority, platform provi
 For independent dispatchers, direct platform subscriptions usually offer secondary login options or specialized user profiles. You do not need your own motor carrier authority because you operate as an agent for licensed carriers. However, your client must possess active authority for you to tender offers or request rate confirmations under their business name.
 
 Understanding these distinctions prevents unnecessary subscription costs while setting up your workflow. If you are launching a dispatch service, reviewing [how to become a truck dispatcher with no experience](/getting-started/how-to-become-a-truck-dispatcher-with-no-experience/) helps clarify the operational boundaries between dispatchers and licensed freight entities.
+
+## How to Use a Load Board With No DOT Number
+
+If you have no USDOT number yet, [123Loadboard lets carriers and dispatchers register](https://help.123loadboard.com/hc/en-us/articles/360036407254-Do-I-need-authority-to-sign-up-and-use-123Loadboard) without an MC or DOT number. You can use that time to learn which lanes and equipment types appear on the board and to study posted freight before you carry your first load. [DAT requires an active USDOT number](https://one.support.dat.com/9-resources-52e74931/carrier-requirements-for-dat-services-7e1dff96) from every company presenting itself as a carrier, including cargo vans and sprinters, even when the state does not legally require one. [Truckstop requires an active MC and a valid DOT number](https://truckstop.com/frequently-asked-questions/).
+
+Whether federal law requires a USDOT number depends on your operation. According to [FMCSA](https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number), you need one for interstate commerce if your vehicle has a weight rating or actual weight of 10,001 pounds or more, or if it meets other conditions such as carrying certain hazardous materials. Some states also require a USDOT number for trucks that operate only within that state. FMCSA issues USDOT numbers to companies that register with it; check your state's requirements as well.
+
+If you are working without your own numbers as a dispatcher, register as a dispatcher on 123Loadboard or apply to DAT as a verified dispatcher once you represent carrier clients. If you drive a truck leased to another carrier, DAT can confirm your authorization with the carrier whose authority you use.
+
+Once you are ready to operate under your own authority, follow the steps for [getting an MC number](/compliance/how-to-get-mc-number/).
 
 ## What Dispatchers Can Do on a Load Board
 
@@ -266,3 +281,8 @@ Search-only load board access and delegated dispatcher accounts are ideal for in
 - [Federal Motor Carrier Safety Administration, Unified Registration System](https://www.fmcsa.dot.gov/registration). Provides federal guidelines on operating authority and registration requirements for motor carriers.
 - [Federal Motor Carrier Safety Administration (home page)](https://li-public.fmcsa.dot.gov/). Official public database used to verify carrier active status and insurance filings.
 - [Federal Motor Carrier Safety Administration, Regulations](https://www.fmcsa.dot.gov/regulations). Federal regulatory standards governing commercial motor vehicle operators and brokers.
+- [FMCSA, Do I Need a USDOT Number?](https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number). Federal and state USDOT requirements.
+- [FMCSA, Types of Operating Authority](https://www.fmcsa.dot.gov/registration/types-operating-authority). Interstate operating authority definitions.
+- [DAT carrier requirements](https://one.support.dat.com/9-resources-52e74931/carrier-requirements-for-dat-services-7e1dff96) and [DAT self-signup guide](https://one.support.dat.com/9-troubleshooting-2734b01a/subscribe-to-the-dat-load-board-self-sign-up-ssu-wit-3ea0a1e7).
+- [Truckstop FAQs](https://truckstop.com/frequently-asked-questions/). Truckstop carrier and broker signup requirements.
+- [123Loadboard, Do I need authority to sign up?](https://help.123loadboard.com/hc/en-us/articles/360036407254-Do-I-need-authority-to-sign-up-and-use-123Loadboard).

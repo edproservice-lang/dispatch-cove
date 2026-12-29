@@ -135,6 +135,8 @@ A typical employee **truck dispatcher salary per hour** ranges between $20 and $
 
 **Who this is for:** Independent freight dispatchers, career starters, and owner-operators evaluating carrier support compensation models.
 
+This guide covers hourly and monthly pay. For a comparison of yearly salaries and salaried job offers, see our guide to [annual truck dispatcher salary](/getting-started/truck-dispatcher-salary/).
+
 ## Benchmark Wages for Employed Freight Dispatchers
 
 Company freight dispatchers working for established motor carriers or logistics firms generally receive standard W-2 compensation. According to occupational wage statistics from the [U.S. Bureau of Labor Statistics Occupational Employment and Wage Statistics](https://www.bls.gov/oes/current/oes435032.htm), dispatchers handling materials and ground freight sit in a well-defined middle band of clerical logistics operations. Entry-level staff typically start near $18 to $22 per hour. Dispatchers with two or more years of experience managing regional dry van, reefer, or flatbed fleets regularly command $24 to $32 per hour in major distribution hubs.

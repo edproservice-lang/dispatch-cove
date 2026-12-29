@@ -8,7 +8,7 @@ dek: Weighing free portals against paid subscriptions? Here is how to evaluate l
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-29
 readTime: 8 min read
 authorId: nate-brooks
 hero: /assets/images/guide-load-boards-for-hotshot-trucking-free-vs-paid
@@ -205,6 +205,8 @@ One of the greatest advantages of paid subscriptions is access to historical spo
 ### Automated alerts and speed to book
 
 High-paying hotshot freight disappears within seconds of being posted. Paid networks offer push notifications and automated text alerts that ping your phone the moment a matching load appears, giving you a competitive edge over operators relying on manual browser refreshes.
+
+The loads you search for depend on the equipment you run. If you are choosing between open and enclosed freight, read [hotshot vs box truck](/owner-operators/hotshot-vs-box-truck/) before committing to a truck or a load board plan.
 
 ## How to choose a load board for hotshot
 

@@ -1,14 +1,14 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: "Truck Dispatcher Salary: What Independents Earn and Pay Models"
-metaTitle: "Truck Dispatcher Salary: How Dispatchers Make Money Per Load"
-description: "Truck dispatcher salary in 2026: BLS wage data for employed dispatchers, plus how independent dispatchers get paid per load and per truck."
-dek: Independent truck dispatchers earn money through percentage splits or flat fees per truck. Here is how their compensation works and what you can expect to make.
+title: "Truck Dispatcher Salary: Annual Pay for Employed Dispatchers"
+metaTitle: "Truck Dispatcher Salary: Annual Pay for Employees"
+description: "Truck dispatcher salary: see the median annual pay for employed dispatchers, the full BLS wage range, and how to compare a salaried job offer."
+dek: "Annual wage data for employed truck dispatchers, what affects a salary, and how to compare dispatcher job offers."
 silo: getting-started
 siloName: Getting Started
 date: 2026-12-04
-updated: 2026-12-17
+updated: 2026-12-29
 readTime: 6 min read
 authorId: emma-collins
 hero: /assets/images/guide-truck-dispatcher-salary
@@ -31,10 +31,12 @@ related:
 toc:
   - id: the-short-answer
     label: Short Answer
+  - id: how-to-compare-a-salaried-dispatcher-job-offer
+    label: "Comparing job offers"
   - id: understanding-the-independent-dispatch-model
     label: Dispatch Model
-  - id: common-compensation-structures
-    label: Pay Structures
+  - id: how-independent-pay-differs-from-a-salary
+    label: "Independent pay"
   - id: how-independent-truck-dispatchers-get-paid
     label: Payment Process
   - id: factors-that-influence-your-earnings
@@ -127,9 +129,9 @@ story:
 
 ## The short answer
 
-A truck dispatcher salary typically ranges from $40,000 to $70,000 per year for W2 employees, while independent dispatchers earn between 5% and 10% of gross freight revenue per truck or charge $150 to $300 per truck weekly. Earnings scale directly with the number of trucks managed and negotiated linehaul rates across various lanes.
+The median annual truck dispatcher salary is **$48,880**, based on May 2024 Bureau of Labor Statistics data for employed dispatchers outside police, fire, and ambulance services. The lowest-paid 10% earned $34,600 or less, while the highest-paid 10% earned $76,130 or more. This guide focuses on the annual salary of employed dispatchers.
 
-**Who this is for:** Independent dispatchers, new business owners, and small fleet operators figuring out realistic freight revenue splits.
+**Who this is for:** People applying for truck dispatcher jobs, employed dispatchers reviewing their pay, and carriers setting a salary for a dispatcher.
 
 **What official wage data says (employed dispatchers):**
 
@@ -139,7 +141,19 @@ A truck dispatcher salary typically ranges from $40,000 to $70,000 per year for 
 | Median | $48,880 |
 | 90th percentile | $76,130 |
 
-These are U.S. Bureau of Labor Statistics figures for employed "dispatchers, except police, fire, and ambulance" (via [CareerOneStop](https://cloudfront.careeronestop.org/Toolkit/Wages/find-salary.aspx?keyword=Dispatchers,%20Except%20Police,%20Fire,%20and%20Ambulance&soccode=435032&location=Montana&dataview=table&hourly=False&national=True), U.S. Department of Labor). They exclude the self-employed, so independent dispatchers are not in this table: independent pay comes from the percentage or flat fee agreed with each carrier, which is why [how much dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/) and the [dispatch fee calculator](/tools/dispatch-fee/) matter more for pricing your own service.
+These are U.S. Bureau of Labor Statistics figures for employed "dispatchers, except police, fire, and ambulance" (via [CareerOneStop](https://cloudfront.careeronestop.org/Toolkit/Wages/find-salary.aspx?keyword=Dispatchers,%20Except%20Police,%20Fire,%20and%20Ambulance&soccode=435032&location=Montana&dataview=table&hourly=False&national=True), U.S. Department of Labor). The occupation includes dispatchers in several industries, not only trucking, and excludes self-employed workers.
+
+Looking for a different type of pay? Use our guide to [truck dispatcher salary per hour and per month](/getting-started/truck-dispatcher-salary-per-hour/) for hourly rates and monthly budgets, or see [how much truck dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/) if you charge carriers for individual loads.
+
+## How to compare a salaried dispatcher job offer
+
+Compare the base annual salary first, then look at everything else written in the offer. Two jobs with the same base salary can be worth different amounts over a year.
+
+- **Base pay:** Confirm whether the amount is a fixed annual salary or an hourly wage, and when it is paid.
+- **Bonuses and commission:** Ask whether any bonus depends on the number of trucks, revenue, or on-time deliveries, and how often it is paid.
+- **Schedule and overtime:** Ask about shifts, nights, weekends, and whether you are eligible for overtime pay.
+- **Benefits:** Include health coverage, paid time off, and retirement contributions when comparing offers.
+- **Workload:** Ask how many drivers you would support and whether the role is on-site, hybrid, or remote.
 
 ## Understanding the Independent Dispatch Model
 
@@ -153,25 +167,9 @@ Moving from a corporate W2 dispatch role to running your own independent agency 
 
 Building your own dispatch business also means handling your own taxes, software subscriptions, and marketing efforts. You become a true business owner responsible for every aspect of your enterprise's operational health.
 
-## Common Compensation Structures
+## How independent pay differs from a salary
 
-Independent dispatchers generally use one of three main pricing models to calculate their earnings. Choosing the right structure depends on your target market, your level of experience, and the specific needs of your carrier clients.
-
-| Pay Model | Typical Rate | Best Used For | Income Predictability |
-| :--- | :--- | :--- | :--- |
-| Percentage Split | 5% to 10% of gross freight | Steady dry van or reefer lanes | Variable based on market rates |
-| Flat Weekly Fee | $150 to $300 per truck | Dedicated runs with consistent volume | Fixed and highly predictable |
-| Per-Load Fee | $50 to $100 per booked load | Short-term support or spot market help | Tied directly to booking volume |
-
-Using a [dispatch fee calculator](/tools/dispatch-fee/) helps you model these percentages against your monthly operational goals. To understand how carrier overhead impacts what they can pay you, review [trucking cost per mile: how to calculate it](/owner-operators/trucking-cost-per-mile-how-to-calculate-it/) so you know their break-even points.
-
-### Analyzing Percentage Splits vs Flat Fees
-
-For a closer look at the third model, see [how much truck dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/).
-
-Percentage splits align your incentives directly with the carrier's success. When spot market rates surge, you make more money. When rates drop, your income drops with them. This model is favored by carriers who want their dispatcher to fight for every extra dollar on the load board.
-
-Flat weekly fees, on the other hand, provide ultimate stability for both parties. A carrier knows exactly what their weekly administrative overhead will be, and you know your baseline revenue regardless of whether trucks encounter mechanical delays or poor freight availability.
+An independent dispatcher does not receive an annual salary from an employer. Instead, the dispatcher agrees on a fee with each carrier, usually a percentage of freight revenue, a flat weekly amount, or a fee for each load. For the calculations behind these fees, read [how much dispatchers make per load](/getting-started/how-much-do-truck-dispatchers-make-per-load/) or use the [dispatch fee calculator](/tools/dispatch-fee/).
 
 ## How Independent Truck Dispatchers Get Paid
 
@@ -194,6 +192,9 @@ Cash flow is the lifeblood of trucking, and your carrier clients rely heavily on
 Some dispatchers partner directly with factoring companies or establish clear agreements regarding quick-pay fees to keep the administrative machinery running smoothly without putting undue stress on the carrier's daily operating capital.
 
 ## Factors That Influence Your Earnings
+
+For an employed dispatcher, annual salary depends on the employer, the location, your experience, and the responsibilities of the role. When reviewing an offer, ask how raises are decided and what experience qualifies a dispatcher for a senior position.
+
 
 Your total take-home pay as an independent dispatcher depends on several operational variables. Mastering these elements allows you to maximize your revenue per truck without burning out.
 

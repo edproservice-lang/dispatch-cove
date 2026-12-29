@@ -1,14 +1,14 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: "Hotshot vs Box Truck: Which Fits a New Owner-Operator?"
-metaTitle: "Hotshot vs Box Truck: Equipment Guide for Owner-Operators"
-description: Compare hotshot vs box truck setups for new owner-operators. Learn weight rules, freight types, start-up overhead, and dock logistics before buying.
+title: "Hotshot vs Box Truck: Costs, CDL Rules and Which to Choose"
+metaTitle: "Hotshot vs Box Truck: Costs, CDL Rules and Which to Choose"
+description: "Compare hotshot vs box truck setups: equipment and operating costs, CDL weight rules, freight types, and how to choose the right truck for your business."
 dek: Choosing between a hotshot rig and a straight box truck shapes your load options, CDL requirements, physical labor, and daily operating costs.
 silo: owner-operators
 siloName: Owner-Operators
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-29
 readTime: 10 min read
 authorId: nate-brooks
 hero: /assets/images/guide-hotshot-vs-box-truck
@@ -212,6 +212,8 @@ Box truck freight revolves around commercial distribution, palletized dry goods,
 ### Optimizing broker communications and dispatch workflows
 
 Dispatch workflows require precise communication with brokers regarding physical dimensions and weight capacities. When booking box truck freight, you must confirm clear door opening dimensions, interior height, floor width between wheel wells, and maximum liftgate capacity. When dispatching hotshot loads, you must verify deck height, usable deck length, ramp capacity, and securement point ratings. Working alongside a dedicated [box truck dispatcher](/getting-started/box-truck-dispatcher/) or handling your own dispatch calls requires checking that rate confirmations clearly match your trailer specifications. The [Federal Motor Carrier Safety Administration](https://www.fmcsa.dot.gov/regulations/hours-of-service) regulates maximum driving windows, so verifying load loading and unloading times prevents accidental hours-of-service violations.
+
+Estimate the running costs of each option with our guides to [hotshot trucking cost per mile](/owner-operators/hotshot-trucking-cost-per-mile/) and [box truck cost per mile](/owner-operators/box-truck-cost-per-mile-what-to-count/).
 
 ## How to choose the right setup for your business
 

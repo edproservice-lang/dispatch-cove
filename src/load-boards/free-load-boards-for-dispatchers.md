@@ -8,7 +8,7 @@ dek: Independent dispatchers and owner-operators can source active freight witho
 silo: load-boards
 siloName: Load Boards
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-29
 readTime: 9 min read
 authorId: nate-brooks
 hero: /assets/images/guide-free-load-boards-for-dispatchers
@@ -140,6 +140,8 @@ Starting an independent dispatch business or launching a new motor carrier autho
 Many small fleet operators discover that paying for multiple premium platforms strains cash flow before load volume justifies the expense. Free portals provide an accessible entry point to evaluate local and regional freight movement. When dispatchers understand how to navigate public freight boards, they can test different lanes and equipment types without financial penalty.
 
 Furthermore, utilizing multiple cost-free sources diversifies your daily search routine. Relying on a single paid platform can create blind spots if certain regional brokers post exclusively on public portals or direct shipper sites. Integrating no-cost options alongside specialized equipment guides helps you learn [how to choose a load board by equipment](/load-boards/how-to-choose-a-load-board-by-equipment/) to match specific trailer dimensions and weight limits efficiently.
+
+If you or your client do not have operating authority yet, our comparison of [load boards without an MC number](/load-boards/load-board-without-mc-number/) shows who can sign up on each major platform and where an MC number is required.
 
 ## Top public and no-cost freight sourcing options
 
