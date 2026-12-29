@@ -147,7 +147,7 @@ Look at how deeply the board categorizes vehicle types. Can you separate a 16-fo
 
 ### Lane density and backhaul frequency
 
-An equipment-specific board is only useful if brokers actually post freight for your vehicle type in your operating region. Check the platform's volume for straight trucks and hotshots in your primary lanes. If the board is saturated with standard dry vans but empty for box trucks, your driver will sit idle. Evaluating historical lane density prevents you from paying for a monthly subscription on a platform that has zero traction in your core geographic zones.
+An equipment-specific board is only useful if brokers actually post freight for your vehicle type in your operating region. Check the platform's volume for straight trucks and hotshots in your primary lanes. If the board is saturated with standard [dry vans](/owner-operators/hotshot-vs-dry-van/) but empty for box trucks, your driver will sit idle. Evaluating historical lane density prevents you from paying for a monthly subscription on a platform that has zero traction in your core geographic zones.
 
 ### Rate transparency and market tools
 

@@ -702,6 +702,15 @@
       "sourceUrl": "https://pixabay.com/photos/macbook-apple-imac-computer-screen-606763/",
       "sourceId": "606763",
       "role": "hero"
+    },
+    {
+      "slug": "hotshot-vs-dry-van",
+      "file": "src/assets/images/guide-hotshot-vs-dry-van-1600.webp",
+      "sha256": "b1b9e37b0a63264abba9c169e6a65e8edf1f1e069373d920d9a62e70a91a2896",
+      "dhash": "63bb8f263036740d",
+      "sourceUrl": "https://pixabay.com/photos/transport-truck-trailer-road-4914869/",
+      "sourceId": "4914869",
+      "role": "hero"
     }
   ]
 }

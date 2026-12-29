@@ -99,7 +99,6 @@ export default [
       "The insurance piece will be an explainer, not advice. It will list the documents and questions carriers commonly review. It will not tell you which policy to buy.",
     ],
     soon: [
-      "Hotshot vs dry van dispatch",
       "Insurance checklist when hiring a dispatcher",
     ],
     tools: [
