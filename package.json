@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Dispatch Cove — practical guides for U.S. truck dispatchers and owner-operators",
   "scripts": {
-    "build": "eleventy && node scripts/check-site.js",
+    "build": "eleventy && node scripts/check-site.js && node scripts/seo/prepublish-check.mjs && node scripts/seo/redirects.mjs --check",
     "dev": "eleventy --serve --port 8080"
   },
   "dependencies": {

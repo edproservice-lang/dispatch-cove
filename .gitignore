@@ -4,3 +4,5 @@ _site
 *.log
 autowriter-summary.md
 .gemini/
+seo-weekly-report*.md
+seo-warnings*.md

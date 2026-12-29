@@ -22,3 +22,20 @@ sitemap: false
     <li><a href="/about/">About</a></li>
   </ul>
 </main>
+{% if site.ga %}
+<script>
+  // Record 404 hits in GA4 (Reports > Engagement > Events > page_not_found).
+  // Uses the gtag() already defined in the base layout; does nothing if it is missing.
+  (function () {
+    try {
+      if (typeof gtag === 'function') {
+        gtag('event', 'page_not_found', {
+          page_location: window.location.href,
+          page_path: window.location.pathname,
+          page_referrer: document.referrer || ''
+        });
+      }
+    } catch (e) {}
+  })();
+</script>
+{% endif %}

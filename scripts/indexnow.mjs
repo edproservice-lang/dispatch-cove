@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import indexnow from "../src/_data/indexnow.js";
 import site from "../src/_data/site.js";
+import { newRedirectSourcesBetween, removedUrlsBetween } from "./seo/source-urls.mjs";
 
 const KEY = indexnow.key;
 const HOST = new URL(site.url).hostname;
@@ -153,5 +154,20 @@ try {
   console.warn("WebSub notification failed: " + error.message + "; continuing");
 }
 
+// Removed/old article URLs (deleted, renamed or re-permalinked since the previous
+// commit, plus redirect sources newly added to vercel.json) are submitted too, so
+// IndexNow learns that they changed. Failures here never affect the normal submit.
+function removedArticleUrls() {
+  try {
+    const paths = [...removedUrlsBetween("HEAD~1", "HEAD"), ...newRedirectSourcesBetween("HEAD~1", "HEAD")];
+    return [...new Set(paths.map((path) => `${site.url}${path}`))];
+  } catch (error) {
+    console.warn("Could not work out removed URLs: " + error.message + "; continuing");
+    return [];
+  }
+}
+
 const urls = args.urls.length ? args.urls : await fetchSitemapUrls();
-await submit(urls);
+const removedUrls = removedArticleUrls();
+if (removedUrls.length) console.log(`IndexNow also submitting ${removedUrls.length} removed/old URL(s): ${removedUrls.join(", ")}`);
+await submit([...urls, ...removedUrls]);

@@ -561,6 +561,28 @@ export default function (eleventyConfig) {
     }
     return latest;
   });
+  // Google image sitemap extension: one hero/main image per page, only if the
+  // file really exists in src/ or public/ (returns a site-relative path or "").
+  eleventyConfig.addFilter("sitemapImage", (item) => {
+    const data = item.data || {};
+    const guide = data.guide && data.guide.data ? data.guide.data : null; // Web Story pages
+    const candidates = [];
+    if (guide && guide.story && guide.story.slug) {
+      candidates.push(`/assets/images/stories/${guide.story.slug}.webp`);
+    }
+    for (const base of [data.hero, data.lcp]) {
+      if (base) candidates.push(`${base}-1600.webp`, `${base}-800.webp`);
+    }
+    if (data.ogImage) candidates.push(data.ogImage);
+    for (const candidate of candidates) {
+      const rel = String(candidate).replace(/^\//, "");
+      if (!rel.startsWith("assets/") && !rel.startsWith("public/")) continue;
+      if (existsSync(join(import.meta.dirname, "src", rel)) || existsSync(join(import.meta.dirname, "public", rel))) {
+        return `/${rel}`;
+      }
+    }
+    return "";
+  });
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {
     const ext = String(urlPath || "").split(".").pop().toLowerCase();
