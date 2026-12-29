@@ -1,3 +1,4 @@
+import { ensureReverseLinks } from "./reverse-links.mjs";
 // Dispatch Cove autowriter: writes N guides with Gemini (primary) and Groq (fallback). Web Stories are enabled (7 unique images per story).
 // Usage: GEMINI_API_KEY=... GROQ_API_KEY=... node scripts/autowriter/write.mjs [count]
 // FORCE_PROVIDER=groq|gemini skips the other writer (for tests).
@@ -2081,6 +2082,13 @@ for (const item of queue.items) {
       if (attemptNote) item._buildError = attemptNote;
       const r = await writeArticle(item, linkable);
       const backs = await addBacklinks(r.url, r.a, existing);
+      try {
+        const extra = ensureReverseLinks(r.file, { minimum: 2 });
+        backs.push(...extra);
+        if (extra.length) log("reverse links added: " + extra.map((x) => x.file).join(", "));
+      } catch (e) {
+        log("reverse links failed: " + e.message);
+      }
       removeSoon(item.topic);
       const err = build();
       if (err) throw Object.assign(new Error("build failed"), { buildLog: err });

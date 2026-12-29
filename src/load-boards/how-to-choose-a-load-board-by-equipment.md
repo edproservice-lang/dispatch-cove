@@ -193,7 +193,7 @@ Truxello is designed to turn a rate confirmation into a dispatched load, keep tr
 
 ## Who it's ideal for
 
-This guide and equipment-focused load board strategies are ideal for independent owner-operators, small fleet managers, and third-party dispatchers who run specialized commercial vehicles like box trucks, cargo vans, and hotshots. If your daily operations depend on precise dimensional filtering and reliable backhauls rather than standard 53-foot dry van freight, focusing on specialized load board criteria will protect your margins and keep your trucks profitable.
+This guide and equipment-focused load board strategies are ideal for independent owner-operators, small fleet managers, and third-party dispatchers who run specialized commercial vehicles like box trucks, cargo vans, and hotshots. If your daily operations depend on precise dimensional filtering and reliable backhauls rather than standard 53-foot dry van freight, focusing on specialized load board criteria will protect your margins and keep your trucks profitable. For another perspective, read our guide “[Best load board for flatbed hotshot: freight volume and filters](/load-boards/best-load-board-for-flatbed-hotshot/)”.
 
 ## Sources
 

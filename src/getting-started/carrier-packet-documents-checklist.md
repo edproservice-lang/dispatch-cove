@@ -129,7 +129,7 @@ story:
 
 ## The short answer
 
-Essential carrier packet documents include the motor carrier operating authority certificate, signed Form W-9, Certificate of Insurance naming the broker as certificate holder, Notice of Assignment from a factoring company, carrier profile sheet, and signed dispatch or broker agreement. Independent dispatchers collect these records to complete broker onboarding fast and secure legitimate freight loads.
+Essential carrier packet documents include the motor carrier operating authority certificate, signed Form W-9, Certificate of Insurance naming the broker as certificate holder, Notice of Assignment from a factoring company, carrier profile sheet, and signed dispatch or broker agreement. Independent dispatchers collect these records to complete broker onboarding fast and secure legitimate freight loads. For more details, see our guide “[How to Find Carriers as a Dispatcher: Sourcing and Onboarding Guide](/getting-started/how-to-find-carriers-as-a-dispatcher/)”.
 
 **Who this is for:** Independent truck dispatchers, fleet administrative managers, and newly licensed owner-operators organizing their freight paperwork system.
 

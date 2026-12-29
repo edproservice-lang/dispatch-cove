@@ -133,7 +133,7 @@ video:
 
 ## The short answer
 
-When comparing hotshot vs box truck setups, hotshot rigs rely on a heavy-duty pickup truck pulling an open flatbed trailer to haul machinery, vehicles, and oversized freight, whereas box trucks use an enclosed cargo body for dry freight and dock deliveries. Choosing between them comes down to freight type, weather exposure, dock height matching, and trailer setup.
+When comparing hotshot vs box truck setups, hotshot rigs rely on a heavy-duty pickup truck pulling an open flatbed trailer to haul machinery, vehicles, and oversized freight, whereas box trucks use an enclosed cargo body for dry freight and dock deliveries. Choosing between them comes down to freight type, weather exposure, dock height matching, and trailer setup. For more details, see our guide “[Hotshot vs Dry Van: Which Equipment Type Wins for Your Fleet?](/owner-operators/hotshot-vs-dry-van/)”.
 
 **Who this is for:** Independent drivers and fleet owners deciding between open-deck hotshot towing and enclosed box truck hauling for a new authority.
 

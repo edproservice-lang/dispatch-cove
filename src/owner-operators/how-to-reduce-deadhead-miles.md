@@ -218,7 +218,7 @@ Finally, measure. Once a week, write down loaded miles, empty miles, deadhead pe
 
 ## Who it's ideal for
 
-This approach is ideal for independent owner-operators who book spot freight or run irregular routes, and for small fleets where the owner still dispatches. If you run dedicated contract lanes with guaranteed reloads, most of this is handled for you, but the weekly deadhead percentage is still worth watching. If you are new to your own authority, building these habits from the first month beats unlearning a year of chasing loaded rates into dead-end markets.
+This approach is ideal for independent owner-operators who book spot freight or run irregular routes, and for small fleets where the owner still dispatches. If you run dedicated contract lanes with guaranteed reloads, most of this is handled for you, but the weekly deadhead percentage is still worth watching. If you are new to your own authority, building these habits from the first month beats unlearning a year of chasing loaded rates into dead-end markets. For more details, see our guide “[First 90 Days With a New MC Authority: A Practical Plan](/owner-operators/first-90-days-with-a-new-mc-authority/)”.
 
 ## Bottom line
 

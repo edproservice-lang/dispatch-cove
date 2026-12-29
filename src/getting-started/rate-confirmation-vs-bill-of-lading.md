@@ -219,7 +219,7 @@ During transit, the driver operates under the contract of carriage established b
 
 ### Step 4: Receiver Sign-Off and Final Invoicing
 
-At the destination, the receiver (consignee) inspects the cargo, writes down arrival and departure times for detention verification, and signs the BOL. This fully signed document becomes the Proof of Delivery (POD). The driver transmits a high-resolution scan of the POD to the dispatcher. The dispatcher combines the signed rate confirmation, signed POD, and scale tickets into a unified billing packet, using a professional trucking invoice template to bill the broker or submit to a factoring provider for immediate payout.
+At the destination, the receiver (consignee) inspects the cargo, writes down arrival and departure times for detention verification, and signs the BOL. This fully signed document becomes the Proof of Delivery (POD). The driver transmits a high-resolution scan of the POD to the dispatcher. The dispatcher combines the signed rate confirmation, signed POD, and scale tickets into a unified billing packet, using a professional trucking invoice template to bill the broker or submit to a factoring provider for immediate payout. For more details, see our guide “[BOL vs POD: Why the Signed Copy Gets You Paid](/getting-started/bol-vs-pod/)”.
 
 ## Handling Discrepancies Between Both Documents
 

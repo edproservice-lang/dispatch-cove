@@ -162,7 +162,7 @@ link.parentNode.replaceChild(iframe, link);
 
 ## Understanding hotshot load board options
 
-Hotshot trucking relies on nimble equipment, typically medium-duty trucks paired with flatbed, step deck, or dovetail trailers. Because your payload capacity and deck space differ from standard 53-foot dry vans, your load board must let you filter by exact length, weight limits, and ramp availability. Sourcing freight efficiently is the backbone of running a profitable operation, whether you are managing your own authority or working with a dispatcher.
+Hotshot trucking relies on nimble equipment, typically medium-duty trucks paired with flatbed, step deck, or dovetail trailers. Because your payload capacity and deck space differ from standard 53-foot dry vans, your load board must let you filter by exact length, weight limits, and ramp availability. Sourcing freight efficiently is the backbone of running a profitable operation, whether you are managing your own authority or working with a dispatcher. For more details, see our guide “[Best load board for flatbed hotshot: freight volume and filters](/load-boards/best-load-board-for-flatbed-hotshot/)”.
 
 When you start evaluating freight sources, you will notice a stark division between public free portals and comprehensive paid networks. Free boards often require manual broker vetting and may feature stale listings. Paid networks aggregate thousands of active loads daily, offering instant credit checks, market rate averages, and routing tools that streamline daily dispatch workflows. Understanding how to navigate these platforms helps you keep your trailer loaded and minimize deadhead miles.
 

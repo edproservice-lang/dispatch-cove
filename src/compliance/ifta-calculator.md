@@ -127,7 +127,7 @@ story:
 
 ## The short answer
 
-An ifta calculator helps motor carriers determine taxable miles and purchased gallons by state for quarterly International Fuel Tax Agreement filings. To compute your liability, divide total taxable miles driven in a specific jurisdiction by your fleet average miles per gallon, then multiply by that state's tax rate and subtract tax-paid gallons purchased there.
+An ifta calculator helps motor carriers determine taxable miles and purchased gallons by state for quarterly International Fuel Tax Agreement filings. To compute your liability, divide total taxable miles driven in a specific jurisdiction by your fleet average miles per gallon, then multiply by that state's tax rate and subtract tax-paid gallons purchased there. For more details, see our guide “[How to File IFTA Quarterly: The Filing Workflow](/compliance/how-to-file-ifta-quarterly/)”.
 
 **Who this is for:** Owner-operators, small fleet managers, and truck dispatchers handling quarterly fuel tax compliance.
 

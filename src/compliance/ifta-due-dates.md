@@ -158,7 +158,7 @@ You may file earlier. The weekend rule only moves the last day, and only when th
 
 ## A return is still due
 
-IFTA, Inc. tells carriers to file with the base jurisdiction and pay any tax due, and that a quarterly return is generally required even if you did not operate during that quarter. The Articles of Agreement (R930.100) require a tax return even if no operations were conducted or no taxable fuel was used during the period.
+IFTA, Inc. tells carriers to file with the base jurisdiction and pay any tax due, and that a quarterly return is generally required even if you did not operate during that quarter. The Articles of Agreement (R930.100) require a tax return even if no operations were conducted or no taxable fuel was used during the period. For another perspective, read our guide “[How to File IFTA Quarterly: The Filing Workflow](/compliance/how-to-file-ifta-quarterly/)”.
 
 Your base jurisdiction is also the office that issues the license and decals, sends the return, and can audit records on behalf of the member jurisdictions. Keep the trip and fuel records that support the return. IFTA, Inc. tells carriers to retain supporting records for at least four years from the return due date or the filing date, whichever is later, and to confirm the complete requirement with the base jurisdiction.
 

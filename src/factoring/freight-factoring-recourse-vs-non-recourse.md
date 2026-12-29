@@ -112,7 +112,7 @@ faq:
 
 ## The short answer
 
-Freight factoring turns a delivered load's invoice into cash before the broker's payment terms come due. Under a recourse agreement, you remain responsible if the broker does not pay. Non-recourse factoring is designed to shift certain credit risks to the factor, but the contract still decides what a chargeback can cover. Read those rules before you sign.
+Freight factoring turns a delivered load's invoice into cash before the broker's payment terms come due. Under a recourse agreement, you remain responsible if the broker does not pay. Non-recourse factoring is designed to shift certain credit risks to the factor, but the contract still decides what a chargeback can cover. Read those rules before you sign. For more details, see our guide “[Freight Invoice Short Pay: What to Do When Brokers Underpay](/factoring/freight-invoice-short-pay/)”.
 
 ## How freight factoring works
 

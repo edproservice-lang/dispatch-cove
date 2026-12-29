@@ -170,7 +170,7 @@ Finally, specify precise remittance instructions at the bottom of the invoice te
 
 An invoice presented without proper proof of delivery will generally be rejected by broker accounts payable teams. Freight brokers require supporting documentation to confirm that cargo arrived safely and on schedule before releasing funds.
 
-The fundamental document required alongside your invoice is the signed Bill of Lading (BOL). The BOL acts as a receipt of goods and proof of complete delivery. Ensure the receiver has legibly printed their name, signed the document, and stamped the date and time of arrival. If the shipment arrived damaged or short, any exception noted on the BOL must be clear and legible.
+The fundamental document required alongside your invoice is the signed Bill of Lading (BOL). The BOL acts as a receipt of goods and proof of complete delivery. Ensure the receiver has legibly printed their name, signed the document, and stamped the date and time of arrival. If the shipment arrived damaged or short, any exception noted on the BOL must be clear and legible. For another perspective, read our guide “[BOL vs POD: Why the Signed Copy Gets You Paid](/getting-started/bol-vs-pod/)”.
 
 In addition to the BOL, always attach the signed rate confirmation agreement. The rate confirmation verifies the agreed price, origin, destination, and any pre-approved extra charges. Ensure that any manual adjustments made during the trip are initialed by the broker representative who authorized them.
 
