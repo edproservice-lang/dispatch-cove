@@ -146,7 +146,7 @@ The third check is the BOC-3. That form designates process agents, the people wh
 
 Week one is building the back office you used to borrow from a carrier. It is cheaper to fix at home than at a scale house.
 
-Start with the registrations that run outside FMCSA. Unified Carrier Registration is an annual registration for interstate carriers, handled through your base state; our [UCR filing guide for small carriers](/compliance/ucr-filing-for-small-carriers/) covers who files and how. Apportioned plates under the International Registration Plan and a fuel tax license under the International Fuel Tax Agreement also run through your base state, and they apply based on how and where you run, so confirm your own situation with your state rather than copying another carrier's setup. Put every recurring date on a calendar now.
+Start with the registrations that run outside FMCSA. Unified Carrier Registration is an annual registration for interstate carriers, handled through your base state; our [UCR filing guide for small carriers](/compliance/ucr-filing-for-small-carriers/) covers who files and how. Apportioned plates under the International Registration Plan and a fuel tax license under the International Fuel Tax Agreement also run through your base state, and they apply based on how and where you run, so confirm your own situation with your state rather than copying another carrier's setup. [Put every recurring date on a calendar now.](/compliance/form-2290-due-date/)
 
 Next, the driver side, even if the only driver is you. Start a driver qualification file: license, medical certificate, motor vehicle record. Set up hours-of-service records before you roll, and learn how to show them at an inspection.
 

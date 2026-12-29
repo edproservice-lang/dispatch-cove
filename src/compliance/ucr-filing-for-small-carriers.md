@@ -142,7 +142,7 @@ This guide is general information, not legal advice. The official UCR program pa
 
 Unified Carrier Registration is the annual registration system created under 49 U.S.C. 14504a. In plain terms, it is how participating states register the carriers, brokers, freight forwarders and leasing companies that operate across state lines, with the fee scaled to the size of the fleet. Forty-one states participate in the program.
 
-Keep UCR separate from the rest of the paperwork, because the names blur together. UCR is not your operating authority; if you are still setting that up, our guide on [how to get an MC number](/compliance/how-to-get-mc-number/) covers that separate step. It is also not fuel tax reporting, vehicle registration or an inspection. It is one annual registration with one annual fee, and once it is done for the year, it is done. The whole job is remembering it exists, counting vehicles correctly, paying the right bracket and keeping proof.
+Keep UCR separate from the rest of the paperwork, because the names blur together. UCR is not your operating authority; if you are still setting that up, our guide on [how to get an MC number](/compliance/how-to-get-mc-number/) covers that separate step. [It is also not fuel tax reporting](/compliance/form-2290-due-date/), vehicle registration or an inspection. It is one annual registration with one annual fee, and once it is done for the year, it is done. The whole job is remembering it exists, counting vehicles correctly, paying the right bracket and keeping proof.
 
 ## Who has to register, and who does not?
 

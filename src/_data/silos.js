@@ -128,7 +128,6 @@ export default [
     ],
     soon: [
       "How to file IFTA quarterly",
-      "Form 2290 due dates",
       "UCR filing for small carriers",
     ],
   },

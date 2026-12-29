@@ -711,6 +711,15 @@
       "sourceUrl": "https://pixabay.com/photos/transport-truck-trailer-road-4914869/",
       "sourceId": "4914869",
       "role": "hero"
+    },
+    {
+      "slug": "form-2290-due-date",
+      "file": "src/assets/images/guide-form-2290-due-date-1600.webp",
+      "sha256": "8e060a64aa2617c1169a7208906375a601c7f3f7f5b72f6be6ab2cabbe230099",
+      "dhash": "d30309cfdf0b534f",
+      "sourceUrl": "https://pixabay.com/photos/transport-truck-layer-of-the-sun-4932521/",
+      "sourceId": "4932521",
+      "role": "hero"
     }
   ]
 }
