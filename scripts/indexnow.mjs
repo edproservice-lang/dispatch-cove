@@ -45,6 +45,7 @@ function fileToUrl(file) {
   if (file === "src/llms.njk") return LLMS_URL;
   if (file === "src/indexnow-key.njk" || file === "src/_data/indexnow.js") return KEY_URL;
   if (file === "src/sitemap.njk") return SITEMAP_URL;
+  if (file === "src/feed.njk") return site.url + "/feed.xml";
   if (file === "src/robots.njk") return `${site.url}/robots.txt`;
   if (!file.startsWith("src/") || file.includes("/_") || !/\.(md|njk)$/.test(file)) return null;
   if (existsSync(join(ROOT, file))) {
