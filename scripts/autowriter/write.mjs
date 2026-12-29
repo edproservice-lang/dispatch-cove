@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import yaml from "js-yaml";
 import { assignAuthor } from "../../src/_data/authors.js";
 import { storyAngle } from "./story-angle.mjs";
+import { grammarTitle } from "./grammar-title.mjs";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -58,6 +59,27 @@ const T0 = Date.now();
 const log = (...a) => console.log(`[autowriter +${Math.round((Date.now() - T0) / 1000)}s]`, ...a);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const sh = (cmd) => execSync(cmd, { cwd: ROOT, stdio: "pipe", encoding: "utf8", maxBuffer: 64 << 20 });
+const JOB_LIMIT_MS = Math.max(5 * 60_000, (Number(process.env.JOB_LIMIT_MIN || 75) || 75) * 60_000);
+const ARTICLE_LIMIT_MS = Math.max(3 * 60_000, (Number(process.env.ARTICLE_LIMIT_MIN || 22) || 22) * 60_000);
+const GEMINI_CURL_MAX_SEC = Math.max(60, Number(process.env.GEMINI_CURL_TIMEOUT || 240) || 240);
+let ARTICLE_T0 = 0;
+function jobRemainingMs() {
+  return JOB_LIMIT_MS - (Date.now() - T0);
+}
+function remainingMs() {
+  const caps = [jobRemainingMs()];
+  if (ARTICLE_T0) caps.push(ARTICLE_LIMIT_MS - (Date.now() - ARTICLE_T0));
+  return Math.min(...caps);
+}
+function budgetMessage() {
+  if (jobRemainingMs() <= 0) return `job time budget (${Math.round(JOB_LIMIT_MS / 60_000)}m) exhausted`;
+  if (ARTICLE_T0 && ARTICLE_LIMIT_MS - (Date.now() - ARTICLE_T0) <= 0) return `article time budget (${Math.round(ARTICLE_LIMIT_MS / 60_000)}m) exhausted`;
+  return "";
+}
+function assertBudget(where) {
+  const msg = budgetMessage();
+  if (msg) throw Object.assign(new Error(`${where}: ${msg}`), { budget: true });
+}
 
 function slugify(value) {
   return String(value).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
@@ -125,14 +147,28 @@ function suggestedTools(item) {
 // ---------- LLM writers (Gemini primary, Groq fallback) ----------
 let GEMINI_DEAD = "";
 let GROQ_DEAD = "";
-let OVERLOAD_HITS = 0;
+const GEMINI_MODEL_503 = new Map(); // consecutive overload hits per model
+const GEMINI_COOL_UNTIL = new Map(); // model -> timestamp; overload pauses a model, never bans it for the run
+const GEMINI_COOLDOWN_MS = Math.max(30_000, Number(process.env.GEMINI_COOLDOWN_MS || 180_000) || 180_000);
+function geminiCooling(model) { return (GEMINI_COOL_UNTIL.get(model) || 0) > Date.now(); }
+function coolGeminiModel(model) {
+  const hits = (GEMINI_MODEL_503.get(model) || 0) + 1;
+  GEMINI_MODEL_503.set(model, hits);
+  const ms = Math.min(GEMINI_COOLDOWN_MS * hits, 8 * 60_000);
+  GEMINI_COOL_UNTIL.set(model, Date.now() + ms);
+  log(`${model} cooling down for ${Math.round(ms / 1000)}s (overload hit ${hits}); it is retried after that`);
+}
+function geminiAllCooling(models = MODELS) {
+  const all = [...new Set([...models, ...MODELS])];
+  return all.length > 0 && all.every((m) => geminiCooling(m));
+}
 let GROQ_OVERLOAD_HITS = 0;
 let groqLastTokens = 0;
 let groqLastAt = 0;
 let groqRateWaitMs = 0;
 async function groqCooldown() {
   if (!groqLastTokens || !groqLastAt) return;
-  const minInterval = Math.ceil((groqLastTokens / GROQ_TPM) * 60_000) + 1500;
+  const minInterval = Math.ceil((groqLastTokens / GROQ_TPM) * 60_000) + 8000;
   const wait = minInterval - (Date.now() - groqLastAt);
   if (wait > 500) {
     log(`groq cooldown ${Math.round(wait / 1000)}s to stay under ${GROQ_TPM} TPM (last call ~${groqLastTokens} tokens)`);
@@ -150,16 +186,74 @@ function killGroq(reason) {
   return Object.assign(new Error("Groq unavailable: " + reason), { fatal: FORCE_PROVIDER === "groq" || !KEY });
 }
 function canUseGroq() { return Boolean(GROQ_KEY) && !GROQ_DEAD && FORCE_PROVIDER !== "gemini"; }
+const GROQ_RUN_BUDGET_MS = Math.max(60_000, Number(process.env.GROQ_RUN_BUDGET_MS || 8 * 60_000) || 8 * 60_000);
+let groqSpentMs = 0;
+function geminiUsable() { return Boolean(KEY) && !GEMINI_DEAD && FORCE_PROVIDER !== "groq" && !geminiAllCooling(); }
 function writerProviders() {
   if (FORCE_PROVIDER === "groq") return GROQ_KEY ? ["groq"] : [];
   if (FORCE_PROVIDER === "gemini") return KEY ? ["gemini"] : [];
   const list = [];
-  if (KEY && !GEMINI_DEAD) list.push("gemini");
-  if (GROQ_KEY && !GROQ_DEAD) list.push("groq");
+  if (KEY && !GEMINI_DEAD && !geminiAllCooling()) list.push("gemini");
+  else if (KEY && !GEMINI_DEAD && geminiAllCooling()) log("all Gemini models are cooling down; using Groq for this attempt");
+  if (GROQ_KEY && !GROQ_DEAD && !geminiUsable() && groqSpentMs < GROQ_RUN_BUDGET_MS) list.push("groq");
   return list;
 }
+
+// Robust JSON parsing for model output: fences, prose around the object,
+// raw newlines/tabs inside strings, trailing commas, bad backslash escapes.
+function parseModelJson(text) {
+  if (text && typeof text === "object") return text;
+  let s = String(text || "").replace(/^\uFEFF/, "").trim();
+  s = s.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "").trim();
+  const tries = [s];
+  const start = s.indexOf("{");
+  const end = s.lastIndexOf("}");
+  if (start >= 0 && end > start) tries.push(s.slice(start, end + 1));
+  for (const t of tries) {
+    try { return JSON.parse(t); } catch {}
+    const fixed = repairJsonText(t);
+    try { return JSON.parse(fixed); } catch {}
+    try { return JSON.parse(fixed.replace(/,\s*([}\]])/g, "$1")); } catch {}
+  }
+  return undefined;
+}
+
+function repairJsonText(src) {
+  let out = "";
+  let inStr = false;
+  for (let i = 0; i < src.length; i++) {
+    const c = src[i];
+    if (!inStr) {
+      if (c === "\"") inStr = true;
+      out += c;
+      continue;
+    }
+    if (c === "\\") {
+      const n = src[i + 1];
+      if (n === undefined) { out += "\\\\"; continue; }
+      if ('"\\/bfnrt'.includes(n)) { out += c + n; i++; continue; }
+      if (n === "u" && /^[0-9a-fA-F]{4}$/.test(src.slice(i + 2, i + 6))) { out += src.slice(i, i + 6); i += 5; continue; }
+      out += "\\\\";
+      continue;
+    }
+    if (c === "\"") {
+      let j = i + 1;
+      while (j < src.length && /\s/.test(src[j])) j++;
+      const nx = src[j];
+      if (nx === undefined || ",}]:".includes(nx)) { inStr = false; out += c; }
+      else out += '\\"';
+      continue;
+    }
+    if (c === "\n") { out += "\\n"; continue; }
+    if (c === "\r") { out += "\\r"; continue; }
+    if (c === "\t") { out += "\\t"; continue; }
+    if (c.charCodeAt(0) < 0x20) { out += "\\u" + c.charCodeAt(0).toString(16).padStart(4, "0"); continue; }
+    out += c;
+  }
+  return out;
+}
+
 async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS, parts = [] } = {}) {
-  // curl instead of fetch: Node's fetch drops responses that take >5 min to start.
   const tmp = mkdtempSync(join(tmpdir(), "aw-"));
   const hdr = join(tmp, "h"), req = join(tmp, "req.json");
   writeFileSync(hdr, `x-goog-api-key: ${KEY}\nContent-Type: application/json\n`, { mode: 0o600 });
@@ -170,51 +264,61 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
   let lastErr = "";
   if (GEMINI_DEAD) throw Object.assign(new Error("Gemini unavailable (stopped earlier this run): " + GEMINI_DEAD), { fatal: !canUseGroq() });
   try {
+    let anyModelTried = false;
     for (const model of models) {
+      if (geminiCooling(model)) continue;
+      anyModelTried = true;
       for (let attempt = 0; attempt < 2; attempt++) {
+        assertBudget(`gemini ${model}`);
+        const timeoutSec = Math.max(20, Math.min(GEMINI_CURL_MAX_SEC, Math.floor(remainingMs() / 1000) - 20));
+        if (timeoutSec < 45) throw Object.assign(new Error(`gemini ${model}: not enough time left for a call`), { budget: true });
         let raw = "", code = 0;
         try {
-          raw = execFileSync("curl", ["-sS", "-m", "600", "-H", `@${hdr}`, "--data-binary", `@${req}`, "-w", "\n%{http_code}",
+          raw = execFileSync("curl", ["-sS", "-m", String(timeoutSec), "-H", `@${hdr}`, "--data-binary", `@${req}`, "-w", "\n%{http_code}",
             `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`], { encoding: "utf8", maxBuffer: 64 << 20 });
           const cut = raw.lastIndexOf("\n");
           code = Number(raw.slice(cut + 1)); raw = raw.slice(0, cut);
-        } catch (e) { lastErr = `${model} curl failed (${String(e.message).split("\n")[0].slice(0, 120)})`; log(lastErr); continue; }
+        } catch (e) {
+          lastErr = `${model} curl failed (${String(e.message).split("\n")[0].slice(0, 120)})`;
+          log(lastErr);
+          coolGeminiModel(model);
+          break;
+        }
         let data = {};
         try { data = JSON.parse(raw); } catch {}
         if (code !== 200) {
           lastErr = `${model} HTTP ${code} ${data?.error?.status || ""}`;
           log(lastErr);
           const bodyTxt = JSON.stringify(data);
-          // daily quota exhausted: all models share it, so stop the whole run now
           if (code === 429 && /RESOURCE_EXHAUSTED/i.test(bodyTxt) && /per ?day|PerDay|limit: 0/i.test(bodyTxt)) {
             GEMINI_DEAD = lastErr;
             throw Object.assign(new Error("Gemini daily quota exhausted: " + lastErr), { fatal: !canUseGroq() });
           }
           if ([400, 403, 404].includes(code)) break;
           if (code === 503 || code === 429 || code === 500) {
-            OVERLOAD_HITS++;
-            if (OVERLOAD_HITS >= 4) {
-              GEMINI_DEAD = lastErr;
-              throw Object.assign(new Error("Gemini overloaded or rate-limited repeatedly, giving up: " + lastErr), { fatal: !canUseGroq() });
-            }
-            if (attempt === 0) { await sleep(10000 * OVERLOAD_HITS); continue; }
-            break; // try the next model
+            coolGeminiModel(model);
+            await sleep(3_000);
+            break;
           }
           await sleep(5000);
           continue;
         }
         const text = (data.candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || "").join("");
         if (!text) { lastErr = `${model} empty response (${data.candidates?.[0]?.finishReason || "?"})`; log(lastErr); continue; }
-        OVERLOAD_HITS = 0;
+        GEMINI_MODEL_503.set(model, 0);
+        GEMINI_COOL_UNTIL.delete(model);
         log(`gemini model ${model} answered (${text.length} chars)`);
         if (!json) return { provider: "gemini", model, out: text };
-        try {
-          return { provider: "gemini", model, out: JSON.parse(text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "")) };
-        } catch { lastErr = `${model} returned invalid JSON`; log(lastErr); }
+        const parsed = parseModelJson(text);
+        if (parsed !== undefined) return { provider: "gemini", model, out: parsed };
+        lastErr = `${model} returned invalid JSON`; log(lastErr);
       }
     }
+    if (!anyModelTried) {
+      throw Object.assign(new Error("All Gemini models cooling down after overload"), { cooldown: true, geminiUnavailable: true });
+    }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
-  throw new Error(`All Gemini models failed: ${lastErr}`);
+  throw Object.assign(new Error(`All Gemini models failed: ${lastErr}`), { geminiUnavailable: geminiAllCooling() || /HTTP (503|429|500)|curl failed|cooling/.test(lastErr) });
 }
 
 function groqRetryMs(headerText, errMsg, attempt) {
@@ -230,11 +334,21 @@ function groqRetryMs(headerText, errMsg, attempt) {
 async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" } = {}) {
   if (!GROQ_KEY) throw new Error("GROQ_API_KEY is missing");
   if (GROQ_DEAD) throw Object.assign(new Error("Groq unavailable (stopped earlier this run): " + GROQ_DEAD), { fatal: true });
+  if (groqSpentMs >= GROQ_RUN_BUDGET_MS) throw Object.assign(new Error(`Groq time budget for this run exhausted (${Math.round(groqSpentMs / 1000)}s)`), { budget: true });
+  const groqCallStart = Date.now();
+  try {
+    return await groqInner(prompt, { json, temperature, reasoning });
+  } finally {
+    groqSpentMs += Date.now() - groqCallStart;
+  }
+}
+
+async function groqInner(prompt, { json = true, temperature = 0.8, reasoning = "low" } = {}) {
   const tmp = mkdtempSync(join(tmpdir(), "aw-groq-"));
   const hdr = join(tmp, "h"), req = join(tmp, "req.json"), respH = join(tmp, "rh"), respB = join(tmp, "rb");
   writeFileSync(hdr, `Authorization: Bearer ${GROQ_KEY}\nContent-Type: application/json\nUser-Agent: ${UA}\n`, { mode: 0o600 });
   const system = json
-    ? "You are a careful article writer. Return only valid JSON that matches the requested schema. No markdown fences and no commentary. When a body field is requested, write a long, complete article of 1,900-2,300 words in that field (never under 1,750 or over 2,510); short drafts are rejected and sent back to be expanded. Always include faq (4-6 items) and story (exactly 7 cards) as top-level JSON keys, never only as body sections."
+    ? "You are a careful article writer. Return only valid JSON that matches the requested schema. No markdown fences and no commentary. When a body field is requested, write a long, complete article of 1,900-2,300 words in that field (hard limits 1,750-2,510; short drafts are rejected and retried). Always include faq (4-6 items), story (exactly 7 cards) and storyMetaTitle (own short, catchy Web Story title, 25-45 chars, different from the article title) as top-level JSON keys, never only as body sections."
     : "You are a careful article writer. Follow the instructions exactly.";
   let lastErr = "";
   try {
@@ -247,7 +361,6 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
           { role: "user", content: prompt },
         ],
         temperature,
-        // qwen/qwen3.8-27b caps completions at 16384; gpt-oss allows 32768.
         max_tokens: /qwen/i.test(model) ? 16384 : 32768,
       };
       if (/gpt-oss/i.test(model)) {
@@ -256,7 +369,9 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
       }
       for (let attempt = 0; attempt < 3; attempt++) {
         if (GROQ_DEAD) throw killGroq(GROQ_DEAD);
+        assertBudget(`groq ${model}`);
         await groqCooldown();
+        if (budgetMessage()) throw Object.assign(new Error(`groq ${model}: ${budgetMessage()}`), { budget: true });
         if (useJsonFormat) payload.response_format = { type: "json_object" };
         else delete payload.response_format;
         writeFileSync(req, JSON.stringify(payload));
@@ -281,10 +396,30 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
             continue;
           }
           if ([400, 401, 403, 404].includes(code)) break;
-          // Daily caps (TPD/RPD) will not reset in this run; skip this model and try the next.
           if (code === 429 && /tokens per day|\bTPD\b|requests per day|\bRPD\b/i.test(`${errMsg} ${raw}`)) {
             log(`${model} daily quota exhausted; skipping to the next Groq model`);
             break;
+          }
+          // 413 or 429 "Request too large" / OTPM limit exceeded: waiting cannot help, skip model immediately.
+          if (code === 413 || (code === 429 && /Request too large|expected output tokens exceed|\bOTPM\b/i.test(`${errMsg} ${raw}`))) {
+            const capMatch = `${errMsg} ${raw}`.match(/Limit\s+(\d+),\s*Requested\s+(\d+)/i);
+            if (capMatch && Number(capMatch[2]) > Number(capMatch[1])) {
+              log(`${model} request (${capMatch[2]} tokens) exceeds model limit (${capMatch[1]}); skipping to next Groq model`);
+              break;
+            }
+          }
+          if (code === 413 && /tokens per minute|\bTPM\b|rate_limit/i.test(`${errMsg} ${raw}`)) {
+            groqLastTokens = Math.max(groqLastTokens, GROQ_TPM);
+            groqLastAt = Date.now() - 1000;
+            GROQ_OVERLOAD_HITS++;
+            const wait = Math.max(groqRetryMs(headerText, errMsg, attempt), 65_000);
+            groqRateWaitMs += wait;
+            if (GROQ_OVERLOAD_HITS >= 4 || groqRateWaitMs >= GROQ_RATE_BUDGET_MS) {
+              throw killGroq(`${lastErr} (rate-limit budget exhausted)`);
+            }
+            log(`waiting ${Math.round(wait / 1000)}s after Groq TPM 413 (budget ${Math.round(groqRateWaitMs / 1000)}s/${Math.round(GROQ_RATE_BUDGET_MS / 1000)}s)`);
+            await sleep(wait);
+            continue;
           }
           if (code === 503 || code === 429 || code === 500) {
             GROQ_OVERLOAD_HITS++;
@@ -307,9 +442,9 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
         rememberGroqUsage(data, text.length);
         log(`groq model ${model} answered (${text.length} chars, ${groqLastTokens} tokens)`);
         if (!json) return { provider: "groq", model, out: text };
-        try {
-          return { provider: "groq", model, out: JSON.parse(text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "")) };
-        } catch { lastErr = `${model} returned invalid JSON`; log(lastErr); }
+        const parsed = parseModelJson(text);
+        if (parsed !== undefined) return { provider: "groq", model, out: parsed };
+        lastErr = `${model} returned invalid JSON`; log(lastErr);
       }
     }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
@@ -327,24 +462,29 @@ async function complete(prompt, { json = true, temperature = 0.8, models, parts 
         return await gemini(prompt, { json, temperature, models: models || MODELS, parts });
       } catch (e) {
         lastErr = e;
-        if (order.includes("groq") && GROQ_KEY && !parts.length) {
-          log(`Gemini failed (${e.message}); falling back to Groq`);
-          continue;
+        if (canUseGroq() && !parts.length && (!geminiUsable() || e.geminiUnavailable || e.cooldown)) {
+          log(`Gemini unavailable for this attempt (${e.message}); falling back to Groq`);
+          try {
+            return await groq(prompt, { json, temperature, reasoning });
+          } catch (ge) {
+            throw ge;
+          }
         }
         throw e;
       }
     }
     if (p === "groq") {
-      if (parts.length) { lastErr = new Error("Groq fallback does not support image inputs"); continue; }
       if (!GROQ_KEY) { lastErr = new Error("GROQ_API_KEY is missing"); continue; }
+      if (parts.length) { lastErr = new Error("Groq fallback does not support image parts"); continue; }
       try {
         return await groq(prompt, { json, temperature, reasoning });
       } catch (e) {
         lastErr = e;
+        if (provider) throw e;
       }
     }
   }
-  throw lastErr || new Error("No LLM provider produced a response");
+  throw lastErr || new Error("No article writer succeeded");
 }
 
 // ---------- link + content checks ----------
@@ -513,6 +653,47 @@ function autoFix(a, ctx) {
       log("auto-inserted product shortcode");
     }
   }
+  for (const k of ["title", "metaTitle"]) {
+    if (typeof a[k] === "string" && a[k].trim()) {
+      const fixed = grammarTitle(a[k]);
+      if (fixed !== a[k]) {
+        log(`auto-fixed ${k}: "${a[k]}" -> "${fixed}"`);
+        a[k] = fixed;
+      }
+    }
+  }
+  if (typeof a.metaTitle === "string" && a.metaTitle.length > 60) {
+    const cut = a.metaTitle.slice(0, 60).replace(/\s+\S*$/, "").replace(/[:–—|,;-]+$/, "").trim();
+    if (cut.length >= 25) {
+      log(`auto-trimmed metaTitle (${a.metaTitle.length} -> ${cut.length} chars)`);
+      a.metaTitle = cut;
+    }
+  }
+  if (ENABLE_STORIES) {
+    const rawStoryTitle = cleanStoryTitle(a.storyMetaTitle);
+    const articleLen = String(a.title || "").trim().length;
+    const maxLen = Math.min(48, articleLen > 17 ? articleLen - 5 : 48);
+    const badStoryTitle = !rawStoryTitle
+      || rawStoryTitle.length < 12
+      || rawStoryTitle.length > maxLen
+      || normalizedTitle(rawStoryTitle) === normalizedTitle(a.title)
+      || normalizedTitle(rawStoryTitle) === normalizedTitle(a.metaTitle);
+    if (badStoryTitle) {
+      const fixedAngle = storyAngle({
+        slug: a.slug,
+        articleTitle: a.title,
+        articleMetaTitle: a.metaTitle,
+        coverTitle: Array.isArray(a.story) ? a.story[0]?.title : "",
+        cards: Array.isArray(a.story) ? a.story : [],
+        proposed: { title: "", description: a.storyMetaDescription },
+      });
+      if (fixedAngle.metaTitle && fixedAngle.metaTitle.length >= 12 && fixedAngle.metaTitle.length <= maxLen) {
+        log(`auto-fixed storyMetaTitle: "${rawStoryTitle}" -> "${fixedAngle.metaTitle}"`);
+        a.storyMetaTitle = fixedAngle.metaTitle;
+        if (!a.storyMetaDescription) a.storyMetaDescription = fixedAngle.metaDescription;
+      }
+    }
+  }
   return a;
 }
 
@@ -634,10 +815,31 @@ function clusterContext(item) {
   return { name: cl.name, pillarUrl: pillar ? pillar.url : "", pillarTopic: pillar ? pillar.topic : "", siblingUrls: siblings.map((x) => x.url), isPillar: item.role === "pillar", intent: item.intent || cl.intent || "" };
 }
 
+function selectRelevantGuides(item, existing, limit = 30) {
+  const queryText = `${item.topic || ""} ${item.keyword || ""} ${item.cluster || ""} ${item.silo || ""}`.toLowerCase();
+  const qTokens = new Set(queryText.replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 2));
+  const cluster = clusterContext(item);
+  const mustUrls = new Set([
+    ...(cluster?.pillarUrl ? [cluster.pillarUrl] : []),
+    ...(cluster?.siblingUrls || []),
+    ...suggestedTools(item),
+  ]);
+  const scored = existing.map((g) => {
+    const text = `${g.url} ${g.data?.title || ""}`.toLowerCase();
+    let score = mustUrls.has(g.url) ? 100 : 0;
+    if (item.silo && g.url.startsWith(`/${item.silo}/`)) score += 10;
+    for (const tok of qTokens) if (text.includes(tok)) score += 3;
+    return { g, score };
+  });
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, limit).map((x) => x.g);
+}
+
 // ---------- prompt ----------
 function buildPrompt(item, existing, feedback) {
   const product = item.product ? PRODUCTS[item.product] : null;
-  const list = existing.map((g) => `- ${g.url} | ${g.data.title} | ${g.data.description}`).join("\n");
+  const promptGuides = selectRelevantGuides(item, existing, 30);
+  const list = promptGuides.map((g) => `- ${g.url} | ${g.data.title}`).join("\n");
   const requiredTools = suggestedTools(item);
   const toolNudge = requiredTools.length
     ? `This topic MUST include an in-sentence Markdown link to each of these calculators: ${requiredTools.join(", ")}.`
@@ -1168,6 +1370,9 @@ async function draft(item, existing, feedback, provider) {
     : await complete(prompt, { provider, reasoning: provider === "groq" ? "medium" : undefined });
   out._provider = usedProvider;
   out._model = model;
+  for (const k of ["title", "metaTitle"]) {
+    if (typeof out[k] === "string" && out[k].trim()) out[k] = grammarTitle(out[k]);
+  }
   out.slug = slugify(out.slug || out.title || item.topic);
   out.related = (out.related || []).filter((r) => existing.some((g) => g.url === r.href));
   // verify sources; unlink any failing or non-authority URL
@@ -1198,61 +1403,371 @@ async function rescueSources(a) {
   } catch (e) { log(`rescue failed: ${e.message}`); return []; }
 }
 
+// ---------- deterministic fixes (no LLM call) ----------
+function splitBodySections(body) {
+  return String(body).split(/\n(?=## )/);
+}
+function sectionHeading(sec) {
+  const m = String(sec).match(/^## (.+)$/m);
+  return m ? m[1].trim() : "";
+}
+function isProtectedSection(sec) {
+  const h = sectionHeading(sec).toLowerCase();
+  return /^the short answer/.test(h) || /^bottom line/.test(h) || /pros and cons/.test(h) || /who .{0,40}(ideal for|(it|this) is for)/.test(h) || /\{%\s*product/.test(sec);
+}
+function internalTargets(body) {
+  return [...new Set(mdLinks(body).filter((l) => l.href.startsWith("/")).map((l) => l.href.split("#")[0]))];
+}
+function anchorFor(g) {
+  let t = String(g.data?.title || "").split(/[?:!|]/)[0].replace(/\s+/g, " ").trim();
+  const w = t.split(" ");
+  if (w.length > 7) t = w.slice(0, 7).join(" ");
+  t = t.split(" ").map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(" ");
+  return t || "a related guide";
+}
+
+function ensureInternalLinks(a, ctx) {
+  if (!a || typeof a.body !== "string") return a;
+  const existing = (ctx.existing || []).filter((g) => g.url);
+  if (!existing.length) return a;
+  const byUrl = new Map(existing.map((g) => [g.url, g]));
+  const known = new Set(byUrl.keys());
+  const item = ctx.item || {};
+  const linked = () => internalTargets(a.body).filter((t) => known.has(t));
+  const wanted = [];
+  const pushUrl = (u) => {
+    if (!u || !byUrl.has(u) || linked().includes(u) || wanted.some((w) => w.url === u)) return;
+    wanted.push(byUrl.get(u));
+  };
+  if (ctx.pillarUrl) pushUrl(ctx.pillarUrl);
+  for (const t of ctx.suggestedTools || []) pushUrl(t);
+  for (const g of selectRelevantGuides(item, existing, 20)) {
+    if (new Set([...linked(), ...wanted.map((w) => w.url)]).size >= 3) break;
+    pushUrl(g.url);
+  }
+  const todo = wanted.filter((g) => !linked().includes(g.url));
+  const room = Math.max(0, 6 - linked().length);
+  todo.length = Math.min(todo.length, room);
+  if (!todo.length) return a;
+  const phrases = todo.map((g) => `[${anchorFor(g)}](${g.url})`);
+  const list = phrases.length === 1 ? phrases[0] : `${phrases.slice(0, -1).join(", ")} and ${phrases[phrases.length - 1]}`;
+  const sentence = `For more detail on related steps, see ${list}.`;
+  let idx = a.body.lastIndexOf("\n## Bottom line");
+  const prod = a.body.search(/\n\{%\s*product/);
+  const cut = [prod >= 0 && (idx < 0 || prod < idx) ? prod : -1].filter((x) => x >= 0);
+  if (cut.length) idx = Math.min(...cut);
+  if (idx >= 0) a.body = a.body.slice(0, idx).replace(/\s*$/, "") + `\n\n${sentence}\n` + a.body.slice(idx);
+  else a.body = a.body.replace(/\s*$/, "") + `\n\n${sentence}\n`;
+  log(`auto-inserted internal links: ${todo.map((g) => g.url).join(", ")}`);
+  return a;
+}
+
+function shortAnswerWords(x) {
+  return String(x).replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").split(/\s+/).filter(Boolean).length;
+}
+
+function shortenParagraph(para, min, max, count) {
+  const text = String(para || "").trim();
+  if (count(text) <= max) return text;
+  const finish = (x) => {
+    let y = x.trim().replace(/[,;:\u2013\u2014-]+$/, "").trim();
+    if (!/[.!?]$/.test(y)) y += ".";
+    return y;
+  };
+  const sentences = text.match(/[^.!?]+[.!?]+(\s+|$)/g) || [text];
+  let keep = "";
+  let next = "";
+  for (const snt of sentences) {
+    const cand = (keep + " " + snt).trim();
+    if (count(cand) > max) { next = snt.trim(); break; }
+    keep = cand;
+  }
+  if (keep && count(keep) >= min) return keep.trim();
+  if (next) {
+    const pieces = next.split(/(?<=[,;:\u2014])\s+|\s+\u2013\s+/);
+    let part = keep;
+    for (const piece of pieces) {
+      const cand = (part + " " + piece).trim();
+      if (count(finish(cand)) > max) break;
+      part = cand;
+    }
+    const cut = finish(part);
+    if (part && part !== keep && count(cut) >= min && count(cut) <= max) return cut;
+  }
+  const tokens = text.split(/\s+/).filter(Boolean);
+  for (let n = tokens.length - 1; n > 0; n--) {
+    const cand = finish(tokens.slice(0, n).join(" "));
+    const c = count(cand);
+    if (c > max) continue;
+    if (c < min) break;
+    const last = tokens[n - 1].replace(/[^a-z']/gi, "").toLowerCase();
+    if (/^(a|an|the|and|or|but|to|of|for|with|in|on|at|by|from|as|that|which|is|are|be|your|its|their)$/.test(last)) continue;
+    return cand;
+  }
+  return "";
+}
+
+function fixShortAnswerLength(a) {
+  const body = a.body;
+  const m = body.match(/^(\s*## The short answer\n+)([^\n]+)/i);
+  if (!m) return;
+  const para = m[2];
+  const n = shortAnswerWords(para);
+  if (n <= 60) return;
+  const keep = shortenParagraph(para, 40, 60, shortAnswerWords);
+  if (keep && shortAnswerWords(keep) >= 40 && shortAnswerWords(keep) <= 60) {
+    a.body = body.replace(m[0], () => m[1] + keep);
+    log(`auto-trimmed short answer from ${n} to ${shortAnswerWords(keep)} words`);
+  }
+}
+
+function fixBottomLineLength(a) {
+  const secs = splitBodySections(a.body);
+  const i = secs.findIndex((sec, k) => k > 0 && /^bottom line$/i.test(sectionHeading(sec)));
+  if (i < 0 || i !== secs.length - 1) return;
+  const lines = secs[i].split("\n");
+  const content = lines.slice(1).join("\n").trim();
+  if (!content || /\n\s*\n/.test(content) || /^([-*]|\d+\.|\||#)/m.test(content)) return;
+  const n = words(content);
+  if (n <= 80 || n > 120) return;
+  const keep = shortenParagraph(content.replace(/\s*\n\s*/g, " "), 25, 80, words);
+  if (keep && words(keep) >= 25 && words(keep) <= 80) {
+    secs[i] = lines[0] + "\n\n" + keep + "\n";
+    a.body = secs.join("\n");
+    log(`auto-trimmed Bottom line from ${n} to ${words(keep)} words`);
+  }
+}
+
+function ensureH3(a) {
+  if (/^### /m.test(a.body)) return;
+  const secs = splitBodySections(a.body);
+  let best = -1, bestLen = 0;
+  secs.forEach((sec, i) => {
+    if (i === 0 || isProtectedSection(sec) || !/^## /.test(sec)) return;
+    if (sec.split(/\n\s*\n/).length < 3) return;
+    const len = words(sec);
+    if (len > bestLen) { bestLen = len; best = i; }
+  });
+  if (best < 0) return;
+  const paras = secs[best].split(/\n\s*\n/);
+  let at = -1;
+  for (let i = Math.max(2, Math.floor(paras.length / 2)); i < paras.length; i++) {
+    if (paras[i] && !/^(#|-|\*|\||\{%|>|\d+\.)/.test(paras[i].trim())) { at = i; break; }
+  }
+  if (at < 0) return;
+  paras.splice(at, 0, "### A closer look");
+  secs[best] = paras.join("\n\n");
+  a.body = secs.join("\n");
+  log("auto-inserted an H3 subsection");
+}
+
+function trimLongBody(a) {
+  const start = words(a.body);
+  let guard = 0;
+  while (words(a.body) > MAX_WORDS && guard++ < 40) {
+    const secs = splitBodySections(a.body);
+    const order = secs.map((sec, i) => ({ i, len: words(sec) }))
+      .filter(({ i }) => i > 0 && /^## /.test(secs[i]) && !isProtectedSection(secs[i]))
+      .sort((x, y) => y.len - x.len);
+    let removed = false;
+    for (const { i } of order) {
+      const blocks = secs[i].split(/\n\s*\n/);
+      for (let b = blocks.length - 1; b >= 1; b--) {
+        const blk = blocks[b].trim();
+        if (!blk || /^(#|\||\{%|<)/.test(blk)) continue;
+        const bw = words(blk);
+        if (bw < 20 || bw > 200) continue;
+        if (words(a.body) - bw < 1950) continue;
+        const trial = secs.map((sec, k) => (k === i ? blocks.filter((_, j) => j !== b).join("\n\n") : sec)).join("\n");
+        const before = internalTargets(a.body).length;
+        if (internalTargets(trial).length < Math.min(before, 3)) continue;
+        a.body = trial;
+        removed = true;
+        break;
+      }
+      if (removed) break;
+    }
+    if (!removed) break;
+  }
+  if (words(a.body) !== start) log(`auto-trimmed long body from ${start} to ${words(a.body)} words`);
+}
+
+function deterministicFixes(a, ctx) {
+  if (!a || typeof a.body !== "string") return a;
+  ensureInternalLinks(a, ctx);
+  fixShortAnswerLength(a);
+  fixBottomLineLength(a);
+  ensureH3(a);
+  trimLongBody(a);
+  const known = new Set(ctx.existing.map((g) => g.url));
+  const seen = new Set();
+  let n = 0;
+  a.body = a.body.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, t, href) => {
+    const target = href.split("#")[0];
+    if (!known.has(target) || seen.has(target) || n >= 6) return t;
+    seen.add(target); n++;
+    return m;
+  });
+  return a;
+}
+
+function lengthScore(a) {
+  const wc = words(a?.body || "");
+  if (wc < MIN_WORDS) return MIN_WORDS - wc;
+  if (wc > MAX_WORDS) return wc - MAX_WORDS;
+  return 0;
+}
+
+function bodyOutline(body) {
+  return splitBodySections(body).map((sec, i) => `${i}: ## ${sectionHeading(sec) || "(intro)"} (${words(sec)} words)`).join("\n");
+}
+
 async function repairDraft(a, errs, item, existing, provider) {
   log(`repairing ${provider} draft (${errs.length} checks)`);
+  const curWc = words(a.body || "");
+  const target = 2100;
+  const wcNote = curWc < MIN_WORDS
+    ? `Current body word count is ${curWc} words. It must be ${MIN_WORDS}-${MAX_WORDS}. ADD about ${target - curWc} words (at least ${MIN_WORDS + 60 - curWc}, and do not push the body past 2,400): expand 1-3 existing middle sections with practical freight-dispatch steps, worked math examples, checklists or criteria, and/or insert 1-2 new H2 sections before "## Bottom line". Do not shorten other sections.`
+    : curWc > MAX_WORDS
+      ? `Current body word count is ${curWc} words. It must be ${MIN_WORDS}-${MAX_WORDS}. REMOVE about ${curWc - target} words by replacing 1-3 long middle sections with shorter versions. Keep "## The short answer", "## Pros and cons", "## Who it's ideal for", and "## Bottom line".`
+      : `Current body word count is ${curWc} words, already within ${MIN_WORDS}-${MAX_WORDS}. Do NOT change the length by more than about 80 words in total.`;
   const prompt = `You previously wrote a Dispatch Cove article as JSON. It failed these quality checks:
 - ${errs.join("\n- ")}
+${wcNote}
 
-Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
-Rules: "body" MUST be 1,900-2,300 words of markdown, never under 1,750 or over 2,510 (count them; expand short drafts with deeper H2 sections, steps and examples, never filler). "storyMetaTitle" must be the Web Story's own short, catchy English title, 12-48 chars and different from "title" and "metaTitle". Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards, each with a different imageQuery. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and ${/^https?:\/\//i.test(String(PRODUCTS[item.product]?.href || "")) ? `in-sentence CTAs to ${PRODUCTS[item.product].href}.` : "no link to the product (it has no affiliate URL yet): do not add any URL for it."}` : "Do not add a product shortcode."}
-${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
+Do NOT rewrite the whole article. Return ONLY a JSON patch with the pieces that must change:
+{
+  "replace_sections": [{"heading": "exact existing H2 text without ##", "markdown": "the full replacement section, starting with its ## heading"}],
+  "insert_sections": [{"markdown": "a full new section starting with ## heading (inserted just before ## Bottom line)"}],
+  "short_answer": "optional: replacement paragraph for the 40-60 word paragraph under ## The short answer",
+  "fields": {"optional replacements for": "title, metaTitle, description, dek, storyMetaTitle, storyMetaDescription, faq, story, sources, related, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt"}
+}
+Omit arrays/keys you do not need. Never replace "## The short answer" or "## Bottom line" unless a listed check is about them.
+Rules: final body must be ${MIN_WORDS}-${MAX_WORDS} words of markdown (aim 1,900-2,300), written for independent U.S. truck dispatchers and owner-operators; no filler or repetition. Body opens with "## The short answer" followed by a 40-60 word paragraph, has at least 5 H2 sections and at least one ### subsection, a "## Pros and cons" section with **Pros** and **Good to know** (never a **Cons** heading), and a "## Who it's ideal for" section. No Sources/FAQ in body. Never claim tests, ratings, hands-on trials, or legal/tax/insurance advice. "storyMetaTitle" is a short, catchy English Web Story title, 12-48 chars, clearly shorter than and different from the article title. faq has 4-6 items; story has exactly 7 cards; metaTitle <= 60 chars; description is 140-160 chars. Keep existing internal links and affiliate CTAs and add missing ones. ${item.product ? `Keep {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
 
-PREVIOUS JSON:
+BODY OUTLINE (section index: heading (words)):
+${bodyOutline(a.body || "")}
+
+CURRENT JSON:
 ${JSON.stringify({ ...a, _model: undefined, _provider: undefined, _imageReport: undefined })}
 `;
-  const { provider: usedProvider, model, out } = await complete(prompt, { provider, temperature: 0.5, reasoning: provider === "groq" ? "medium" : undefined });
-  const merged = { ...a, ...out, _provider: usedProvider, _model: model, slug: slugify(out.slug || a.slug || item.topic) };
-  if (!Array.isArray(merged.sources) || !merged.sources.length) merged.sources = a.sources || [];
-  return merged;
+  const { provider: usedProvider, model, out } = await complete(prompt, { provider, temperature: 0.4, reasoning: provider === "groq" ? "medium" : undefined });
+  const isPatch = out && (Array.isArray(out.replace_sections) || Array.isArray(out.insert_sections) || typeof out.short_answer === "string" || (out.fields && typeof out.fields === "object"));
+  if (!isPatch) {
+    const merged = { ...a, ...(out || {}), _provider: usedProvider, _model: model, slug: slugify(out?.slug || a.slug || item.topic) };
+    if (!Array.isArray(merged.sources) || !merged.sources.length) merged.sources = a.sources || [];
+    if (typeof merged.body !== "string") merged.body = a.body;
+    return merged;
+  }
+  const next = { ...a, _provider: usedProvider, _model: model };
+  const fields = out.fields && typeof out.fields === "object" ? out.fields : {};
+  for (const k of ["title", "metaTitle", "description", "dek", "storyMetaTitle", "storyMetaDescription", "faq", "story", "sources", "related", "heroQuery", "heroAlt", "midImageSection", "midImageQuery", "midImageAlt"]) {
+    const v = fields[k] !== undefined ? fields[k] : out[k];
+    if (v !== undefined && v !== null && v !== "") next[k] = v;
+  }
+  if (!Array.isArray(next.sources) || !next.sources.length) next.sources = a.sources || [];
+  let secs = splitBodySections(String(a.body || ""));
+  const norm = (h) => String(h || "").replace(/^#+\s*/, "").replace(/\s+/g, " ").trim().toLowerCase();
+  for (const r of Array.isArray(out.replace_sections) ? out.replace_sections : []) {
+    if (!r || typeof r.markdown !== "string" || !/^## /m.test(r.markdown.trim())) continue;
+    const idx = secs.findIndex((sec, i) => i > 0 && norm(sectionHeading(sec)) === norm(r.heading));
+    if (idx < 0) { log(`repair: section "${r.heading}" not found; skipped replacement`); continue; }
+    secs[idx] = r.markdown.trim() + "\n";
+  }
+  for (const ins of Array.isArray(out.insert_sections) ? out.insert_sections : []) {
+    const md = typeof ins === "string" ? ins : ins?.markdown;
+    if (typeof md !== "string" || !/^## /m.test(md.trim())) continue;
+    const bl = secs.findIndex((sec, i) => i > 0 && /^bottom line$/i.test(sectionHeading(sec)));
+    secs.splice(bl >= 0 ? bl : secs.length, 0, md.trim() + "\n");
+  }
+  let body = secs.join("\n").replace(/\n{3,}/g, "\n\n");
+  if (typeof out.short_answer === "string" && out.short_answer.trim()) {
+    body = body.replace(/^(\s*## The short answer\n+)([^\n]+)/i, (m, h) => h + out.short_answer.trim());
+  }
+  secs = splitBodySections(body);
+  const bl = secs.findIndex((sec, i) => i > 0 && /^bottom line$/i.test(sectionHeading(sec)));
+  if (bl >= 0 && bl !== secs.length - 1) {
+    const [b] = secs.splice(bl, 1);
+    secs.push(b.trim() + "\n");
+    body = secs.join("\n");
+  }
+  next.body = body;
+  log(`targeted repair applied: ${curWc} -> ${words(next.body)} words`);
+  return next;
 }
 
 function checkCtx(item, existing) {
-  const c = clusterContext(item);
-  return { product: item.product, existing, suggestedTools: suggestedTools(item), pillarUrl: c?.pillarUrl || "", siblingUrls: c?.siblingUrls || [], intent: item.intent || "" };
+  const cluster = clusterContext(item);
+  return { product: item.product, existing, item, pillarUrl: cluster?.pillarUrl || "", intent: cluster?.intent || item.intent || "", suggestedTools: suggestedTools(item) };
 }
 
 async function draftPassing(item, existing, feedback, provider) {
   log(`drafting with ${provider}`);
+  const ctx = checkCtx(item, existing);
   let a = await draft(item, existing, feedback, provider);
-  a = autoFix(a, { product: item.product, existing });
-  let errs = checkArticle(a, checkCtx(item, existing));
+  a = autoFix(a, ctx);
+  a = deterministicFixes(a, ctx);
+  let errs = checkArticle(a, ctx);
   if (!a.sources.length) a.sources = await rescueSources(a);
-  if (!a.sources.length) errs.push("none of your source URLs returned HTTP 200; give real, stable .gov/.edu/manufacturer URLs");
-  if (errs.length) {
-    log(`draft 1 issues (${provider}): ${errs.join(" | ")}`);
+  if (!a.sources.length) errs.push("none of your source URLs returned HTTP 200; give real, stable .gov/.edu/industry URLs");
+  for (let rep = 1; rep <= 2 && errs.length; rep++) {
+    log(`${rep === 1 ? "draft 1" : "repair 1"} issues (${provider}): ${errs.join(" | ")}`);
     try {
+      const prev = a;
+      const prevErrs = errs;
       a = await repairDraft(a, errs, item, existing, provider);
-      a = autoFix(a, { product: item.product, existing });
-      errs = checkArticle(a, checkCtx(item, existing));
+      a = autoFix(a, ctx);
+      a = deterministicFixes(a, ctx);
+      errs = checkArticle(a, ctx);
+      if (errs.length && (lengthScore(a) > lengthScore(prev) || errs.length > prevErrs.length + 1)) {
+        log(`repair did not improve the draft (${words(prev.body)} -> ${words(a.body)} words, ${prevErrs.length} -> ${errs.length} issues); keeping the previous draft`);
+        a = prev;
+        errs = prevErrs;
+      }
       if (!a.sources.length) a.sources = await rescueSources(a);
       if (!a.sources.length) errs.push("no verified sources");
     } catch (e) {
-      log(`repair failed (${provider}): ${e.message}`);
+      log(`repair ${rep} failed (${provider}): ${e.message}`);
+      break;
+    }
+  }
+  if (errs.length && provider !== "groq") {
+    try {
+      log(`repair still has issues (${provider}): ${errs.join(" | ")}; one more targeted repair`);
+      const prev = a, prevErrs = errs;
+      let b = await repairDraft(a, errs, item, existing, provider);
+      b = autoFix(b, ctx);
+      b = deterministicFixes(b, ctx);
+      let bErrs = checkArticle(b, ctx);
+      if (!b.sources.length) b.sources = await rescueSources(b);
+      if (!b.sources.length) bErrs.push("no verified sources");
+      if (!bErrs.length || lengthScore(b) < lengthScore(prev) || (lengthScore(b) === lengthScore(prev) && bErrs.length < prevErrs.length)) {
+        a = b; errs = bErrs;
+      }
+    } catch (e) {
+      log(`targeted repair 3 failed (${provider}): ${e.message}`);
     }
   }
   if (errs.length) {
     log(`repair still has issues (${provider}): ${errs.join(" | ")}; doing a full redraft`);
+    const prev = a, prevErrs = errs;
     a = await draft(item, existing, errs, provider);
-    a = autoFix(a, { product: item.product, existing });
-    errs = checkArticle(a, checkCtx(item, existing));
+    a = autoFix(a, ctx);
+    a = deterministicFixes(a, ctx);
+    errs = checkArticle(a, ctx);
     if (!a.sources.length) a.sources = await rescueSources(a);
     if (!a.sources.length) errs.push("no verified sources");
+    if (errs.length && (lengthScore(prev) < lengthScore(a) || (lengthScore(prev) === lengthScore(a) && prevErrs.length < errs.length))) {
+      log(`redraft is worse than the earlier draft (${words(a.body)} vs ${words(prev.body)} words); keeping the earlier draft`);
+      a = prev; errs = prevErrs;
+    }
     if (errs.length) throw new Error(`draft 2 still fails (${provider}): ${errs.join(" | ")}`);
   }
   return a;
 }
 
 async function writeArticle(item, existing) {
+  assertBudget("writeArticle");
   const providers = writerProviders();
   if (!providers.length) throw Object.assign(new Error("No article writer available (need GEMINI_API_KEY or GROQ_API_KEY)"), { fatal: true });
   let a;
@@ -1445,11 +1960,22 @@ async function addBacklinks(newUrl, a, existing) {
     for (const p of paras.slice(0, 8)) cands.push({ file: g.file.slice(ROOT.length + 1), line: p.i, text: p.t });
   }
   if (!cands.length) return [];
+  const qTokens = new Set(`${a.title || ""} ${a.description || ""}`.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 3));
+  const pool = [...cands]
+    .map((c) => {
+      const low = c.text.toLowerCase();
+      let sc = 0;
+      for (const tok of qTokens) if (low.includes(tok)) sc++;
+      return { c, sc };
+    })
+    .sort((x, y) => y.sc - x.sc)
+    .slice(0, 18)
+    .map((x) => x.c);
   const prompt = `A new article was published: "${a.title}" at ${newUrl}. Summary: ${a.description}
 From the paragraphs below (from OTHER articles on the same site), pick up to 3 where a reader would genuinely benefit from a link to the new article. For each, return an EXACT phrase copied character-for-character from that paragraph (2-7 words, not already inside [...](...), not a heading) that naturally describes the new article's topic. At most one per file. If nothing fits naturally, return fewer or none. Do not rewrite anything.
 Return JSON: {"links":[{"file":"","line":0,"phrase":""}]}
 PARAGRAPHS:
-${cands.map((c) => JSON.stringify(c)).join("\n")}`;
+${pool.map((c) => JSON.stringify(c)).join("\n")}`;
   let out;
   try { out = (await complete(prompt, { temperature: 0.2, models: LITE })).out; } catch (e) { log(`backlink call failed: ${e.message}`); return []; }
   const done = [];
@@ -1481,7 +2007,7 @@ function removeSoon(topic) {
 }
 
 function build() {
-  try { sh("npx eleventy --quiet && node scripts/check-site.js"); return null; }
+  try { sh("rm -rf _site && npx eleventy --quiet && node scripts/check-site.js"); return null; }
   catch (e) { return `${e.stdout || ""}\n${e.stderr || ""}`.trim().slice(-3000); }
 }
 
@@ -1538,7 +2064,13 @@ for (const item of queue.items) {
     log(`stopping after ${itemsStarted} attempted topic(s); not walking the rest of the queue`);
     break;
   }
+  const minToStart = made > 0 ? Math.min(ARTICLE_LIMIT_MS, 12 * 60_000) : 3 * 60_000;
+  if (jobRemainingMs() < minToStart) {
+    log(`stopping with ${Math.round(jobRemainingMs() / 1000)}s left in job; not enough time to start ${item.id}`);
+    break;
+  }
   itemsStarted++;
+  ARTICLE_T0 = Date.now();
   log(`writing ${item.id}: ${item.topic}`);
   let ok = false;
   let attemptNote = null;
@@ -1562,6 +2094,7 @@ for (const item of queue.items) {
       log(`attempt ${attempt + 1} failed for ${item.id}: ${e.message}${e.buildLog ? `\n${e.buildLog}` : ""}`);
       attemptNote = e.buildLog || e.message;
       if (e.fatal) fatalStop = e.message;
+      if (e.budget && jobRemainingMs() < 90_000) fatalStop = fatalStop || e.message;
       sh("git checkout -q -- src scripts/autowriter/queue.json scripts/autowriter/hero-registry.json && git clean -fdq src");
       usedImages.clear();
       loadHeroRegistry();
@@ -1589,3 +2122,7 @@ lines.push("", "Checklist: confirm no invented specs, prices, or legal/tax-advic
 writeFileSync(SUMMARY, lines.join("\n") + "\n");
 if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `made=${made}\n`);
 log(`made ${made} article(s)`);
+if (COUNT > 0 && made === 0) {
+  log("ERROR: 0 articles published in this run; exiting with status 1 so the workflow is not marked successful.");
+  process.exitCode = 1;
+}

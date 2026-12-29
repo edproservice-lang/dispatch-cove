@@ -2,8 +2,8 @@ name: Daily articles (autowriter)
 
 on:
   schedule:
-    # 12:17 UTC = 09:17 America/Fortaleza, every day
-    - cron: "17 12 * * *"
+    # 08:43 UTC = 05:43 America/Fortaleza (off-peak UTC, staggered 2h after Daily Insight Desk)
+    - cron: "43 8 * * *"
   workflow_dispatch:
     inputs:
       count:

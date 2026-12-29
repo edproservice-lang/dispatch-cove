@@ -360,7 +360,21 @@ for (const [urlPath, html] of pages) {
   }
 }
 
-const ampValidator = await amphtmlValidator.getInstance();
+async function getAmpValidatorWithRetry(tries = 3) {
+  let lastErr;
+  for (let i = 0; i < tries; i++) {
+    try {
+      return await amphtmlValidator.getInstance();
+    } catch (err) {
+      lastErr = err;
+      const waitMs = (i + 1) * 3000;
+      console.warn(`AMP validator fetch failed (attempt ${i + 1}/${tries}): ${err?.message || err}; retrying in ${waitMs / 1000}s...`);
+      await new Promise((r) => setTimeout(r, waitMs));
+    }
+  }
+  throw lastErr;
+}
+const ampValidator = await getAmpValidatorWithRetry();
 for (const [urlPath, html] of pages) {
   if (!html.includes("<html amp")) continue;
   const result = ampValidator.validateString(html);
