@@ -43,6 +43,7 @@ function changedFiles() {
 }
 
 function fileToUrl(file) {
+  if (file === "src/404.njk") return null;
   if (file === "src/llms.njk") return LLMS_URL;
   if (file === "src/indexnow-key.njk" || file === "src/_data/indexnow.js") return KEY_URL;
   if (file === "src/sitemap.njk") return SITEMAP_URL;
