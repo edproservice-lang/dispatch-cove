@@ -143,7 +143,7 @@ Finally, scheduling timelines differ. Semi freight often operates on multi-day c
 
 ## Load board dynamics and freight availability for straight trucks
 
-Finding consistent cargo for straight trucks requires specialized search techniques on major freight networks. Unlike semi-tractors that dominate standard dry van filters, straight trucks compete in a hybrid market that blends less-than-truckload (LTL), partial dry van, and expedited freight listings. Dispatchers must master search filters to avoid wasting time on loads that exceed the vehicle's gross vehicle weight rating (GVWR).
+Finding consistent cargo for straight trucks requires specialized search techniques on major freight networks. Unlike semi-tractors that dominate standard dry van filters, straight trucks compete in a hybrid market that blends less-than-truckload (LTL), partial dry van, and [expedited freight listings](/load-boards/sylectus-load-board-access-guide/). Dispatchers must master search filters to avoid wasting time on loads that exceed the vehicle's gross vehicle weight rating (GVWR).
 
 When filtering public board search results, effective dispatchers look for specific load descriptions, including:
 

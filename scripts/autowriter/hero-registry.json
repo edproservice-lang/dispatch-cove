@@ -738,6 +738,15 @@
       "sourceUrl": "https://pixabay.com/photos/truck-port-2582045/",
       "sourceId": "2582045",
       "role": "hero"
+    },
+    {
+      "slug": "sylectus-load-board-access-guide",
+      "file": "src/assets/images/guide-sylectus-load-board-access-guide-1600.webp",
+      "sha256": "33e74011a4817ffd5d16a3681f461e0559ddd79e9aa9e628771bfda424a0eac2",
+      "dhash": "00001c3222060101",
+      "sourceUrl": "https://pixabay.com/photos/sports-car-racing-car-auto-corvette-4815234/",
+      "sourceId": "4815234",
+      "role": "hero"
     }
   ]
 }
