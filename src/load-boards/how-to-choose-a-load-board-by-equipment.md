@@ -105,7 +105,7 @@ autowriter:
 
 ## The short answer
 
-Choosing a load board for box trucks requires filtering by liftgate requirements, dock-high access, and interior dimensions rather than standard dry van length. While general freight networks list thousands of 53-foot trailers, box truck operators need platforms that specialize in 24-foot and 26-foot straight trucks with specific weight capacities and residential delivery options.
+Choosing a [load board for box trucks](/load-boards/amazon-relay-load-board-requirements-new-authority/) requires filtering by liftgate requirements, dock-high access, and interior dimensions rather than standard dry van length. While general freight networks list thousands of 53-foot trailers, box truck operators need platforms that specialize in 24-foot and 26-foot straight trucks with specific weight capacities and residential delivery options.
 
 **Who this is for:** Owner-operators and independent dispatchers running box trucks, cargo vans, hotshots, or power-only units who need reliable freight matching without wasting hours on empty miles.
 

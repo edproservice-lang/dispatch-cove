@@ -729,6 +729,15 @@
       "sourceUrl": "https://pixabay.com/photos/truck-desert-drylake-lakebed-9726921/",
       "sourceId": "9726921",
       "role": "hero"
+    },
+    {
+      "slug": "amazon-relay-load-board-requirements-new-authority",
+      "file": "src/assets/images/guide-amazon-relay-load-board-requirements-new-authority-1600.webp",
+      "sha256": "490be57695b26ba13cb4192261ef41413465677fd8521ea82bdd6f48c9ededa6",
+      "dhash": "9c9c94042d26a474",
+      "sourceUrl": "https://pixabay.com/photos/truck-port-2582045/",
+      "sourceId": "2582045",
+      "role": "hero"
     }
   ]
 }
