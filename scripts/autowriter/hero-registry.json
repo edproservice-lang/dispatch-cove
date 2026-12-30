@@ -29,6 +29,15 @@
       "role": "hero"
     },
     {
+      "slug": "form-2290-due-date",
+      "file": "src/assets/images/guide-form-2290-due-date-1600.webp",
+      "sha256": "8e060a64aa2617c1169a7208906375a601c7f3f7f5b72f6be6ab2cabbe230099",
+      "dhash": "d30309cfdf0b534f",
+      "sourceUrl": "https://pixabay.com/photos/transport-truck-layer-of-the-sun-4932521/",
+      "sourceId": "4932521",
+      "role": "hero"
+    },
+    {
       "slug": "hours-of-service-for-dispatchers",
       "file": "src/assets/images/guide-hours-of-service-for-dispatchers-1600.webp",
       "sha256": "6f3ca330a43eb2414e887f5d3c85dc7fa92a333c2ef07e875ad001e8a90ca7d1",
@@ -344,6 +353,15 @@
       "role": "hero"
     },
     {
+      "slug": "truck-dispatcher-salary-per-hour",
+      "file": "src/assets/images/guide-truck-dispatcher-salary-per-hour-1600.webp",
+      "sha256": "94655ff21e8904ba0c746d89d135dbcde686cc95c4c7bbdb415f9a7f5b482b1c",
+      "dhash": "cc094173e1723419",
+      "sourceUrl": "https://pixabay.com/photos/macbook-apple-imac-computer-screen-606763/",
+      "sourceId": "606763",
+      "role": "hero"
+    },
+    {
       "slug": "truck-dispatcher-salary",
       "file": "src/assets/images/guide-truck-dispatcher-salary-1600.webp",
       "sha256": "a82476f1477e71adc4deb67d5df7ed33b0538bd3735bb53f45498fc9397d5c02",
@@ -614,6 +632,15 @@
       "role": "hero"
     },
     {
+      "slug": "hotshot-vs-dry-van",
+      "file": "src/assets/images/guide-hotshot-vs-dry-van-1600.webp",
+      "sha256": "b1b9e37b0a63264abba9c169e6a65e8edf1f1e069373d920d9a62e70a91a2896",
+      "dhash": "63bb8f263036740d",
+      "sourceUrl": "https://pixabay.com/photos/transport-truck-trailer-road-4914869/",
+      "sourceId": "4914869",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-reduce-deadhead-miles",
       "file": "src/assets/images/guide-how-to-reduce-deadhead-miles-1600.webp",
       "sha256": "beea3e1a3b9839b14a43b314f64e8515428f1414fa25b2a8fdcc22aa8aacb85e",
@@ -695,30 +722,12 @@
       "role": "hero"
     },
     {
-      "slug": "truck-dispatcher-salary-per-hour",
-      "file": "src/assets/images/guide-truck-dispatcher-salary-per-hour-1600.webp",
-      "sha256": "94655ff21e8904ba0c746d89d135dbcde686cc95c4c7bbdb415f9a7f5b482b1c",
-      "dhash": "cc094173e1723419",
-      "sourceUrl": "https://pixabay.com/photos/macbook-apple-imac-computer-screen-606763/",
-      "sourceId": "606763",
-      "role": "hero"
-    },
-    {
-      "slug": "hotshot-vs-dry-van",
-      "file": "src/assets/images/guide-hotshot-vs-dry-van-1600.webp",
-      "sha256": "b1b9e37b0a63264abba9c169e6a65e8edf1f1e069373d920d9a62e70a91a2896",
-      "dhash": "63bb8f263036740d",
-      "sourceUrl": "https://pixabay.com/photos/transport-truck-trailer-road-4914869/",
-      "sourceId": "4914869",
-      "role": "hero"
-    },
-    {
-      "slug": "form-2290-due-date",
-      "file": "src/assets/images/guide-form-2290-due-date-1600.webp",
-      "sha256": "8e060a64aa2617c1169a7208906375a601c7f3f7f5b72f6be6ab2cabbe230099",
-      "dhash": "d30309cfdf0b534f",
-      "sourceUrl": "https://pixabay.com/photos/transport-truck-layer-of-the-sun-4932521/",
-      "sourceId": "4932521",
+      "slug": "hotshot-car-hauling-load-boards",
+      "file": "src/assets/images/guide-hotshot-car-hauling-load-boards-1600.webp",
+      "sha256": "d7fc4fc125e63f92dc4c6a192bdec9b1ecb6f5ab8be062f10e858fbf64acb352",
+      "dhash": "f8f0cccc8e82f8d8",
+      "sourceUrl": "https://pixabay.com/photos/truck-desert-drylake-lakebed-9726921/",
+      "sourceId": "9726921",
       "role": "hero"
     }
   ]
