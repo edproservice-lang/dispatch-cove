@@ -125,11 +125,26 @@ story:
       imageHeight: 960
       alt: A logistics dispatcher smiling while talking on a telephone headset.
       tone: ink
+video:
+  id: 0kJdNUXLWrg
+  title: "Truck Dispatcher Salary: What Independents Earn and Pay Models"
+  uploadDate: 2026-12-31
+  duration: 53
 ---
 
 ## The short answer
 
 The median annual truck dispatcher salary is **$48,880**, based on May 2024 Bureau of Labor Statistics data for employed dispatchers outside police, fire, and ambulance services. The lowest-paid 10% earned $34,600 or less, while the highest-paid 10% earned $76,130 or more. This guide focuses on the annual salary of employed dispatchers.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=0kJdNUXLWrg" rel="nofollow noopener" data-yt="0kJdNUXLWrg" aria-label="Play video: Truck Dispatcher Salary: What Independents Earn and Pay Models in 53 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-truck-dispatcher-salary-800.webp" alt="A truck dispatcher working at a dual-monitor computer desk reviewing load boards." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Truck Dispatcher Salary: What Independents Earn and Pay Models in 53 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** People applying for truck dispatcher jobs, employed dispatchers reviewing their pay, and carriers setting a salary for a dispatcher.
 

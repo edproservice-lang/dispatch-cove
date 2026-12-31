@@ -125,10 +125,25 @@ story:
       imageHeight: 960
       alt: Open highway stretching into the horizon
       tone: ink
+video:
+  id: gehrBdJ8ESc
+  title: "70-Hour 8-Day Recap Calculator: How to Compute Your Available Hours"
+  uploadDate: 2026-12-31
+  duration: 52
 ---
 
 ## The short answer
 The 70‑hour 8‑day recap calculator adds all on‑duty hours you logged in the past eight days, subtracts any qualifying rest periods, and tells you how many hours you have left before hitting the federal 70‑hour weekly limit. Use it daily to stay compliant and avoid violations.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=gehrBdJ8ESc" rel="nofollow noopener" data-yt="gehrBdJ8ESc" aria-label="Play video: 70-Hour 8-Day Recap Calculator: How to Compute Your Available Hours in 52 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-70-hour-8-day-recap-calculator-800.webp" alt="Driver reviewing a paper logbook beside a truck cab" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: 70-Hour 8-Day Recap Calculator: How to Compute Your Available Hours in 52 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** dispatchers, small fleet managers, and owner‑operators who need a reliable way to track weekly on‑duty time under the FMCSA 70‑hour rule.
 

@@ -128,10 +128,25 @@ story:
       imageHeight: 960
       alt: Sunrise over an open highway representing new opportunities
       tone: ink
+video:
+  id: xTYoEni2rqw
+  title: "How Much Do Truck Dispatchers Make Per Load?"
+  uploadDate: 2026-12-31
+  duration: 53
 ---
 
 ## The short answer
 Truck dispatchers typically earn between $75 and $150 per load, depending on the load size, distance, freight type, and the fee structure they use. Independent dispatchers often charge a flat fee or a percentage of the line‑haul, which translates to that range on most standard loads.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=xTYoEni2rqw" rel="nofollow noopener" data-yt="xTYoEni2rqw" aria-label="Play video: How Much Do Truck Dispatchers Make Per Load? in 53 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-much-do-truck-dispatchers-make-per-load-800.webp" alt="Dispatch office with monitors showing freight loads and rates" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How Much Do Truck Dispatchers Make Per Load? in 53 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** Owner‑operators, small fleet managers, and new dispatchers who want to understand realistic per‑load earnings.
 
