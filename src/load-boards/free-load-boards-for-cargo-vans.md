@@ -132,7 +132,7 @@ video:
 
 ## The short answer
 
-Finding free load boards for cargo vans requires using public freight networks, government bid boards, free trial periods on major boards, and carrier-direct broker portals. While free options help new owner-operators find initial [expedited loads](/load-boards/sylectus-load-board-access-guide/) without monthly overhead, most free platforms feature lower freight volume and fewer automated booking tools than paid dispatch services.
+Finding [free load boards for cargo vans](/load-boards/jb-hunt-360-load-board-guide/) requires using public freight networks, government bid boards, free trial periods on major boards, and carrier-direct broker portals. While free options help new owner-operators find initial [expedited loads](/load-boards/sylectus-load-board-access-guide/) without monthly overhead, most free platforms feature lower freight volume and fewer automated booking tools than paid dispatch services.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">

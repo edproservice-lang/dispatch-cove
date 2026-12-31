@@ -132,7 +132,7 @@ video:
 
 ## The short answer
 
-A free load board for hotshot allows owner-operators to source basic freight without upfront subscriptions, while paid options provide advanced filtering, credit scores, and faster rate data. Choosing the right platform depends on your equipment dimensions, your cash flow needs, and whether you prefer direct broker relationships or public freight networks.
+A [free load board for hotshot](/load-boards/jb-hunt-360-load-board-guide/) allows owner-operators to source basic freight without upfront subscriptions, while paid options provide advanced filtering, credit scores, and faster rate data. Choosing the right platform depends on your equipment dimensions, your cash flow needs, and whether you prefer direct broker relationships or public freight networks.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">

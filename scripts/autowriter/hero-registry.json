@@ -398,6 +398,15 @@
       "role": "hero"
     },
     {
+      "slug": "amazon-relay-load-board-requirements-new-authority",
+      "file": "src/assets/images/guide-amazon-relay-load-board-requirements-new-authority-1600.webp",
+      "sha256": "490be57695b26ba13cb4192261ef41413465677fd8521ea82bdd6f48c9ededa6",
+      "dhash": "9c9c94042d26a474",
+      "sourceUrl": "https://pixabay.com/photos/truck-port-2582045/",
+      "sourceId": "2582045",
+      "role": "hero"
+    },
+    {
       "slug": "best-load-board-for-flatbed-hotshot",
       "file": "src/assets/images/guide-best-load-board-for-flatbed-hotshot-1600.webp",
       "sha256": "0e66f78ef24fa55f464ea1003fc232a9de36eb7a4706bee12e08c8f3fff3bdf8",
@@ -470,6 +479,15 @@
       "role": "hero"
     },
     {
+      "slug": "hotshot-car-hauling-load-boards",
+      "file": "src/assets/images/guide-hotshot-car-hauling-load-boards-1600.webp",
+      "sha256": "d7fc4fc125e63f92dc4c6a192bdec9b1ecb6f5ab8be062f10e858fbf64acb352",
+      "dhash": "f8f0cccc8e82f8d8",
+      "sourceUrl": "https://pixabay.com/photos/truck-desert-drylake-lakebed-9726921/",
+      "sourceId": "9726921",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-choose-a-load-board-by-equipment",
       "file": "src/assets/images/guide-how-to-choose-a-load-board-by-equipment-1600.webp",
       "sha256": "f47e962fc712160553b4d984c9605067e2b8df20848ba9c3f951438b538b6d4f",
@@ -530,6 +548,15 @@
       "dhash": "cd92c60686370f00",
       "sourceUrl": "https://pixabay.com/photos/peterbilt-usa-truck-united-states-2650184/",
       "sourceId": "2650184",
+      "role": "hero"
+    },
+    {
+      "slug": "sylectus-load-board-access-guide",
+      "file": "src/assets/images/guide-sylectus-load-board-access-guide-1600.webp",
+      "sha256": "33e74011a4817ffd5d16a3681f461e0559ddd79e9aa9e628771bfda424a0eac2",
+      "dhash": "00001c3222060101",
+      "sourceUrl": "https://pixabay.com/photos/sports-car-racing-car-auto-corvette-4815234/",
+      "sourceId": "4815234",
       "role": "hero"
     },
     {
@@ -722,30 +749,12 @@
       "role": "hero"
     },
     {
-      "slug": "hotshot-car-hauling-load-boards",
-      "file": "src/assets/images/guide-hotshot-car-hauling-load-boards-1600.webp",
-      "sha256": "d7fc4fc125e63f92dc4c6a192bdec9b1ecb6f5ab8be062f10e858fbf64acb352",
-      "dhash": "f8f0cccc8e82f8d8",
-      "sourceUrl": "https://pixabay.com/photos/truck-desert-drylake-lakebed-9726921/",
-      "sourceId": "9726921",
-      "role": "hero"
-    },
-    {
-      "slug": "amazon-relay-load-board-requirements-new-authority",
-      "file": "src/assets/images/guide-amazon-relay-load-board-requirements-new-authority-1600.webp",
-      "sha256": "490be57695b26ba13cb4192261ef41413465677fd8521ea82bdd6f48c9ededa6",
-      "dhash": "9c9c94042d26a474",
-      "sourceUrl": "https://pixabay.com/photos/truck-port-2582045/",
-      "sourceId": "2582045",
-      "role": "hero"
-    },
-    {
-      "slug": "sylectus-load-board-access-guide",
-      "file": "src/assets/images/guide-sylectus-load-board-access-guide-1600.webp",
-      "sha256": "33e74011a4817ffd5d16a3681f461e0559ddd79e9aa9e628771bfda424a0eac2",
-      "dhash": "00001c3222060101",
-      "sourceUrl": "https://pixabay.com/photos/sports-car-racing-car-auto-corvette-4815234/",
-      "sourceId": "4815234",
+      "slug": "jb-hunt-360-load-board-guide",
+      "file": "src/assets/images/guide-jb-hunt-360-load-board-guide-1600.webp",
+      "sha256": "8ae86e43587be4745527d71b3c8b23483b5a94722d1df8ccaf3e0f9712a58068",
+      "dhash": "73b3b1b1e5c541a1",
+      "sourceUrl": "https://pixabay.com/photos/class-practice-retractable-shelves-1227100/",
+      "sourceId": "1227100",
       "role": "hero"
     }
   ]
