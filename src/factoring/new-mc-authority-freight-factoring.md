@@ -124,10 +124,25 @@ story:
       imageHeight: 960
       alt: Photograph related to truck dispatch work
       tone: ink
+video:
+  id: z3a4Qe9HH2U
+  title: "Can a new MC authority use freight factoring?"
+  uploadDate: 2026-12-31
+  duration: 50
 ---
 
 ## The short answer
 Yes, a brand‑new MC authority can use freight factoring. Factoring provides immediate cash for verified invoices, letting a fresh carrier cover fuel, insurance, and payroll while waiting for brokers to pay. The process works the same as for established carriers, with a few extra checks.
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=z3a4Qe9HH2U" rel="nofollow noopener" data-yt="z3a4Qe9HH2U" aria-label="Play video: Can a new MC authority use freight factoring? in 50 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-new-mc-authority-freight-factoring-800.webp" alt="Dispatch office with trucks on screens and paperwork" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Can a new MC authority use freight factoring? in 50 seconds. Narration and captions included.</figcaption>
+</figure>
 
 **Who this is for:** new MC authorities, owner‑operators, and small fleet dispatchers who need cash flow while building credit.
 
