@@ -130,7 +130,7 @@ faq:
 
 ## The short answer
 
-BIT inspection requirements in California come in two parts that work together. First, BIT — the Basic Inspection of Terminals — is a California Highway Patrol (CHP) audit of your terminal and operation: a CHP motor carrier specialist samples your regulated vehicles and reviews your maintenance records, driver records and, where it applies, hazmat compliance. Second, separate from that audit, California Vehicle Code section 34505.5 requires a documented inspection of each regulated vehicle at least every 90 days, with records kept for at least two years. The terminal audit is where the CHP checks whether that 90-day system actually works.
+BIT inspection requirements in California come in two parts that work together. First, BIT — the Basic Inspection of Terminals — is a California Highway Patrol (CHP) audit of your terminal and operation: a CHP motor carrier specialist samples your regulated vehicles and reviews your maintenance records, driver records and, where it applies, hazmat compliance. Second, separate from that audit, California Vehicle Code section 34505.5 requires a documented inspection of each regulated vehicle at least every 90 days, with records kept for at least two years. The terminal audit is where the CHP checks whether that 90-day system actually works. For more details, see our guide “[Hotshot ELD Requirements: Complete Compliance Guide](/compliance/hotshot-eld-requirements/)”.
 
 **Who this is for:** Owner-operators and small fleets who run regulated vehicles in California — including a single truck based at home — and dispatchers who need to know why a truck cannot simply roll because it passed a roadside inspection last month.
 

@@ -774,6 +774,15 @@
       "sourceUrl": "https://pixabay.com/photos/office-desk-man-business-workplace-6952919/",
       "sourceId": "6952919",
       "role": "hero"
+    },
+    {
+      "slug": "hotshot-eld-requirements",
+      "file": "src/assets/images/guide-hotshot-eld-requirements-1600.webp",
+      "sha256": "c3b07a5b33137236d84eb2cd232acf3e58681600ed7499c74b426651b0041bd8",
+      "dhash": "98587d35333af0c8",
+      "sourceUrl": "https://pixabay.com/photos/car-trailer-wood-carrying-111813/",
+      "sourceId": "111813",
+      "role": "hero"
     }
   ]
 }
