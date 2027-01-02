@@ -131,7 +131,7 @@ video:
 
 ## The short answer
 
-Trucking invoice software automates load billing by converting rate confirmations and bills of lading into clean customer invoices, tracking payment status, and syncing data with accounting programs. For small carriers and dispatch offices, it eliminates double entry, speeds up factoring submission, and prevents missed accessorial charges, turning completed freight moves into cash faster.
+Trucking invoice software automates load billing by converting rate confirmations and bills of lading into clean customer invoices, tracking payment status, and syncing data with accounting programs. For [small carriers and dispatch offices](/software/truck-dispatch-software-pricing/), it eliminates double entry, speeds up factoring submission, and prevents missed accessorial charges, turning completed freight moves into cash faster.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">

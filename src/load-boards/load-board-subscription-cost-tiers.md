@@ -135,7 +135,7 @@ A load board subscription cost ranges depending on whether you choose a basic se
 
 ## Understanding load board subscription tiers
 
-Load board platforms divide their software services into distinct subscription tiers designed to match different operational scales. A solo owner-operator running predictable regional lanes has fundamentally different technical needs than an independent dispatching agency managing five motor carriers across multiple equipment types. Software subscription plans reflect these operational differences by grouping tools into base, mid-level, and high-tier service packages.
+Load board platforms divide their software services into distinct subscription tiers designed to match different operational scales. A solo owner-operator running predictable regional lanes has fundamentally different technical needs than an independent dispatching agency managing five motor carriers across multiple equipment types. [Software subscription plans](/software/truck-dispatch-software-pricing/) reflect these operational differences by grouping tools into base, mid-level, and high-tier service packages.
 
 ### Entry-level connectivity plans
 

@@ -111,7 +111,7 @@ Independent truck dispatchers typically charge between 5% and 10% of [gross frei
 
 ## Understanding Independent Dispatcher Pay
 
-When you hire an independent dispatcher, you are bringing on an outside partner to secure freight, negotiate rates, and manage load paperwork. Unlike company dispatchers who are paid a salary by a motor carrier, independent dispatchers operate as independent businesses or agencies. They build their pricing models around the time, effort, and administrative load required to keep your truck moving profitable miles. Knowing the typical market rates helps owner-operators budget effectively and choose a pricing structure that matches their cash flow.
+When you hire an independent dispatcher, you are bringing on an outside partner to secure freight, negotiate rates, and manage load paperwork. Unlike company dispatchers who are paid a salary by a motor carrier, independent dispatchers operate as independent businesses or agencies. They build their pricing models around the time, effort, and administrative load required to keep your truck moving profitable miles. Knowing the typical market rates helps owner-operators budget effectively and choose a [pricing structure](/software/truck-dispatch-software-pricing/) that matches their cash flow.
 
 For a broader view of how these independent services differ from freight brokerages, review the details on our [Truck Dispatcher vs Freight Broker: What Is the Difference?](/getting-started/truck-dispatcher-vs-freight-broker/) page. Understanding this legal and operational boundary ensures you set clear expectations with your service provider right from the start.
 

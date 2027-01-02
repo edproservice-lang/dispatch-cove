@@ -765,6 +765,15 @@
       "sourceUrl": "https://pixabay.com/photos/athlete-runner-sprint-fast-black-1840437/",
       "sourceId": "1840437",
       "role": "hero"
+    },
+    {
+      "slug": "truck-dispatch-software-pricing",
+      "file": "src/assets/images/guide-truck-dispatch-software-pricing-1600.webp",
+      "sha256": "166205f062d38ad313654d5926de4666065a8ed538964f384919c5fd9a488ea3",
+      "dhash": "6dedcdc9d074f879",
+      "sourceUrl": "https://pixabay.com/photos/office-desk-man-business-workplace-6952919/",
+      "sourceId": "6952919",
+      "role": "hero"
     }
   ]
 }
