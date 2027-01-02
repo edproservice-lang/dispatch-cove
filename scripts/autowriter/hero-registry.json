@@ -506,6 +506,15 @@
       "role": "hero"
     },
     {
+      "slug": "jb-hunt-360-load-board-guide",
+      "file": "src/assets/images/guide-jb-hunt-360-load-board-guide-1600.webp",
+      "sha256": "8ae86e43587be4745527d71b3c8b23483b5a94722d1df8ccaf3e0f9712a58068",
+      "dhash": "73b3b1b1e5c541a1",
+      "sourceUrl": "https://pixabay.com/photos/class-practice-retractable-shelves-1227100/",
+      "sourceId": "1227100",
+      "role": "hero"
+    },
+    {
       "slug": "load-board-scams-how-to-spot-fake-brokers",
       "file": "src/assets/images/guide-load-board-scams-how-to-spot-fake-brokers-1600.webp",
       "sha256": "0ded064c7b25e8feef14e93fa996ac8acf28756c7a6609ac41e7d6449e77deea",
@@ -749,12 +758,12 @@
       "role": "hero"
     },
     {
-      "slug": "jb-hunt-360-load-board-guide",
-      "file": "src/assets/images/guide-jb-hunt-360-load-board-guide-1600.webp",
-      "sha256": "8ae86e43587be4745527d71b3c8b23483b5a94722d1df8ccaf3e0f9712a58068",
-      "dhash": "73b3b1b1e5c541a1",
-      "sourceUrl": "https://pixabay.com/photos/class-practice-retractable-shelves-1227100/",
-      "sourceId": "1227100",
+      "slug": "factoring-for-cargo-vans",
+      "file": "src/assets/images/guide-factoring-for-cargo-vans-1600.webp",
+      "sha256": "89c6cdab7c038322e6ac8cd0605efc4181a5b8270a7b3729d817f7fa8ebd1d68",
+      "dhash": "129a0b0c2d38c539",
+      "sourceUrl": "https://pixabay.com/photos/athlete-runner-sprint-fast-black-1840437/",
+      "sourceId": "1840437",
       "role": "hero"
     }
   ]

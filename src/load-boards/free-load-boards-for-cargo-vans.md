@@ -162,7 +162,7 @@ link.parentNode.replaceChild(iframe, link);
 
 ## Where to find free freight listings for cargo vans
 
-Cargo van and Sprinter van operators face a unique market landscape. Unlike standard 53-foot dry vans, cargo vans primarily haul expedited freight, smaller LTL (less-than-truckload) shipments, and last-mile parcels. Sourcing these loads without paying subscription fees requires navigating several distinct free avenues.
+Cargo van and Sprinter van operators face a unique market landscape. Unlike standard 53-foot dry vans, cargo vans primarily haul expedited freight, smaller LTL (less-than-truckload) shipments, and last-mile parcels. Sourcing these loads without paying subscription fees requires navigating several distinct free avenues. For more details, see our guide “[Factoring for Cargo Vans: How Quick Payouts Work for Sprinter Vans](/factoring/factoring-for-cargo-vans/)”.
 
 ### Carrier-direct broker portals
 
